@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+surya-ocr
+Pillow
+transformers<5
+google-generativeai
+groq
+python-dotenv
