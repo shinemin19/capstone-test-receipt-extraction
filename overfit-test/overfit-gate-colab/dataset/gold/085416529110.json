@@ -1,0 +1,15 @@
+{
+  "shop_name": "KFC",
+  "date": "2025-11-21",
+  "items": [
+    {
+      "name": "COB",
+      "price": "45.00"
+    },
+    {
+      "name": "Shrimp Donut",
+      "price": "39.00"
+    }
+  ],
+  "total": "84.00"
+}

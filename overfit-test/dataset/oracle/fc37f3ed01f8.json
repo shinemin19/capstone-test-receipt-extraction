@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 785,
+  "shop_name": "ร้าน",
+  "datetime": "2025-11-14T17:54:37",
+  "items": [
+    {
+      "name": "ซุปผสม",
+      "price": 30.0,
+      "quantity": 2
+    }
+  ],
+  "total": 69.0,
+  "currency": "THB"
+}

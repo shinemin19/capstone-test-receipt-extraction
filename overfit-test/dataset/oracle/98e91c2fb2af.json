@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 624,
+  "shop_name": "เจริญสิริ",
+  "datetime": "2025-12-01T18:41:36",
+  "items": [
+    {
+      "name": "หม่าส่วผัดแห้ง",
+      "price": 300.0,
+      "quantity": 1
+    },
+    {
+      "name": "- เผิดปกติ",
+      "price": 0.44,
+      "quantity": 5721
+    }
+  ],
+  "total": 132.0,
+  "currency": "THB"
+}

@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 568,
+  "shop_name": "MIXUE",
+  "datetime": "2025-11-22T18:59:02",
+  "items": [
+    {
+      "name": "น้ำผะนาวแขงเป็น Fresh Lemonade",
+      "price": 20.0,
+      "quantity": 1
+    }
+  ],
+  "total": 20.0,
+  "currency": "THB"
+}

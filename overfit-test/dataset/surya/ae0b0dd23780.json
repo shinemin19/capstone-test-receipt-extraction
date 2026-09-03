@@ -1,0 +1,171 @@
+{
+  "text": "QSA-KFC SUSCO PHUTHABUCHA<br>STORE#3249 TAX ID: 0105560127042\nTax Invoice (ABB) VAT Included POS ID: E030280002A1256 Invoice ID: 3249-903-0021814\n5205\nHost: Kiosk3<br>5205\n22/11/2025<br>1:11 AM<br>9030068\nChickN'Roll ALC\n39.00\nEat In Total\n39.00\nTHAIGR SOK\nB39.00\nชื้อ 100 บ ครั้งกัดไปทายใน 30 วัน\nรีบวิงส์แช่บ 2 ชื้น แสดงความคิดเค็น\nที่ www.kfclistensth.com ภาษาน 3 วัน\nดูเงื่อนไฟ www.kfc.co.th\nCheck Closed",
+  "lines": [
+    {
+      "text": "QSA-KFC SUSCO PHUTHABUCHA<br>STORE#3249 TAX ID: 0105560127042",
+      "confidence": 0.934,
+      "bbox": [
+        403.0,
+        504.0,
+        792.0,
+        566.0
+      ]
+    },
+    {
+      "text": "Tax Invoice (ABB) VAT Included POS ID: E030280002A1256 Invoice ID: 3249-903-0021814",
+      "confidence": 0.979,
+      "bbox": [
+        338.0,
+        577.0,
+        719.0,
+        676.0
+      ]
+    },
+    {
+      "text": "5205",
+      "confidence": 0.989,
+      "bbox": [
+        624.0,
+        721.0,
+        756.0,
+        760.0
+      ]
+    },
+    {
+      "text": "Host: Kiosk3<br>5205",
+      "confidence": 0.986,
+      "bbox": [
+        336.0,
+        778.0,
+        486.0,
+        838.0
+      ]
+    },
+    {
+      "text": "22/11/2025<br>1:11 AM<br>9030068",
+      "confidence": 0.992,
+      "bbox": [
+        716.0,
+        784.0,
+        845.0,
+        879.0
+      ]
+    },
+    {
+      "text": "ChickN'Roll ALC",
+      "confidence": 0.968,
+      "bbox": [
+        338.0,
+        888.0,
+        520.0,
+        920.0
+      ]
+    },
+    {
+      "text": "39.00",
+      "confidence": 0.989,
+      "bbox": [
+        771.0,
+        899.0,
+        837.0,
+        928.0
+      ]
+    },
+    {
+      "text": "Eat In Total",
+      "confidence": 0.927,
+      "bbox": [
+        338.0,
+        973.0,
+        480.0,
+        1005.0
+      ]
+    },
+    {
+      "text": "39.00",
+      "confidence": 0.99,
+      "bbox": [
+        767.0,
+        985.0,
+        833.0,
+        1015.0
+      ]
+    },
+    {
+      "text": "THAIGR SOK",
+      "confidence": 0.899,
+      "bbox": [
+        337.0,
+        1026.0,
+        459.0,
+        1058.0
+      ]
+    },
+    {
+      "text": "B39.00",
+      "confidence": 0.713,
+      "bbox": [
+        754.0,
+        1039.0,
+        832.0,
+        1069.0
+      ]
+    },
+    {
+      "text": "ชื้อ 100 บ ครั้งกัดไปทายใน 30 วัน",
+      "confidence": 0.459,
+      "bbox": [
+        380.0,
+        1139.0,
+        720.0,
+        1191.0
+      ]
+    },
+    {
+      "text": "รีบวิงส์แช่บ 2 ชื้น แสดงความคิดเค็น",
+      "confidence": 0.988,
+      "bbox": [
+        369.0,
+        1173.0,
+        712.0,
+        1230.0
+      ]
+    },
+    {
+      "text": "ที่ www.kfclistensth.com ภาษาน 3 วัน",
+      "confidence": 0.954,
+      "bbox": [
+        367.0,
+        1222.0,
+        763.0,
+        1281.0
+      ]
+    },
+    {
+      "text": "ดูเงื่อนไฟ www.kfc.co.th",
+      "confidence": 0.865,
+      "bbox": [
+        434.0,
+        1266.0,
+        688.0,
+        1319.0
+      ]
+    },
+    {
+      "text": "Check Closed",
+      "confidence": 0.903,
+      "bbox": [
+        496.0,
+        1569.0,
+        640.0,
+        1608.0
+      ]
+    }
+  ],
+  "line_count": 16,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 14913
+}

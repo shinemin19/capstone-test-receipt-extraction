@@ -1,0 +1,11 @@
+{
+  "shop_name": "KFC",
+  "date": "2025-11-22",
+  "items": [
+    {
+      "name": "ChickN'Roll ALC",
+      "price": "39.00"
+    }
+  ],
+  "total": "39.00"
+}

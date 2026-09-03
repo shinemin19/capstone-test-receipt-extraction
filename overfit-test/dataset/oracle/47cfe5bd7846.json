@@ -1,0 +1,50 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 834,
+  "shop_name": "7-Eleven",
+  "datetime": "2023-11-23T00:23:00",
+  "items": [
+    {
+      "name": "ช้าวผัฐพมู (อิ่มคู้ม)",
+      "price": 39.0,
+      "quantity": 1
+    },
+    {
+      "name": "จัมโบ๊บิ๊กเปาใส้พมูลับ",
+      "price": 30.0,
+      "quantity": 1
+    },
+    {
+      "name": "แลร์โกลล์ เชลล้าชีส",
+      "price": 19.0,
+      "quantity": 1
+    },
+    {
+      "name": "ฮนมหาสๆเมจิ 450",
+      "price": 28.25,
+      "quantity": 1
+    },
+    {
+      "name": "สันนอกพมูสไลซ์120ก",
+      "price": 35.0,
+      "quantity": 1
+    },
+    {
+      "name": "ทูน่าแชนวิชในน้ำ",
+      "price": 30.0,
+      "quantity": 1
+    },
+    {
+      "name": "ดราปั้มจังทวัล",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "AMBan แมพาสๆเมจิ",
+      "price": 1.25,
+      "quantity": 1
+    }
+  ],
+  "total": 180.0,
+  "currency": "THB"
+}

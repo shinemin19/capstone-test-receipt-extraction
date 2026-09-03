@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 532,
+  "shop_name": "7-Eleven",
+  "datetime": "2025-11-25T08:04:00",
+  "items": [
+    {
+      "name": "ขนมปังไส้กรอก",
+      "price": 22.0,
+      "quantity": 1
+    }
+  ],
+  "total": 22.0,
+  "currency": "THB"
+}

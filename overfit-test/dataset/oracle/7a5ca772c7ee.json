@@ -1,0 +1,30 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 644,
+  "shop_name": "麻麻 - MAMA",
+  "datetime": "2025-11-04T07:09",
+  "items": [
+    {
+      "name": "ผัดหมาล่า ไก่",
+      "price": 99.0,
+      "quantity": 1
+    },
+    {
+      "name": "เส้นบะหมี่: บะหมี่ดั้งเดิม",
+      "price": 30.0,
+      "quantity": 2
+    },
+    {
+      "name": "ข้าวสวย: ข้าวสวย",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้ำดื่ม 600 ml",
+      "price": 149.0,
+      "quantity": 1
+    }
+  ],
+  "total": 149.0,
+  "currency": "THB"
+}

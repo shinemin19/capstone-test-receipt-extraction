@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1157,
+  "shop_name": "7-Eleven",
+  "datetime": "2023-11-18T12:46:00",
+  "items": [
+    {
+      "name": "เฟรนช์ฟรายส์ (มัน",
+      "price": 35.0,
+      "quantity": 1
+    },
+    {
+      "name": "มาม่าออเรียลทอด",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ไลฟุกุซลกไกโลมิลก์",
+      "price": 25.0,
+      "quantity": 1
+    },
+    {
+      "name": "ข้าวสุภาพมะลิ(ถ้วย",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ดราปั้มจังพวัด",
+      "price": 15.0,
+      "quantity": 1
+    }
+  ],
+  "total": 90.0,
+  "currency": "THB"
+}

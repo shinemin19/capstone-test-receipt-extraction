@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 461,
+  "shop_name": "Retro Teahouse",
+  "datetime": "2025-11-25T17:30:04",
+  "items": [
+    {
+      "name": "duck egg + side",
+      "price": 65.0,
+      "quantity": 1
+    },
+    {
+      "name": "curry - egg",
+      "price": 65.0,
+      "quantity": 1
+    }
+  ],
+  "total": 65.0,
+  "currency": "THB"
+}

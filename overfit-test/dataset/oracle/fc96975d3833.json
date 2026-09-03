@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 721,
+  "shop_name": "Kamu Kamu Company Limited",
+  "datetime": "2025-11-04T12:16:27",
+  "items": [
+    {
+      "name": "Ichigo Fresh Milk",
+      "price": 100.0,
+      "quantity": 1
+    },
+    {
+      "name": "Sugar 50%",
+      "price": 0.0,
+      "quantity": 2
+    },
+    {
+      "name": "Lemon Green Tea (PP)",
+      "price": 70.0,
+      "quantity": 1
+    }
+  ],
+  "total": 135.0,
+  "currency": "THB"
+}

@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 774,
+  "shop_name": "ร้านอาหารสุกีตีน้อย",
+  "datetime": "2025-11-12T17:47:00",
+  "items": [
+    {
+      "name": "สุกั บุฟเฟต์ ผู้ใหญ",
+      "price": 219.0,
+      "quantity": 1
+    },
+    {
+      "name": "น่ารีฟิลล์ฝูใหญ่",
+      "price": 39.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้าใส-น้ำดำ",
+      "price": 0.0,
+      "quantity": 1
+    }
+  ],
+  "total": 276.06,
+  "currency": "THB"
+}

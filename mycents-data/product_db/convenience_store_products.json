@@ -1,0 +1,786 @@
+[
+  {
+    "product_name": "cp chicken breast",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "cp chkn brst 500g",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mama tom yum shrimp",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mama shrmp ty",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "singha water 600ml",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "singha wtr 600",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "oishi green tea 500ml",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "oishi grn tea 500",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "red bull energy drink 150ml",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "m-150 energy drink",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "lay's original potato chips",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "lays orig chips",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pringles original 42g",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "7-eleven ready meal rice",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "7ev rdy meal rice",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "cp stir fry basil chicken",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "meiji milk 200ml",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "meiji milk 200",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "dutch mill yogurt strawberry",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "dutch mill ygt stw",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "wai wai instant noodle",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pocky chocolate 47g",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "biore uv sunscreen 30ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "panadol tablet 500mg",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pantene shampoo 90ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "kleenex tissue 200 sheets",
+    "category": "Food & Dining",
+    "subcategory": "Household supplies",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "familymart fried chicken",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "fm fried chkn",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "lawson steamed bun",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tipco orange juice 1l",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ham cheese sandwich",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tuna mayo sandwich",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "microwave rice bowl",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pork bun",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "dim sum pack",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "birdy coffee canned",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "nescafe canned 180ml",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "yakult 65ml",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "vitamilk soy milk 300ml",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "minute maid orange 350ml",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "hanami prawn cracker",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "nong shim shin ramyun",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pocky strawberry 47g",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "paracetamol 500mg",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "boots paracetamol 500mg",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ibuprofen 400mg",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "vitamin c 1000mg",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "boots vit c 1000mg",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "plasters assorted",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "hand sanitizer 50ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "multivitamin 30 tablets",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "eye drops 10ml",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "throat lozenges strepsils",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "contact lens solution 120ml",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "boots sunscreen spf50",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "body lotion 250ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "shampoo 200ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "conditioner 200ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "toothpaste 150g",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mouthwash 250ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "facial tissue box",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "cotton pads 80 pcs",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "baby wipes 80 sheets",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "cleansing foam 100ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "toner 150ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "moisturizer 50ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "face serum 30ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "sheet mask",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "bb cream 30ml",
+    "category": "Shopping",
+    "subcategory": "Beauty & cosmetics",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "deodorant roll-on 50ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "razor disposable",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "sanitary pad",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "toothbrush medium",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "hair color 50g",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "lipstick",
+    "category": "Shopping",
+    "subcategory": "Beauty & cosmetics",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mascara",
+    "category": "Shopping",
+    "subcategory": "Beauty & cosmetics",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "eyeliner",
+    "category": "Shopping",
+    "subcategory": "Beauty & cosmetics",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ยาพาราเซตามอล",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ยาสีฟัน",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "แชมพู",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "กระดาษทิชชู่",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ครีมกันแดด",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "โลชั่นทาผิว",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ผ้าอนามัย",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "แปรงสีฟัน",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ลิปสติก",
+    "category": "Shopping",
+    "subcategory": "Beauty & cosmetics",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "กล้วยหอมทอง",
+    "category": "Food & Dining",
+    "subcategory": "Fruit",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "กล้วยหอม",
+    "category": "Food & Dining",
+    "subcategory": "Fruit",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "คลับแซนด์วิช ทูน่า",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "แซนด์วิช ทูน่า",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "แซนด์วิชแฮมชีส",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "คลับแซนด์วิชแฮมชีส",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ขนมปัง",
+    "category": "Food & Dining",
+    "subcategory": "Bakery",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ข้าวกล่อง",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ข้าวกล่องไมโครเวฟ",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ซาลาเปา",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ลูกชิ้น",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ไส้กรอก",
+    "category": "Food & Dining",
+    "subcategory": "Quick meals",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "เลย์",
+    "category": "Food & Dining",
+    "subcategory": "Snacks",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ฮานามิ",
+    "category": "Food & Dining",
+    "subcategory": "Snacks",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "เถ้าแก่น้อย",
+    "category": "Food & Dining",
+    "subcategory": "Snacks",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "โลตัสขนมขาไก่",
+    "category": "Food & Dining",
+    "subcategory": "Snacks",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ขนมขาไก่",
+    "category": "Food & Dining",
+    "subcategory": "Snacks",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ฮาฮาจัมโบ้",
+    "category": "Food & Dining",
+    "subcategory": "Snacks",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ลูปาลุ๊ป",
+    "category": "Food & Dining",
+    "subcategory": "Snacks",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "นมจืด",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "นมเปรี้ยว",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "นมถั่วเหลือง",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ไวตามิลค์",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ยาคูลท์",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "เบอร์ดี้",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "โออิชิกรีนที",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  }
+]

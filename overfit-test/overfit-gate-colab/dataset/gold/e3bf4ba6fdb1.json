@@ -1,0 +1,15 @@
+{
+  "shop_name": "Starbucks Coffee",
+  "date": "2025-11-16",
+  "items": [
+    {
+      "name": "T.I/ LATTE",
+      "price": "130.00"
+    },
+    {
+      "name": "T.CRML FR",
+      "price": "145.00"
+    }
+  ],
+  "total": "275.00"
+}

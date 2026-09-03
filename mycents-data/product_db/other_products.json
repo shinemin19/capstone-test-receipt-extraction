@@ -1,0 +1,268 @@
+[
+  {
+    "product_name": "bts single journey ticket",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "bts sngl jrny",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mrt token",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "grab ride standard",
+    "category": "Transport",
+    "subcategory": "Ride-hailing",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "grab ride std",
+    "category": "Transport",
+    "subcategory": "Ride-hailing",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "bolt taxi ride",
+    "category": "Transport",
+    "subcategory": "Ride-hailing",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "expresssway toll don mueang",
+    "category": "Transport",
+    "subcategory": "Tolls & expressway",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ptt petrol 95",
+    "category": "Transport",
+    "subcategory": "Fuel & parking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "parking fee centralworld",
+    "category": "Transport",
+    "subcategory": "Fuel & parking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ais mobile top-up 100",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ais topup 100",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "true move h package 299",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "true internet fiber 599",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mea electric bill",
+    "category": "Bills & Utilities",
+    "subcategory": "Electricity",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mwa water bill",
+    "category": "Bills & Utilities",
+    "subcategory": "Water",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "netflix subscription monthly",
+    "category": "Entertainment",
+    "subcategory": "Streaming services",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "netflix sub mthly",
+    "category": "Entertainment",
+    "subcategory": "Streaming services",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "spotify premium monthly",
+    "category": "Entertainment",
+    "subcategory": "Streaming services",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "major cineplex movie ticket",
+    "category": "Entertainment",
+    "subcategory": "Movies & cinema",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "major mvie tkt",
+    "category": "Entertainment",
+    "subcategory": "Movies & cinema",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "uniqlo t-shirt",
+    "category": "Shopping",
+    "subcategory": "Clothing & shoes",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "uniqlo tshirt",
+    "category": "Shopping",
+    "subcategory": "Clothing & shoes",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "nike air force 1",
+    "category": "Shopping",
+    "subcategory": "Clothing & shoes",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tylenol 500mg tablet",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "sensodyne toothpaste 100g",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "รถไฟฟ้า bts",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "รถไฟใต้ดิน mrt",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ค่าโดยสาร",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ค่าน้ำมัน",
+    "category": "Transport",
+    "subcategory": "Fuel & parking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "เติมเงิน ais",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ค่าไฟฟ้า",
+    "category": "Bills & Utilities",
+    "subcategory": "Electricity",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ค่าน้ำประปา",
+    "category": "Bills & Utilities",
+    "subcategory": "Water",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ค่าอินเทอร์เน็ต",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ตั๋วหนัง",
+    "category": "Entertainment",
+    "subcategory": "Movies & cinema",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ภาพยนตร์",
+    "category": "Entertainment",
+    "subcategory": "Movies & cinema",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "คาราโอเกะ",
+    "category": "Entertainment",
+    "subcategory": "Karaoke",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ค่าเรียน",
+    "category": "Education",
+    "subcategory": "Tuition",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "หนังสือเรียน",
+    "category": "Education",
+    "subcategory": "Books & materials",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  }
+]

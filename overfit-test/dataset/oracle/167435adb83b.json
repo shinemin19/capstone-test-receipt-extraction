@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 774,
+  "shop_name": "7-Eleven",
+  "datetime": "2023-11-06T06:05:00",
+  "items": [
+    {
+      "name": "ยาสีฝันคอล เกต เกลือ",
+      "price": 35.0,
+      "quantity": 1
+    }
+  ],
+  "total": 35.0,
+  "currency": "THB"
+}

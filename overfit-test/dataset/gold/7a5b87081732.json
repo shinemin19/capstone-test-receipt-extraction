@@ -1,0 +1,11 @@
+{
+  "shop_name": "KFC",
+  "date": "2025-11-21",
+  "items": [
+    {
+      "name": "COB",
+      "price": "69.00"
+    }
+  ],
+  "total": "69.00"
+}

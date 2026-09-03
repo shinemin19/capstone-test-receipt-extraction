@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 707,
+  "shop_name": "KFC",
+  "datetime": "2025-11-08T01:01:00",
+  "items": [
+    {
+      "name": "BOX COB",
+      "price": 159.0,
+      "quantity": 1
+    },
+    {
+      "name": "Wingz Zabb",
+      "price": 0.0,
+      "quantity": 2
+    },
+    {
+      "name": "Egg Tart",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "French fries",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "Pepsi",
+      "price": 0.0,
+      "quantity": 1
+    }
+  ],
+  "total": 159.0,
+  "currency": "THB"
+}

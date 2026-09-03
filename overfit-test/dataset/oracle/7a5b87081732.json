@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 586,
+  "shop_name": "KFC",
+  "datetime": "2025-11-21T17:20:00",
+  "items": [
+    {
+      "name": "Chicken Pap",
+      "price": 69.0,
+      "quantity": 1
+    }
+  ],
+  "total": 69.0,
+  "currency": "THB"
+}

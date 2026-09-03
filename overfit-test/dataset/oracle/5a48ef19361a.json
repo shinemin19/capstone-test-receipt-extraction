@@ -1,0 +1,75 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1156,
+  "shop_name": "7-Eleven",
+  "datetime": "1968-11-09T13:34:00",
+  "items": [
+    {
+      "name": "น้ำต้มคริสตัล",
+      "price": 14.0,
+      "quantity": 1
+    },
+    {
+      "name": "ลาลปีเลบิเซนรสทมี",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "เด้าสวกนม ศิวทร",
+      "price": 18.0,
+      "quantity": 1
+    },
+    {
+      "name": "เดนิสาดุกก็รสบัดเด",
+      "price": 85.0,
+      "quantity": 1
+    },
+    {
+      "name": "ลารามูโจ้แผ่นเรื่อบ",
+      "price": 25.0,
+      "quantity": 1
+    },
+    {
+      "name": "พมึกกรุบเส้นบุกปรุงร",
+      "price": 25.0,
+      "quantity": 1
+    },
+    {
+      "name": "ช้าวลบกรอบตักโดะ",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "มาบ่าบิ๊กแพลหลัสซอง",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "ลัพเล็กกล้วยพอมLP",
+      "price": 12.0,
+      "quantity": 1
+    },
+    {
+      "name": "คราปั้มจังหวัด",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "ภารกิจช้อปหน้าร้าน",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "M-Stamp (บาท)",
+      "price": 0.0,
+      "quantity": 2
+    },
+    {
+      "name": "analad Night",
+      "price": 0.0,
+      "quantity": 1
+    }
+  ],
+  "total": 229.0,
+  "currency": "THB"
+}

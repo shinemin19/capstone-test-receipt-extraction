@@ -1,0 +1,30 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 689,
+  "shop_name": "7-Eleven",
+  "datetime": "2023-11-30T09:49:00",
+  "items": [
+    {
+      "name": "ข้าวผัด",
+      "price": 42.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้ำตื่มน้ำพิพย์ 1500",
+      "price": 14.0,
+      "quantity": 1
+    },
+    {
+      "name": "นมพาสฯ เมจิ 200",
+      "price": 13.0,
+      "quantity": 2
+    },
+    {
+      "name": "ตราปั้มจังหวัด",
+      "price": 69.0,
+      "quantity": 1
+    }
+  ],
+  "total": 64.0,
+  "currency": "THB"
+}

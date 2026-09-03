@@ -1,0 +1,411 @@
+{
+  "text": "WWW.UNIQLO.COM\nUNIQLO (THAILAND) CO.,LTD\nUNIQLO CENTRAL RAMA II\n160 Central Plaza Rama 2, 1st Floor, Room No.168\nRama 2, Samaedum, Bangkuntien\nBangkok 10150\nTel: 02-872-4790\nRECEIPT / TAX INVOICE (ABB)\n(VAT INCLUDED)\nTAX ID: 0105554059987\nPOS Ser No.: JYF7C9LG9L\nPOS Reg No.: E030270002A2944\n** Receipt **\n16/06/2025\n<1011>\n[21:11]\nUT\n2000196741785\n$290.00 T\nUT\n1\n2000201694563\n$490.00 T\n2\nUnits sold\n$780.00\nSubtotal\n$780.00\nTOTAL\nPayment Method\n$780.00\nQR Code\nKBank_QRPay\nTax inclusive:\n7.00% of $780.00\n₿51.03\n01112750\nTax Invoice No.\n1011-2025-06-16-51-0064\nเดือนใช",
+  "lines": [
+    {
+      "text": "WWW.UNIQLO.COM",
+      "confidence": 0.889,
+      "bbox": [
+        470.0,
+        212.0,
+        693.0,
+        240.0
+      ]
+    },
+    {
+      "text": "UNIQLO (THAILAND) CO.,LTD",
+      "confidence": 0.995,
+      "bbox": [
+        229.0,
+        270.0,
+        684.0,
+        326.0
+      ]
+    },
+    {
+      "text": "UNIQLO CENTRAL RAMA II",
+      "confidence": 0.958,
+      "bbox": [
+        230.0,
+        304.0,
+        552.0,
+        355.0
+      ]
+    },
+    {
+      "text": "160 Central Plaza Rama 2, 1st Floor, Room No.168",
+      "confidence": 0.966,
+      "bbox": [
+        232.0,
+        342.0,
+        927.0,
+        398.0
+      ]
+    },
+    {
+      "text": "Rama 2, Samaedum, Bangkuntien",
+      "confidence": 1.0,
+      "bbox": [
+        228.0,
+        374.0,
+        675.0,
+        433.0
+      ]
+    },
+    {
+      "text": "Bangkok 10150",
+      "confidence": 0.989,
+      "bbox": [
+        230.0,
+        413.0,
+        427.0,
+        454.0
+      ]
+    },
+    {
+      "text": "Tel: 02-872-4790",
+      "confidence": 0.995,
+      "bbox": [
+        231.0,
+        446.0,
+        477.0,
+        494.0
+      ]
+    },
+    {
+      "text": "RECEIPT / TAX INVOICE (ABB)",
+      "confidence": 0.977,
+      "bbox": [
+        230.0,
+        485.0,
+        653.0,
+        534.0
+      ]
+    },
+    {
+      "text": "(VAT INCLUDED)",
+      "confidence": 0.953,
+      "bbox": [
+        231.0,
+        520.0,
+        438.0,
+        560.0
+      ]
+    },
+    {
+      "text": "TAX ID: 0105554059987",
+      "confidence": 0.994,
+      "bbox": [
+        231.0,
+        554.0,
+        541.0,
+        602.0
+      ]
+    },
+    {
+      "text": "POS Ser No.: JYF7C9LG9L",
+      "confidence": 0.989,
+      "bbox": [
+        230.0,
+        593.0,
+        606.0,
+        637.0
+      ]
+    },
+    {
+      "text": "POS Reg No.: E030270002A2944",
+      "confidence": 0.995,
+      "bbox": [
+        231.0,
+        627.0,
+        643.0,
+        675.0
+      ]
+    },
+    {
+      "text": "** Receipt **",
+      "confidence": 0.959,
+      "bbox": [
+        436.0,
+        707.0,
+        680.0,
+        741.0
+      ]
+    },
+    {
+      "text": "16/06/2025",
+      "confidence": 0.976,
+      "bbox": [
+        233.0,
+        772.0,
+        392.0,
+        802.0
+      ]
+    },
+    {
+      "text": "<1011>",
+      "confidence": 0.93,
+      "bbox": [
+        234.0,
+        803.0,
+        398.0,
+        836.0
+      ]
+    },
+    {
+      "text": "[21:11]",
+      "confidence": 0.976,
+      "bbox": [
+        798.0,
+        811.0,
+        914.0,
+        843.0
+      ]
+    },
+    {
+      "text": "UT",
+      "confidence": 0.97,
+      "bbox": [
+        263.0,
+        877.0,
+        301.0,
+        904.0
+      ]
+    },
+    {
+      "text": "2000196741785",
+      "confidence": 0.998,
+      "bbox": [
+        264.0,
+        930.0,
+        455.0,
+        959.0
+      ]
+    },
+    {
+      "text": "$290.00 T",
+      "confidence": 0.986,
+      "bbox": [
+        781.0,
+        933.0,
+        914.0,
+        962.0
+      ]
+    },
+    {
+      "text": "UT",
+      "confidence": 0.943,
+      "bbox": [
+        264.0,
+        968.0,
+        303.0,
+        995.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.787,
+      "bbox": [
+        597.0,
+        1017.0,
+        641.0,
+        1043.0
+      ]
+    },
+    {
+      "text": "2000201694563",
+      "confidence": 0.997,
+      "bbox": [
+        264.0,
+        1016.0,
+        486.0,
+        1049.0
+      ]
+    },
+    {
+      "text": "$490.00 T",
+      "confidence": 0.679,
+      "bbox": [
+        657.0,
+        1013.0,
+        912.0,
+        1050.0
+      ]
+    },
+    {
+      "text": "2",
+      "confidence": 0.982,
+      "bbox": [
+        611.0,
+        1083.0,
+        635.0,
+        1111.0
+      ]
+    },
+    {
+      "text": "Units sold",
+      "confidence": 0.874,
+      "bbox": [
+        234.0,
+        1089.0,
+        388.0,
+        1123.0
+      ]
+    },
+    {
+      "text": "$780.00",
+      "confidence": 0.578,
+      "bbox": [
+        710.0,
+        1135.0,
+        910.0,
+        1172.0
+      ]
+    },
+    {
+      "text": "Subtotal",
+      "confidence": 0.857,
+      "bbox": [
+        235.0,
+        1138.0,
+        459.0,
+        1176.0
+      ]
+    },
+    {
+      "text": "$780.00",
+      "confidence": 0.744,
+      "bbox": [
+        710.0,
+        1207.0,
+        905.0,
+        1262.0
+      ]
+    },
+    {
+      "text": "TOTAL",
+      "confidence": 0.929,
+      "bbox": [
+        231.0,
+        1217.0,
+        384.0,
+        1274.0
+      ]
+    },
+    {
+      "text": "Payment Method",
+      "confidence": 0.864,
+      "bbox": [
+        232.0,
+        1314.0,
+        439.0,
+        1356.0
+      ]
+    },
+    {
+      "text": "$780.00",
+      "confidence": 0.334,
+      "bbox": [
+        810.0,
+        1356.0,
+        910.0,
+        1386.0
+      ]
+    },
+    {
+      "text": "QR Code",
+      "confidence": 0.822,
+      "bbox": [
+        231.0,
+        1366.0,
+        337.0,
+        1399.0
+      ]
+    },
+    {
+      "text": "KBank_QRPay",
+      "confidence": 0.942,
+      "bbox": [
+        256.0,
+        1394.0,
+        424.0,
+        1432.0
+      ]
+    },
+    {
+      "text": "Tax inclusive:",
+      "confidence": 0.99,
+      "bbox": [
+        228.0,
+        1426.0,
+        434.0,
+        1460.0
+      ]
+    },
+    {
+      "text": "7.00% of $780.00",
+      "confidence": 0.992,
+      "bbox": [
+        252.0,
+        1478.0,
+        495.0,
+        1510.0
+      ]
+    },
+    {
+      "text": "₿51.03",
+      "confidence": 0.822,
+      "bbox": [
+        837.0,
+        1483.0,
+        925.0,
+        1516.0
+      ]
+    },
+    {
+      "text": "01112750",
+      "confidence": 0.996,
+      "bbox": [
+        210.0,
+        1552.0,
+        344.0,
+        1584.0
+      ]
+    },
+    {
+      "text": "Tax Invoice No.",
+      "confidence": 0.99,
+      "bbox": [
+        210.0,
+        1593.0,
+        449.0,
+        1628.0
+      ]
+    },
+    {
+      "text": "1011-2025-06-16-51-0064",
+      "confidence": 0.99,
+      "bbox": [
+        594.0,
+        1600.0,
+        939.0,
+        1634.0
+      ]
+    },
+    {
+      "text": "เดือนใช",
+      "confidence": 0.964,
+      "bbox": [
+        342.0,
+        1883.0,
+        456.0,
+        1920.0
+      ]
+    }
+  ],
+  "line_count": 40,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 15605
+}

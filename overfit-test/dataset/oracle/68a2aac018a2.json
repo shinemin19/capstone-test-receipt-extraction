@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 710,
+  "shop_name": "7-Eleven",
+  "datetime": "2025-11-18T08:39:00",
+  "items": [
+    {
+      "name": "แชนวิชเลนิชลาโบนา",
+      "price": 35.0,
+      "quantity": 1
+    }
+  ],
+  "total": 35.0,
+  "currency": "THB"
+}

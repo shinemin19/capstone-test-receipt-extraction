@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1921,
+  "shop_name": "ร้านอาหารสุกีตีน้อย",
+  "datetime": "2568-10-31T21:04:00",
+  "items": [
+    {
+      "name": "สุกี้ บุฟเฟต์ ผู้ใหญ่",
+      "price": 241.895,
+      "quantity": 2
+    },
+    {
+      "name": "น้ำชุปหมาล่า + น้ำซุปใส",
+      "price": 438.0,
+      "quantity": 1
+    },
+    {
+      "name": "เครื่องดื่ม",
+      "price": 45.79,
+      "quantity": 1
+    },
+    {
+      "name": "น้ารีฟิลล์ผู้ใหญ่",
+      "price": 39.0,
+      "quantity": 2
+    },
+    {
+      "name": "บอดราม",
+      "price": 0.0,
+      "quantity": 1
+    }
+  ],
+  "total": 601.12,
+  "currency": "THB"
+}

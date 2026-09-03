@@ -1,0 +1,451 @@
+{
+  "text": "watsons\nPOS(1)E020130002A2641\nTAX ID# 0105539086260(VAT INCLUDED)\nWATSONS EMSPHERE\nRECEIPT / TAX INVOICE (ABB)\n289.00\n321142 GNMicellarExfolia4\n289.00\n321142 GNMicellarExfolia4\n-289.00\nBuy 1 Get 1 Free\n289.00\n2 SUBTOTAL\n289.00\nOR-Code\n0.00\nCHANGE\nVAT RECEIPT SUMMARY\nTOTAL\nVAT\nKET\nRate\n289.00\n270.09 18.91\nT 7.00%\nVAT NO. 0105539086260\nYOUR SAVINGS TODAY!\n<math>1 - 289.00</math>\nTOTAL DISCOUNTS\nSTATEMENT\nLoyalty acc.number 9912200389****\n87\nOpening Balance\n11\nEarned value\n98\nClosing balance\nProduct returnable within 14 days only\nPlease contact Call Center for more\ninformation Tel: 02-0178899\nFor e-tax please visit\nto request your e-Tax invoice\nwithin the day of purchase\nhttps://app.watsons.co.th/etax",
+  "lines": [
+    {
+      "text": "watsons",
+      "confidence": 0.607,
+      "bbox": [
+        472.0,
+        268.0,
+        840.0,
+        347.0
+      ]
+    },
+    {
+      "text": "POS(1)E020130002A2641",
+      "confidence": 0.996,
+      "bbox": [
+        522.0,
+        328.0,
+        844.0,
+        410.0
+      ]
+    },
+    {
+      "text": "TAX ID# 0105539086260(VAT INCLUDED)",
+      "confidence": 0.99,
+      "bbox": [
+        422.0,
+        355.0,
+        949.0,
+        453.0
+      ]
+    },
+    {
+      "text": "WATSONS EMSPHERE",
+      "confidence": 0.692,
+      "bbox": [
+        567.0,
+        416.0,
+        826.0,
+        484.0
+      ]
+    },
+    {
+      "text": "RECEIPT / TAX INVOICE (ABB)",
+      "confidence": 0.95,
+      "bbox": [
+        483.0,
+        450.0,
+        891.0,
+        526.0
+      ]
+    },
+    {
+      "text": "289.00",
+      "confidence": 0.981,
+      "bbox": [
+        839.0,
+        525.0,
+        944.0,
+        574.0
+      ]
+    },
+    {
+      "text": "321142 GNMicellarExfolia4",
+      "confidence": 0.987,
+      "bbox": [
+        398.0,
+        552.0,
+        778.0,
+        599.0
+      ]
+    },
+    {
+      "text": "289.00",
+      "confidence": 0.969,
+      "bbox": [
+        842.0,
+        568.0,
+        943.0,
+        614.0
+      ]
+    },
+    {
+      "text": "321142 GNMicellarExfolia4",
+      "confidence": 0.986,
+      "bbox": [
+        400.0,
+        593.0,
+        778.0,
+        639.0
+      ]
+    },
+    {
+      "text": "-289.00",
+      "confidence": 0.835,
+      "bbox": [
+        830.0,
+        609.0,
+        945.0,
+        658.0
+      ]
+    },
+    {
+      "text": "Buy 1 Get 1 Free",
+      "confidence": 0.959,
+      "bbox": [
+        446.0,
+        637.0,
+        694.0,
+        676.0
+      ]
+    },
+    {
+      "text": "289.00",
+      "confidence": 0.965,
+      "bbox": [
+        850.0,
+        698.0,
+        946.0,
+        734.0
+      ]
+    },
+    {
+      "text": "2 SUBTOTAL",
+      "confidence": 0.891,
+      "bbox": [
+        437.0,
+        719.0,
+        596.0,
+        754.0
+      ]
+    },
+    {
+      "text": "289.00",
+      "confidence": 0.968,
+      "bbox": [
+        851.0,
+        739.0,
+        947.0,
+        776.0
+      ]
+    },
+    {
+      "text": "OR-Code",
+      "confidence": 0.607,
+      "bbox": [
+        466.0,
+        760.0,
+        578.0,
+        793.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.985,
+      "bbox": [
+        881.0,
+        780.0,
+        947.0,
+        815.0
+      ]
+    },
+    {
+      "text": "CHANGE",
+      "confidence": 0.977,
+      "bbox": [
+        467.0,
+        799.0,
+        568.0,
+        834.0
+      ]
+    },
+    {
+      "text": "VAT RECEIPT SUMMARY",
+      "confidence": 0.904,
+      "bbox": [
+        557.0,
+        862.0,
+        847.0,
+        913.0
+      ]
+    },
+    {
+      "text": "TOTAL",
+      "confidence": 0.987,
+      "bbox": [
+        871.0,
+        902.0,
+        957.0,
+        937.0
+      ]
+    },
+    {
+      "text": "VAT",
+      "confidence": 0.817,
+      "bbox": [
+        720.0,
+        911.0,
+        821.0,
+        943.0
+      ]
+    },
+    {
+      "text": "KET",
+      "confidence": 0.582,
+      "bbox": [
+        576.0,
+        917.0,
+        628.0,
+        949.0
+      ]
+    },
+    {
+      "text": "Rate",
+      "confidence": 0.968,
+      "bbox": [
+        412.0,
+        920.0,
+        543.0,
+        953.0
+      ]
+    },
+    {
+      "text": "289.00",
+      "confidence": 0.973,
+      "bbox": [
+        872.0,
+        941.0,
+        968.0,
+        975.0
+      ]
+    },
+    {
+      "text": "270.09 18.91",
+      "confidence": 0.937,
+      "bbox": [
+        545.0,
+        945.0,
+        808.0,
+        991.0
+      ]
+    },
+    {
+      "text": "T 7.00%",
+      "confidence": 0.961,
+      "bbox": [
+        416.0,
+        958.0,
+        548.0,
+        992.0
+      ]
+    },
+    {
+      "text": "VAT NO. 0105539086260",
+      "confidence": 0.955,
+      "bbox": [
+        534.0,
+        1019.0,
+        853.0,
+        1071.0
+      ]
+    },
+    {
+      "text": "YOUR SAVINGS TODAY!",
+      "confidence": 0.976,
+      "bbox": [
+        420.0,
+        1104.0,
+        707.0,
+        1153.0
+      ]
+    },
+    {
+      "text": "<math>1 - 289.00</math>",
+      "confidence": 0.721,
+      "bbox": [
+        790.0,
+        1181.0,
+        965.0,
+        1216.0
+      ]
+    },
+    {
+      "text": "TOTAL DISCOUNTS",
+      "confidence": 0.936,
+      "bbox": [
+        455.0,
+        1182.0,
+        686.0,
+        1232.0
+      ]
+    },
+    {
+      "text": "STATEMENT",
+      "confidence": 0.956,
+      "bbox": [
+        619.0,
+        1304.0,
+        758.0,
+        1339.0
+      ]
+    },
+    {
+      "text": "Loyalty acc.number 9912200389****",
+      "confidence": 0.977,
+      "bbox": [
+        439.0,
+        1334.0,
+        984.0,
+        1393.0
+      ]
+    },
+    {
+      "text": "87",
+      "confidence": 0.952,
+      "bbox": [
+        902.0,
+        1384.0,
+        938.0,
+        1413.0
+      ]
+    },
+    {
+      "text": "Opening Balance",
+      "confidence": 0.996,
+      "bbox": [
+        439.0,
+        1382.0,
+        675.0,
+        1434.0
+      ]
+    },
+    {
+      "text": "11",
+      "confidence": 0.995,
+      "bbox": [
+        907.0,
+        1422.0,
+        938.0,
+        1457.0
+      ]
+    },
+    {
+      "text": "Earned value",
+      "confidence": 0.925,
+      "bbox": [
+        442.0,
+        1424.0,
+        634.0,
+        1473.0
+      ]
+    },
+    {
+      "text": "98",
+      "confidence": 0.985,
+      "bbox": [
+        907.0,
+        1463.0,
+        941.0,
+        1494.0
+      ]
+    },
+    {
+      "text": "Closing balance",
+      "confidence": 0.958,
+      "bbox": [
+        444.0,
+        1460.0,
+        679.0,
+        1512.0
+      ]
+    },
+    {
+      "text": "Product returnable within 14 days only",
+      "confidence": 0.999,
+      "bbox": [
+        434.0,
+        1574.0,
+        1009.0,
+        1627.0
+      ]
+    },
+    {
+      "text": "Please contact Call Center for more",
+      "confidence": 1.0,
+      "bbox": [
+        435.0,
+        1612.0,
+        964.0,
+        1666.0
+      ]
+    },
+    {
+      "text": "information Tel: 02-0178899",
+      "confidence": 0.982,
+      "bbox": [
+        438.0,
+        1649.0,
+        847.0,
+        1705.0
+      ]
+    },
+    {
+      "text": "For e-tax please visit",
+      "confidence": 0.991,
+      "bbox": [
+        602.0,
+        1738.0,
+        938.0,
+        1772.0
+      ]
+    },
+    {
+      "text": "to request your e-Tax invoice",
+      "confidence": 0.998,
+      "bbox": [
+        562.0,
+        1775.0,
+        999.0,
+        1814.0
+      ]
+    },
+    {
+      "text": "within the day of purchase",
+      "confidence": 0.974,
+      "bbox": [
+        577.0,
+        1813.0,
+        971.0,
+        1853.0
+      ]
+    },
+    {
+      "text": "https://app.watsons.co.th/etax",
+      "confidence": 0.967,
+      "bbox": [
+        551.0,
+        1853.0,
+        1003.0,
+        1897.0
+      ]
+    }
+  ],
+  "line_count": 44,
+  "image_size": [
+    1500,
+    2000
+  ],
+  "processing_time_ms": 12812
+}

@@ -1,0 +1,63 @@
+{
+  "shop_name": "King Kong Skewer",
+  "date": "2025-11-04",
+  "items": [
+    {
+      "name": "Mala",
+      "price": "0.00"
+    },
+    {
+      "name": "Dried Tofu skin ฟองเต้าหู้",
+      "price": "35.00"
+    },
+    {
+      "name": "Elastic sausage (ไส้กรอกคอลลาเจน)",
+      "price": "40.00"
+    },
+    {
+      "name": "mini sweet sausage (มินิไส้กรอกหวาน)",
+      "price": "40.00"
+    },
+    {
+      "name": "Flower squid (ปลาหมึก)",
+      "price": "35.00"
+    },
+    {
+      "name": "green pepper (พริก)",
+      "price": "15.00"
+    },
+    {
+      "name": "Lotus root (รากบัว)",
+      "price": "20.00"
+    },
+    {
+      "name": "Lamb skewer 1x4 (เนื้อแกะ)",
+      "price": "60.00"
+    },
+    {
+      "name": "Chicken wings (ปีกไก่)",
+      "price": "60.00"
+    },
+    {
+      "name": "Premium Beef",
+      "price": "50.00"
+    },
+    {
+      "name": "black chicken skewers (1x5)",
+      "price": "45.00"
+    },
+    {
+      "name": "Pork Intestines",
+      "price": "35.00"
+    },
+    {
+      "name": "Rice",
+      "price": "40.00"
+    },
+    {
+      "name": "Water (น้ำเปล่า)",
+      "price": "15.00"
+    }
+  ],
+  "total": "490.00"
+}

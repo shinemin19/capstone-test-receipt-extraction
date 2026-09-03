@@ -1,0 +1,30 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 611,
+  "shop_name": "CP ALL",
+  "datetime": "2021-05-09T18:48:00",
+  "items": [
+    {
+      "name": "พละเบอร์รี่",
+      "price": 24.0,
+      "quantity": 1
+    },
+    {
+      "name": "มินิชันใส่กรลกEB",
+      "price": 24.0,
+      "quantity": 1
+    },
+    {
+      "name": "ลอีเน็กซ์บ็อซอฟแพ็ล",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "ปูใกอขนมกลตกรอบ",
+      "price": 20.0,
+      "quantity": 1
+    }
+  ],
+  "total": 88.0,
+  "currency": "THB"
+}

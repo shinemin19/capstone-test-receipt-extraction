@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 628,
+  "shop_name": "Retro Teahouse",
+  "datetime": "2025-11-22T13:51:00",
+  "items": [
+    {
+      "name": "Grass jelly with lime",
+      "price": 35.0,
+      "quantity": 1
+    },
+    {
+      "name": "Chicken Curry Set",
+      "price": 80.0,
+      "quantity": 1
+    },
+    {
+      "name": "Tofu salad",
+      "price": 50.0,
+      "quantity": 1
+    },
+    {
+      "name": "Noodle Thick (Nan Gyi Thoke)",
+      "price": 70.0,
+      "quantity": 1
+    },
+    {
+      "name": "Rakhaing Mont T",
+      "price": 45.0,
+      "quantity": 1
+    }
+  ],
+  "total": 280.0,
+  "currency": "THB"
+}

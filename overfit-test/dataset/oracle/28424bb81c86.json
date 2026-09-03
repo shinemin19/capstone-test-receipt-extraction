@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 903,
+  "shop_name": "7-Eleven",
+  "datetime": "2025-11-26T18:09:00",
+  "items": [
+    {
+      "name": "ไก่บาร์บีคิวไวท์ช",
+      "price": 29.0,
+      "quantity": 1
+    },
+    {
+      "name": "เต้กมูโร่ ตัสตาร์ต",
+      "price": 45.0,
+      "quantity": 1
+    },
+    {
+      "name": "ลูปาจุ๊ปส์ เมคลี่ชาวส์",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "หมึกกรุบเส้นบุกปรุงร",
+      "price": 25.0,
+      "quantity": 1
+    },
+    {
+      "name": "โกแก่ผลัสมึกข์นัทผส",
+      "price": 25.0,
+      "quantity": 1
+    }
+  ],
+  "total": 127.0,
+  "currency": "THB"
+}

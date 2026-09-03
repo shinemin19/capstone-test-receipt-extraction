@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1633,
+  "shop_name": "7-Eleven",
+  "datetime": "1968-11-10T22:59:00",
+  "items": [
+    {
+      "name": "ดราปั้มจังหวัด",
+      "price": 41.0,
+      "quantity": 1
+    },
+    {
+      "name": "บริยมสมา 5 มีท",
+      "price": 59.0,
+      "quantity": 1
+    }
+  ],
+  "total": 100.0,
+  "currency": "THB"
+}

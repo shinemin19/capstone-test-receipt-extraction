@@ -1,0 +1,30 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 757,
+  "shop_name": "7-Eleven",
+  "datetime": "2025-11-05T22:19:00",
+  "items": [
+    {
+      "name": "ลิตเติ้ลกู๊กเชฟชาม",
+      "price": 25.0,
+      "quantity": 1
+    },
+    {
+      "name": "ขนุน (ตัดแต่ง)",
+      "price": 37.0,
+      "quantity": 1
+    },
+    {
+      "name": "นมขาดมัน เนยพาสฯ",
+      "price": 13.0,
+      "quantity": 1
+    },
+    {
+      "name": "ผลอรี เอะสูเปอร์อัลต",
+      "price": 39.0,
+      "quantity": 1
+    }
+  ],
+  "total": 114.0,
+  "currency": "THB"
+}

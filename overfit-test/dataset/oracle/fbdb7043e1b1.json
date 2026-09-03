@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 719,
+  "shop_name": "KFC",
+  "datetime": "2025-11-22T00:40:00",
+  "items": [
+    {
+      "name": "HE SandersHit BM",
+      "price": 199.0,
+      "quantity": 1
+    },
+    {
+      "name": "Wingz Zabb",
+      "price": 49.0,
+      "quantity": 1
+    },
+    {
+      "name": "Pepsi [Refill]",
+      "price": 0.0,
+      "quantity": 1
+    }
+  ],
+  "total": 248.0,
+  "currency": "THB"
+}

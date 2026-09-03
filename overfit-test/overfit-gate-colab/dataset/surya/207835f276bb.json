@@ -1,0 +1,91 @@
+{
+  "text": "Kiosk Payment Receipt\nSID 03249<br>PID 901<br>TRID 90120251121172037562<br>REF 1Pc25112117208<br>OREF 163720406\nBTR 55113961<br>พ.ย. 21, 2025\n05:20:37\nthaigr\nSALE\n69\nCUSTOMER COPY",
+  "lines": [
+    {
+      "text": "Kiosk Payment Receipt",
+      "confidence": 0.934,
+      "bbox": [
+        395.0,
+        1073.0,
+        735.0,
+        1129.0
+      ]
+    },
+    {
+      "text": "SID 03249<br>PID 901<br>TRID 90120251121172037562<br>REF 1Pc25112117208<br>OREF 163720406",
+      "confidence": 0.996,
+      "bbox": [
+        307.0,
+        1177.0,
+        619.0,
+        1338.0
+      ]
+    },
+    {
+      "text": "BTR 55113961<br>พ.ย. 21, 2025",
+      "confidence": 0.986,
+      "bbox": [
+        310.0,
+        1349.0,
+        478.0,
+        1419.0
+      ]
+    },
+    {
+      "text": "05:20:37",
+      "confidence": 0.996,
+      "bbox": [
+        724.0,
+        1379.0,
+        830.0,
+        1413.0
+      ]
+    },
+    {
+      "text": "thaigr",
+      "confidence": 0.978,
+      "bbox": [
+        309.0,
+        1434.0,
+        414.0,
+        1480.0
+      ]
+    },
+    {
+      "text": "SALE",
+      "confidence": 0.66,
+      "bbox": [
+        308.0,
+        1495.0,
+        399.0,
+        1575.0
+      ]
+    },
+    {
+      "text": "69",
+      "confidence": 0.977,
+      "bbox": [
+        801.0,
+        1528.0,
+        843.0,
+        1566.0
+      ]
+    },
+    {
+      "text": "CUSTOMER COPY",
+      "confidence": 0.697,
+      "bbox": [
+        483.0,
+        1608.0,
+        650.0,
+        1645.0
+      ]
+    }
+  ],
+  "line_count": 8,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 11016
+}

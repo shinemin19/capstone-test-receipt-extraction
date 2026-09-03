@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 506,
+  "shop_name": "Ayar House Bar & Restaurant",
+  "datetime": "2025-11-16T18:00:00",
+  "items": [
+    {
+      "name": "Kyay Ohh Si Chat",
+      "price": 269.0,
+      "quantity": 1
+    },
+    {
+      "name": "Water/น้ำเปล่า",
+      "price": 20.0,
+      "quantity": 1
+    }
+  ],
+  "total": 319.0,
+  "currency": "THB"
+}

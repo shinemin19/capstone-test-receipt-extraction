@@ -1,0 +1,60 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1057,
+  "shop_name": "7-Eleven",
+  "datetime": "2024-11-24T21:48:00",
+  "items": [
+    {
+      "name": "กล้วยหอมทอง",
+      "price": 42.0,
+      "quantity": 1
+    },
+    {
+      "name": "คลับแซนด์วิช ทูน่า",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "ฮาฮาล์พเด็มเต็ม รส",
+      "price": 16.0,
+      "quantity": 1
+    },
+    {
+      "name": "ฮาฮาจัพเต็มเต็ม รส",
+      "price": 9.0,
+      "quantity": 1
+    },
+    {
+      "name": "คราปั้มจังพวัด",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "สิทธิ์แลกซื้อสุดคุ้มAMB",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "ลูปาลุ๊ปต์เกลล์ซาวต์",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "ฮโลดัสขนมชาไก่รสท",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "ส่วนอดคลับแซนด์วิชแฮมชีสสลั",
+      "price": 5.0,
+      "quantity": 1
+    },
+    {
+      "name": "8887711",
+      "price": 113.0,
+      "quantity": 1
+    }
+  ],
+  "total": 108.0,
+  "currency": "THB"
+}

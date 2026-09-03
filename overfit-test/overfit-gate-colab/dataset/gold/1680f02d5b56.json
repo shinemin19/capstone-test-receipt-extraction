@@ -1,0 +1,15 @@
+{
+  "shop_name": "Kamu Kamu Company Limited",
+  "date": "2025-11-04",
+  "items": [
+    {
+      "name": "Fresh Milk",
+      "price": "100.00"
+    },
+    {
+      "name": "Lemon Green Tea (PP)",
+      "price": "70.00"
+    }
+  ],
+  "total": "135.00"
+}

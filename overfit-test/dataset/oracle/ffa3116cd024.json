@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 487,
+  "shop_name": "7-Eleven",
+  "datetime": "2025-11-02T04:48:00",
+  "items": [
+    {
+      "name": "มาม่าคัน รสตัมยำกัง",
+      "price": 15.0,
+      "quantity": 1
+    }
+  ],
+  "total": 15.0,
+  "currency": "THB"
+}

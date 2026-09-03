@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 871,
+  "shop_name": "7-Eleven",
+  "datetime": "2568-11-01T10:29:00",
+  "items": [
+    {
+      "name": "ลิสเล็สกักเปฟปาม",
+      "price": 99.0,
+      "quantity": 1
+    },
+    {
+      "name": "แอฟนีเพอร์เจล กลิ่น",
+      "price": 25.0,
+      "quantity": 1
+    },
+    {
+      "name": "หลักกฤบเล้าเบกปรุง",
+      "price": 39.0,
+      "quantity": 1
+    },
+    {
+      "name": "ไล้กรอกล็อกมกก็มีส",
+      "price": 29.0,
+      "quantity": 1
+    },
+    {
+      "name": "iuninniñ EZYGO",
+      "price": 39.0,
+      "quantity": 1
+    }
+  ],
+  "total": 256.0,
+  "currency": "THB"
+}

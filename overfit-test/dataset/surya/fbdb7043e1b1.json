@@ -1,0 +1,321 @@
+{
+  "text": "QSA-KFC SUSCO PHUTHABUCHA<br>STORE#3249 TAX ID: 0105560127042\nTax Invoice (ABB) VAT Included POS ID: E030280002A1255 Invoice ID: 3249-902-0024695\n5203\nHost: Kiosk2\n22/11/2025\n5203\n12:40 AM\n9020073\nHE SandersHit BM\n199.00\n4 COB\nHS Piece (4 00.00)\n[2] Wingz Zabb<br>Pepsi [Refill]\n49.00\nEat In Total\n248.00\nTHAIQR SOK\n<b>B248.00</b>\nชื้อ 100 บ ครั้งถัดไปภายใน 30 วัน\nรุ้บวิ่งชีแช่บ 2 ชิ้น แสดงความคิดเห็น\nที่ www.kfclistensth.com ภายใน 3 วัน\nดูเงือนไข www.kfc.co.th\n--- Check Closed ---\nKiosk Payment Receipt\nSID 03249<br>PID 902<br>TRID 90220251122004027744<br>REF 2Pc25112200406<br>OREF 163746628\nBTR 55113962\n12:40:27\nW. II. 22. 2025\nthaigr\nSALE\n248",
+  "lines": [
+    {
+      "text": "QSA-KFC SUSCO PHUTHABUCHA<br>STORE#3249 TAX ID: 0105560127042",
+      "confidence": 0.914,
+      "bbox": [
+        330.0,
+        94.0,
+        657.0,
+        154.0
+      ]
+    },
+    {
+      "text": "Tax Invoice (ABB) VAT Included POS ID: E030280002A1255 Invoice ID: 3249-902-0024695",
+      "confidence": 0.994,
+      "bbox": [
+        278.0,
+        151.0,
+        598.0,
+        239.0
+      ]
+    },
+    {
+      "text": "5203",
+      "confidence": 0.992,
+      "bbox": [
+        518.0,
+        270.0,
+        632.0,
+        302.0
+      ]
+    },
+    {
+      "text": "Host: Kiosk2",
+      "confidence": 0.971,
+      "bbox": [
+        276.0,
+        311.0,
+        407.0,
+        338.0
+      ]
+    },
+    {
+      "text": "22/11/2025",
+      "confidence": 0.998,
+      "bbox": [
+        599.0,
+        322.0,
+        706.0,
+        352.0
+      ]
+    },
+    {
+      "text": "5203",
+      "confidence": 0.985,
+      "bbox": [
+        277.0,
+        336.0,
+        325.0,
+        356.0
+      ]
+    },
+    {
+      "text": "12:40 AM",
+      "confidence": 0.994,
+      "bbox": [
+        621.0,
+        348.0,
+        704.0,
+        373.0
+      ]
+    },
+    {
+      "text": "9020073",
+      "confidence": 0.997,
+      "bbox": [
+        630.0,
+        371.0,
+        704.0,
+        393.0
+      ]
+    },
+    {
+      "text": "HE SandersHit BM",
+      "confidence": 0.859,
+      "bbox": [
+        272.0,
+        400.0,
+        445.0,
+        429.0
+      ]
+    },
+    {
+      "text": "199.00",
+      "confidence": 0.985,
+      "bbox": [
+        638.0,
+        415.0,
+        706.0,
+        437.0
+      ]
+    },
+    {
+      "text": "4 COB",
+      "confidence": 0.955,
+      "bbox": [
+        284.0,
+        425.0,
+        342.0,
+        447.0
+      ]
+    },
+    {
+      "text": "HS Piece (4 00.00)",
+      "confidence": 0.964,
+      "bbox": [
+        283.0,
+        442.0,
+        494.0,
+        499.0
+      ]
+    },
+    {
+      "text": "[2] Wingz Zabb<br>Pepsi [Refill]",
+      "confidence": 0.98,
+      "bbox": [
+        270.0,
+        487.0,
+        434.0,
+        545.0
+      ]
+    },
+    {
+      "text": "49.00",
+      "confidence": 0.965,
+      "bbox": [
+        651.0,
+        527.0,
+        707.0,
+        549.0
+      ]
+    },
+    {
+      "text": "Eat In Total",
+      "confidence": 0.909,
+      "bbox": [
+        270.0,
+        588.0,
+        399.0,
+        616.0
+      ]
+    },
+    {
+      "text": "248.00",
+      "confidence": 0.988,
+      "bbox": [
+        641.0,
+        598.0,
+        708.0,
+        622.0
+      ]
+    },
+    {
+      "text": "THAIQR SOK",
+      "confidence": 0.856,
+      "bbox": [
+        269.0,
+        633.0,
+        380.0,
+        662.0
+      ]
+    },
+    {
+      "text": "<b>B248.00</b>",
+      "confidence": 0.739,
+      "bbox": [
+        632.0,
+        641.0,
+        710.0,
+        667.0
+      ]
+    },
+    {
+      "text": "ชื้อ 100 บ ครั้งถัดไปภายใน 30 วัน",
+      "confidence": 0.739,
+      "bbox": [
+        308.0,
+        731.0,
+        618.0,
+        787.0
+      ]
+    },
+    {
+      "text": "รุ้บวิ่งชีแช่บ 2 ชิ้น แสดงความคิดเห็น",
+      "confidence": 0.66,
+      "bbox": [
+        300.0,
+        780.0,
+        614.0,
+        813.0
+      ]
+    },
+    {
+      "text": "ที่ www.kfclistensth.com ภายใน 3 วัน",
+      "confidence": 0.959,
+      "bbox": [
+        299.0,
+        810.0,
+        660.0,
+        865.0
+      ]
+    },
+    {
+      "text": "ดูเงือนไข www.kfc.co.th",
+      "confidence": 0.933,
+      "bbox": [
+        361.0,
+        859.0,
+        595.0,
+        891.0
+      ]
+    },
+    {
+      "text": "--- Check Closed ---",
+      "confidence": 0.987,
+      "bbox": [
+        379.0,
+        1142.0,
+        594.0,
+        1167.0
+      ]
+    },
+    {
+      "text": "Kiosk Payment Receipt",
+      "confidence": 0.905,
+      "bbox": [
+        329.0,
+        1462.0,
+        645.0,
+        1502.0
+      ]
+    },
+    {
+      "text": "SID 03249<br>PID 902<br>TRID 90220251122004027744<br>REF 2Pc25112200406<br>OREF 163746628",
+      "confidence": 0.997,
+      "bbox": [
+        243.0,
+        1557.0,
+        538.0,
+        1707.0
+      ]
+    },
+    {
+      "text": "BTR 55113962",
+      "confidence": 0.968,
+      "bbox": [
+        246.0,
+        1723.0,
+        390.0,
+        1757.0
+      ]
+    },
+    {
+      "text": "12:40:27",
+      "confidence": 0.996,
+      "bbox": [
+        634.0,
+        1741.0,
+        727.0,
+        1768.0
+      ]
+    },
+    {
+      "text": "W. II. 22. 2025",
+      "confidence": 0.822,
+      "bbox": [
+        246.0,
+        1750.0,
+        402.0,
+        1779.0
+      ]
+    },
+    {
+      "text": "thaigr",
+      "confidence": 0.965,
+      "bbox": [
+        246.0,
+        1801.0,
+        344.0,
+        1834.0
+      ]
+    },
+    {
+      "text": "SALE",
+      "confidence": 0.888,
+      "bbox": [
+        246.0,
+        1853.0,
+        328.0,
+        1911.0
+      ]
+    },
+    {
+      "text": "248",
+      "confidence": 0.976,
+      "bbox": [
+        681.0,
+        1867.0,
+        729.0,
+        1895.0
+      ]
+    }
+  ],
+  "line_count": 31,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 13634
+}

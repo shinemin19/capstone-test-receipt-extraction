@@ -1,0 +1,351 @@
+{
+  "text": "Friendly Red's\nof Windham\n22 Haverhill Rd\nWindham NH\n603-437-7251\n07/21/2018\nServer: Giancarlo\n12:56 PM\n104/1\n10076\nGuests: 2\nReprint #: 1\n28.00\nCadillac Margarita (2 @14.00)\nPatron Silver\n14.00\nMaryland Crab Cakes\n12.00\nChicken Caprese\n10.00\nChix Parm Sandwich\n7.40\nBud Light (2 @3.70)\n71.40\nSubtotal\n6.43\nTax\n77.83\nTotal\n77.83\nBalance Due\nJoin us on\nFacebook &\nT",
+  "lines": [
+    {
+      "text": "Friendly Red's",
+      "confidence": 0.985,
+      "bbox": [
+        271.0,
+        76.0,
+        466.0,
+        103.0
+      ]
+    },
+    {
+      "text": "of Windham",
+      "confidence": 0.991,
+      "bbox": [
+        298.0,
+        109.0,
+        440.0,
+        135.0
+      ]
+    },
+    {
+      "text": "22 Haverhill Rd",
+      "confidence": 0.971,
+      "bbox": [
+        259.0,
+        143.0,
+        466.0,
+        168.0
+      ]
+    },
+    {
+      "text": "Windham NH",
+      "confidence": 0.955,
+      "bbox": [
+        298.0,
+        175.0,
+        442.0,
+        201.0
+      ]
+    },
+    {
+      "text": "603-437-7251",
+      "confidence": 0.99,
+      "bbox": [
+        286.0,
+        208.0,
+        451.0,
+        234.0
+      ]
+    },
+    {
+      "text": "07/21/2018",
+      "confidence": 0.989,
+      "bbox": [
+        518.0,
+        273.0,
+        658.0,
+        300.0
+      ]
+    },
+    {
+      "text": "Server: Giancarlo",
+      "confidence": 0.978,
+      "bbox": [
+        81.0,
+        276.0,
+        318.0,
+        305.0
+      ]
+    },
+    {
+      "text": "12:56 PM",
+      "confidence": 0.995,
+      "bbox": [
+        545.0,
+        305.0,
+        660.0,
+        332.0
+      ]
+    },
+    {
+      "text": "104/1",
+      "confidence": 0.925,
+      "bbox": [
+        81.0,
+        312.0,
+        150.0,
+        336.0
+      ]
+    },
+    {
+      "text": "10076",
+      "confidence": 0.989,
+      "bbox": [
+        585.0,
+        338.0,
+        659.0,
+        365.0
+      ]
+    },
+    {
+      "text": "Guests: 2",
+      "confidence": 0.962,
+      "bbox": [
+        81.0,
+        343.0,
+        236.0,
+        373.0
+      ]
+    },
+    {
+      "text": "Reprint #: 1",
+      "confidence": 0.954,
+      "bbox": [
+        80.0,
+        376.0,
+        250.0,
+        408.0
+      ]
+    },
+    {
+      "text": "28.00",
+      "confidence": 0.948,
+      "bbox": [
+        586.0,
+        438.0,
+        661.0,
+        462.0
+      ]
+    },
+    {
+      "text": "Cadillac Margarita (2 @14.00)",
+      "confidence": 0.986,
+      "bbox": [
+        81.0,
+        441.0,
+        477.0,
+        473.0
+      ]
+    },
+    {
+      "text": "Patron Silver",
+      "confidence": 0.98,
+      "bbox": [
+        91.0,
+        477.0,
+        305.0,
+        504.0
+      ]
+    },
+    {
+      "text": "14.00",
+      "confidence": 0.961,
+      "bbox": [
+        588.0,
+        504.0,
+        664.0,
+        530.0
+      ]
+    },
+    {
+      "text": "Maryland Crab Cakes",
+      "confidence": 0.965,
+      "bbox": [
+        81.0,
+        510.0,
+        350.0,
+        541.0
+      ]
+    },
+    {
+      "text": "12.00",
+      "confidence": 0.946,
+      "bbox": [
+        590.0,
+        538.0,
+        665.0,
+        564.0
+      ]
+    },
+    {
+      "text": "Chicken Caprese",
+      "confidence": 0.963,
+      "bbox": [
+        81.0,
+        547.0,
+        298.0,
+        572.0
+      ]
+    },
+    {
+      "text": "10.00",
+      "confidence": 0.969,
+      "bbox": [
+        591.0,
+        572.0,
+        666.0,
+        599.0
+      ]
+    },
+    {
+      "text": "Chix Parm Sandwich",
+      "confidence": 0.963,
+      "bbox": [
+        81.0,
+        577.0,
+        343.0,
+        608.0
+      ]
+    },
+    {
+      "text": "7.40",
+      "confidence": 0.95,
+      "bbox": [
+        600.0,
+        607.0,
+        667.0,
+        632.0
+      ]
+    },
+    {
+      "text": "Bud Light (2 @3.70)",
+      "confidence": 0.972,
+      "bbox": [
+        81.0,
+        608.0,
+        344.0,
+        646.0
+      ]
+    },
+    {
+      "text": "71.40",
+      "confidence": 0.96,
+      "bbox": [
+        593.0,
+        674.0,
+        670.0,
+        701.0
+      ]
+    },
+    {
+      "text": "Subtotal",
+      "confidence": 0.778,
+      "bbox": [
+        81.0,
+        682.0,
+        193.0,
+        710.0
+      ]
+    },
+    {
+      "text": "6.43",
+      "confidence": 0.951,
+      "bbox": [
+        607.0,
+        708.0,
+        670.0,
+        735.0
+      ]
+    },
+    {
+      "text": "Tax",
+      "confidence": 0.955,
+      "bbox": [
+        82.0,
+        720.0,
+        140.0,
+        742.0
+      ]
+    },
+    {
+      "text": "77.83",
+      "confidence": 0.951,
+      "bbox": [
+        595.0,
+        777.0,
+        672.0,
+        804.0
+      ]
+    },
+    {
+      "text": "Total",
+      "confidence": 0.801,
+      "bbox": [
+        83.0,
+        784.0,
+        154.0,
+        810.0
+      ]
+    },
+    {
+      "text": "77.83",
+      "confidence": 0.93,
+      "bbox": [
+        530.0,
+        845.0,
+        672.0,
+        876.0
+      ]
+    },
+    {
+      "text": "Balance Due",
+      "confidence": 0.881,
+      "bbox": [
+        86.0,
+        851.0,
+        398.0,
+        878.0
+      ]
+    },
+    {
+      "text": "Join us on",
+      "confidence": 0.956,
+      "bbox": [
+        306.0,
+        922.0,
+        450.0,
+        946.0
+      ]
+    },
+    {
+      "text": "Facebook &",
+      "confidence": 0.948,
+      "bbox": [
+        306.0,
+        955.0,
+        448.0,
+        980.0
+      ]
+    },
+    {
+      "text": "T",
+      "confidence": 0.689,
+      "bbox": [
+        310.0,
+        990.0,
+        391.0,
+        999.0
+      ]
+    }
+  ],
+  "line_count": 34,
+  "image_size": [
+    750,
+    1000
+  ],
+  "processing_time_ms": 13373
+}

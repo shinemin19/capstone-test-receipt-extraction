@@ -1,0 +1,241 @@
+{
+  "text": "STORE#3249 TAX ID: 0105560127042\nPOS ID: E XX XXXXXX XXXXXXX Invoice ID: 3249-071-0036648\nLM-616134243\nHost: ATO1\nLM-616134243\n10/11/2025\n12:04 AM\n710233\nImKhoom2_AG\n2 COB\n129.00\nHS Piece(2)\n[R]French fries<br>PEPSI 340 ML<br>Addon - None\nAggregator To 129.00\nLineMan #\nB129.00\nชื่อ 100 บ ครั้งถัดไปภายใน 30 วัน\nรับวิงซ์แช่บ 2 ชื้น แสดงความคิดเห็น\nที่ www.kfclistensth.com ภายใน 3 วัน\nดูเงื่อนไข www.kfc.co.th\nOrder Notes:<br>LM-4027-616134243\nLM-616134243\nAGGREGATOR ORDE",
+  "lines": [
+    {
+      "text": "STORE#3249 TAX ID: 0105560127042",
+      "confidence": 0.973,
+      "bbox": [
+        378.0,
+        365.0,
+        801.0,
+        453.0
+      ]
+    },
+    {
+      "text": "POS ID: E XX XXXXXX XXXXXXX Invoice ID: 3249-071-0036648",
+      "confidence": 0.974,
+      "bbox": [
+        319.0,
+        409.0,
+        737.0,
+        535.0
+      ]
+    },
+    {
+      "text": "LM-616134243",
+      "confidence": 0.99,
+      "bbox": [
+        355.0,
+        510.0,
+        782.0,
+        585.0
+      ]
+    },
+    {
+      "text": "Host: ATO1",
+      "confidence": 0.959,
+      "bbox": [
+        314.0,
+        552.0,
+        457.0,
+        600.0
+      ]
+    },
+    {
+      "text": "LM-616134243",
+      "confidence": 0.994,
+      "bbox": [
+        314.0,
+        582.0,
+        484.0,
+        623.0
+      ]
+    },
+    {
+      "text": "10/11/2025",
+      "confidence": 0.992,
+      "bbox": [
+        718.0,
+        589.0,
+        848.0,
+        625.0
+      ]
+    },
+    {
+      "text": "12:04 AM",
+      "confidence": 0.994,
+      "bbox": [
+        742.0,
+        617.0,
+        847.0,
+        655.0
+      ]
+    },
+    {
+      "text": "710233",
+      "confidence": 0.994,
+      "bbox": [
+        766.0,
+        648.0,
+        845.0,
+        684.0
+      ]
+    },
+    {
+      "text": "ImKhoom2_AG",
+      "confidence": 0.854,
+      "bbox": [
+        313.0,
+        655.0,
+        467.0,
+        694.0
+      ]
+    },
+    {
+      "text": "2 COB",
+      "confidence": 0.968,
+      "bbox": [
+        320.0,
+        682.0,
+        399.0,
+        720.0
+      ]
+    },
+    {
+      "text": "129.00",
+      "confidence": 0.981,
+      "bbox": [
+        766.0,
+        687.0,
+        842.0,
+        717.0
+      ]
+    },
+    {
+      "text": "HS Piece(2)",
+      "confidence": 0.927,
+      "bbox": [
+        346.0,
+        710.0,
+        502.0,
+        763.0
+      ]
+    },
+    {
+      "text": "[R]French fries<br>PEPSI 340 ML<br>Addon - None",
+      "confidence": 0.998,
+      "bbox": [
+        315.0,
+        736.0,
+        531.0,
+        851.0
+      ]
+    },
+    {
+      "text": "Aggregator To 129.00",
+      "confidence": 0.996,
+      "bbox": [
+        301.0,
+        854.0,
+        834.0,
+        910.0
+      ]
+    },
+    {
+      "text": "LineMan #",
+      "confidence": 0.992,
+      "bbox": [
+        299.0,
+        912.0,
+        465.0,
+        944.0
+      ]
+    },
+    {
+      "text": "B129.00",
+      "confidence": 0.664,
+      "bbox": [
+        657.0,
+        919.0,
+        834.0,
+        968.0
+      ]
+    },
+    {
+      "text": "ชื่อ 100 บ ครั้งถัดไปภายใน 30 วัน",
+      "confidence": 0.867,
+      "bbox": [
+        376.0,
+        1000.0,
+        732.0,
+        1052.0
+      ]
+    },
+    {
+      "text": "รับวิงซ์แช่บ 2 ชื้น แสดงความคิดเห็น",
+      "confidence": 0.985,
+      "bbox": [
+        378.0,
+        1045.0,
+        724.0,
+        1086.0
+      ]
+    },
+    {
+      "text": "ที่ www.kfclistensth.com ภายใน 3 วัน",
+      "confidence": 0.947,
+      "bbox": [
+        336.0,
+        1085.0,
+        750.0,
+        1114.0
+      ]
+    },
+    {
+      "text": "ดูเงื่อนไข www.kfc.co.th",
+      "confidence": 0.992,
+      "bbox": [
+        410.0,
+        1117.0,
+        668.0,
+        1148.0
+      ]
+    },
+    {
+      "text": "Order Notes:<br>LM-4027-616134243",
+      "confidence": 0.913,
+      "bbox": [
+        279.0,
+        1356.0,
+        593.0,
+        1452.0
+      ]
+    },
+    {
+      "text": "LM-616134243",
+      "confidence": 0.99,
+      "bbox": [
+        273.0,
+        1442.0,
+        560.0,
+        1489.0
+      ]
+    },
+    {
+      "text": "AGGREGATOR ORDE",
+      "confidence": 0.991,
+      "bbox": [
+        263.0,
+        1477.0,
+        744.0,
+        1570.0
+      ]
+    }
+  ],
+  "line_count": 23,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 15249
+}

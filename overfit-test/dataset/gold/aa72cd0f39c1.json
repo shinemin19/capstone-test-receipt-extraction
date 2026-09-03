@@ -1,0 +1,15 @@
+{
+  "shop_name": "Prachomklao Thonburi Book Center",
+  "date": "2025-11-24",
+  "items": [
+    {
+      "name": "ซายแขนยาว X",
+      "price": "250.00"
+    },
+    {
+      "name": "รบสวนลด CasioFX991CW",
+      "price": "250.00"
+    }
+  ],
+  "total": "500.00"
+}

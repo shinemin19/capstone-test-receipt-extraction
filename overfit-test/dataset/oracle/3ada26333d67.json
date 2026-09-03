@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 461,
+  "shop_name": "Cafe Amazon",
+  "datetime": "2025-04-11T14:33:00",
+  "items": [
+    {
+      "name": "ข็อกโกแลด เย็น",
+      "price": 55.0,
+      "quantity": 1
+    }
+  ],
+  "total": 55.0,
+  "currency": "THB"
+}

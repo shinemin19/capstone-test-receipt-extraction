@@ -1,0 +1,211 @@
+{
+  "text": "OSA-KFC SUSCO PHUTHABUCHA<br>STORE#3249 TAX ID: 0105560127042\nTax Invoice (ABB) VAT Included POS ID: E030280002A1256 Invoice ID: 3249-903-0021160\n5161\n08/11/2025<br>1:01 AM\nHost: Kiosk3\n5161\n9030059\n159.00\nBOX COB\n2 COB\nHS Piece (2 @0.00)\n[2] Wingz Zabb\n1 PC Egg Tart\n[R]French fries\nPepsi [Refil]]\nEat In Total\n159.00\nTHAIGR SOK\n<b>B159.00</b>\nชื่อ 100 บ ครั้งถัดไปภายใน 30 วัน\nรับวิ่งซ์แช่บ 2 ชิ้น แสดงความคิดเห็น\nที่ www.kfclistensth.com ภายใน 3 วัน\nดูเงือนไข www.kfc.co.th\n--- Check Closed ---",
+  "lines": [
+    {
+      "text": "OSA-KFC SUSCO PHUTHABUCHA<br>STORE#3249 TAX ID: 0105560127042",
+      "confidence": 0.953,
+      "bbox": [
+        432.0,
+        478.0,
+        769.0,
+        546.0
+      ]
+    },
+    {
+      "text": "Tax Invoice (ABB) VAT Included POS ID: E030280002A1256 Invoice ID: 3249-903-0021160",
+      "confidence": 0.996,
+      "bbox": [
+        380.0,
+        547.0,
+        709.0,
+        632.0
+      ]
+    },
+    {
+      "text": "5161",
+      "confidence": 0.983,
+      "bbox": [
+        628.0,
+        660.0,
+        737.0,
+        693.0
+      ]
+    },
+    {
+      "text": "08/11/2025<br>1:01 AM",
+      "confidence": 0.995,
+      "bbox": [
+        712.0,
+        710.0,
+        824.0,
+        766.0
+      ]
+    },
+    {
+      "text": "Host: Kiosk3",
+      "confidence": 0.945,
+      "bbox": [
+        378.0,
+        715.0,
+        508.0,
+        744.0
+      ]
+    },
+    {
+      "text": "5161",
+      "confidence": 0.993,
+      "bbox": [
+        378.0,
+        739.0,
+        428.0,
+        764.0
+      ]
+    },
+    {
+      "text": "9030059",
+      "confidence": 0.998,
+      "bbox": [
+        745.0,
+        759.0,
+        824.0,
+        786.0
+      ]
+    },
+    {
+      "text": "159.00",
+      "confidence": 0.986,
+      "bbox": [
+        756.0,
+        807.0,
+        825.0,
+        835.0
+      ]
+    },
+    {
+      "text": "BOX COB",
+      "confidence": 0.773,
+      "bbox": [
+        376.0,
+        808.0,
+        454.0,
+        835.0
+      ]
+    },
+    {
+      "text": "2 COB",
+      "confidence": 0.922,
+      "bbox": [
+        386.0,
+        831.0,
+        447.0,
+        858.0
+      ]
+    },
+    {
+      "text": "HS Piece (2 @0.00)\n[2] Wingz Zabb\n1 PC Egg Tart\n[R]French fries\nPepsi [Refil]]",
+      "confidence": 0.97,
+      "bbox": [
+        380.0,
+        847.0,
+        601.0,
+        988.0
+      ]
+    },
+    {
+      "text": "Eat In Total",
+      "confidence": 0.92,
+      "bbox": [
+        368.0,
+        1027.0,
+        503.0,
+        1057.0
+      ]
+    },
+    {
+      "text": "159.00",
+      "confidence": 0.986,
+      "bbox": [
+        757.0,
+        1032.0,
+        829.0,
+        1059.0
+      ]
+    },
+    {
+      "text": "THAIGR SOK",
+      "confidence": 0.833,
+      "bbox": [
+        368.0,
+        1077.0,
+        481.0,
+        1104.0
+      ]
+    },
+    {
+      "text": "<b>B159.00</b>",
+      "confidence": 0.786,
+      "bbox": [
+        749.0,
+        1081.0,
+        832.0,
+        1109.0
+      ]
+    },
+    {
+      "text": "ชื่อ 100 บ ครั้งถัดไปภายใน 30 วัน",
+      "confidence": 0.863,
+      "bbox": [
+        406.0,
+        1184.0,
+        734.0,
+        1237.0
+      ]
+    },
+    {
+      "text": "รับวิ่งซ์แช่บ 2 ชิ้น แสดงความคิดเห็น",
+      "confidence": 0.994,
+      "bbox": [
+        396.0,
+        1226.0,
+        732.0,
+        1275.0
+      ]
+    },
+    {
+      "text": "ที่ www.kfclistensth.com ภายใน 3 วัน",
+      "confidence": 0.928,
+      "bbox": [
+        392.0,
+        1269.0,
+        783.0,
+        1325.0
+      ]
+    },
+    {
+      "text": "ดูเงือนไข www.kfc.co.th",
+      "confidence": 0.992,
+      "bbox": [
+        461.0,
+        1319.0,
+        712.0,
+        1360.0
+      ]
+    },
+    {
+      "text": "--- Check Closed ---",
+      "confidence": 0.989,
+      "bbox": [
+        481.0,
+        1643.0,
+        717.0,
+        1679.0
+      ]
+    }
+  ],
+  "line_count": 20,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 9838
+}

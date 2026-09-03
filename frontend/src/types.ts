@@ -40,3 +40,33 @@ export interface ExtractedReceipt {
   error?: string;
   raw?: string;
 }
+
+export type Category =
+  | "Food & Dining"
+  | "Groceries"
+  | "Transport"
+  | "Shopping"
+  | "Health & Wellness"
+  | "Bills & Utilities"
+  | "Entertainment"
+  | "Education";
+
+export interface Categorization {
+  item_name: string;
+  category: Category | null;
+  subcategory: string | null;
+  confidence: number;
+  step: number;
+  method: string;
+  matched_on: string | null;
+  needs_review: boolean;
+}
+
+export interface CategorizedItem extends ExtractedItem {
+  categorization: Categorization;
+}
+
+export interface CategorizeResponse {
+  items: CategorizedItem[];
+  db_stats: { products: number; brands: number; keywords: number };
+}

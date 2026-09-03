@@ -1,0 +1,60 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1369,
+  "shop_name": "7-Eleven",
+  "datetime": "2023-11-13T18:58:00",
+  "items": [
+    {
+      "name": "บิบิมบับ (ข้าวยำเกา",
+      "price": 49.0,
+      "quantity": 1
+    },
+    {
+      "name": "ข้าวสวยหอมมะลิ(ถ้ว",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "แซนด์วิชไส้ช็อกโกแล",
+      "price": 10.5,
+      "quantity": 1
+    },
+    {
+      "name": "บัตเตอร์บันไส์เนยน้ำ",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "ข้าวตั้งหน้ากุ้งเจ้าสั่ว",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "Hเอ็ม-150 ไฮว์ตามิ",
+      "price": 12.0,
+      "quantity": 1
+    },
+    {
+      "name": "เลเบอร์เด็กรสใบเห",
+      "price": 14.0,
+      "quantity": 1
+    },
+    {
+      "name": "กล้วยหอมทองแบ็กคู่",
+      "price": 12.0,
+      "quantity": 1
+    },
+    {
+      "name": "Hแดรกเกอร์เนลี่รส",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "Hริกดี่ย์หมากฝรั่งรสเ",
+      "price": 1.0,
+      "quantity": 1
+    }
+  ],
+  "total": 187.5,
+  "currency": "THB"
+}

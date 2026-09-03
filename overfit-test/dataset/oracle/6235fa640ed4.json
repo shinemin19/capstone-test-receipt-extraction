@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 660,
+  "shop_name": "7-Eleven",
+  "datetime": "2022-11-22T23:54:00",
+  "items": [
+    {
+      "name": "มาม่าบิ๊กคัน ออเรียน",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "โค้กไม่มีน้ำตาล 510",
+      "price": 19.0,
+      "quantity": 1
+    }
+  ],
+  "total": 39.0,
+  "currency": "THB"
+}

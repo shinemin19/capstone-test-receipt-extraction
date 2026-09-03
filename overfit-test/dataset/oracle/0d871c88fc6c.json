@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 676,
+  "shop_name": "7-Eleven",
+  "datetime": "2025-11-16T22:45:00",
+  "items": [
+    {
+      "name": "เวฟด็อกไก่หอม",
+      "price": 30.0,
+      "quantity": 1
+    },
+    {
+      "name": "อันยังชอง ฮอดชิค",
+      "price": 55.0,
+      "quantity": 1
+    },
+    {
+      "name": "ดราปั้มจังหวัด",
+      "price": 0.0,
+      "quantity": 1
+    }
+  ],
+  "total": 85.0,
+  "currency": "THB"
+}

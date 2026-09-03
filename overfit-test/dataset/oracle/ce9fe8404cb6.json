@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 569,
+  "shop_name": "BOOTS HEALTH & BEAUTY",
+  "datetime": "2025-10-26T16:52:00",
+  "items": [
+    {
+      "name": "VSL INTER LIP COLO",
+      "price": 129.0,
+      "quantity": 1
+    },
+    {
+      "name": "SMC MIZUMI CICA CA",
+      "price": 119.0,
+      "quantity": 2
+    }
+  ],
+  "total": 214.0,
+  "currency": "THB"
+}

@@ -1,0 +1,191 @@
+{
+  "text": "CP ALL, 7-Eleven ซออวัฒนางศ์ (08031)\nTAX#0107542000011 (VAT Included)\nVat Code 06187 POS#E030280002A0122\nใบเสร็จรับเงิน/ใบกำกับภาพื่ออ่างอ่อ\n14.00\nHน้ำตื่มคริสตัล 1500\n1\n14.00\n1 ชิ้น\nออลสุทธิ\n6.00\n20.00\nเงินสด/เงินทอน\n10/11/68 23:02\nR#0001911478P4 :0803101\n** ศูนธ์ลูกจำสัมพันธ์ 0-2826-7744 <b>*</b>*\n11000\nThe second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second s",
+  "lines": [
+    {
+      "text": "CP ALL, 7-Eleven ซออวัฒนางศ์ (08031)",
+      "confidence": 0.972,
+      "bbox": [
+        204.0,
+        893.0,
+        672.0,
+        951.0
+      ]
+    },
+    {
+      "text": "TAX#0107542000011 (VAT Included)",
+      "confidence": 0.996,
+      "bbox": [
+        217.0,
+        933.0,
+        672.0,
+        990.0
+      ]
+    },
+    {
+      "text": "Vat Code 06187 POS#E030280002A0122",
+      "confidence": 0.984,
+      "bbox": [
+        206.0,
+        971.0,
+        694.0,
+        1034.0
+      ]
+    },
+    {
+      "text": "ใบเสร็จรับเงิน/ใบกำกับภาพื่ออ่างอ่อ",
+      "confidence": 0.675,
+      "bbox": [
+        246.0,
+        1027.0,
+        637.0,
+        1087.0
+      ]
+    },
+    {
+      "text": "14.00",
+      "confidence": 0.993,
+      "bbox": [
+        640.0,
+        1074.0,
+        715.0,
+        1107.0
+      ]
+    },
+    {
+      "text": "Hน้ำตื่มคริสตัล 1500",
+      "confidence": 0.713,
+      "bbox": [
+        227.0,
+        1076.0,
+        451.0,
+        1128.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.991,
+      "bbox": [
+        171.0,
+        1096.0,
+        191.0,
+        1125.0
+      ]
+    },
+    {
+      "text": "14.00",
+      "confidence": 0.991,
+      "bbox": [
+        501.0,
+        1120.0,
+        577.0,
+        1155.0
+      ]
+    },
+    {
+      "text": "1 ชิ้น",
+      "confidence": 0.582,
+      "bbox": [
+        315.0,
+        1125.0,
+        380.0,
+        1161.0
+      ]
+    },
+    {
+      "text": "ออลสุทธิ",
+      "confidence": 0.399,
+      "bbox": [
+        173.0,
+        1129.0,
+        274.0,
+        1176.0
+      ]
+    },
+    {
+      "text": "6.00",
+      "confidence": 0.984,
+      "bbox": [
+        658.0,
+        1152.0,
+        720.0,
+        1192.0
+      ]
+    },
+    {
+      "text": "20.00",
+      "confidence": 0.996,
+      "bbox": [
+        503.0,
+        1158.0,
+        579.0,
+        1197.0
+      ]
+    },
+    {
+      "text": "เงินสด/เงินทอน",
+      "confidence": 0.836,
+      "bbox": [
+        174.0,
+        1172.0,
+        353.0,
+        1212.0
+      ]
+    },
+    {
+      "text": "10/11/68 23:02",
+      "confidence": 0.994,
+      "bbox": [
+        540.0,
+        1191.0,
+        750.0,
+        1237.0
+      ]
+    },
+    {
+      "text": "R#0001911478P4 :0803101",
+      "confidence": 0.994,
+      "bbox": [
+        175.0,
+        1198.0,
+        524.0,
+        1255.0
+      ]
+    },
+    {
+      "text": "** ศูนธ์ลูกจำสัมพันธ์ 0-2826-7744 <b>*</b>*",
+      "confidence": 0.916,
+      "bbox": [
+        242.0,
+        1223.0,
+        676.0,
+        1299.0
+      ]
+    },
+    {
+      "text": "11000",
+      "confidence": 0.469,
+      "bbox": [
+        675.0,
+        1279.0,
+        749.0,
+        1309.0
+      ]
+    },
+    {
+      "text": "The second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second s",
+      "confidence": 0.971,
+      "bbox": [
+        604.0,
+        1437.0,
+        748.0,
+        1645.0
+      ]
+    }
+  ],
+  "line_count": 18,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 19205
+}

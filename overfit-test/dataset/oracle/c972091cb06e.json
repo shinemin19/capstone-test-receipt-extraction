@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 507,
+  "shop_name": "7-Eleven",
+  "datetime": "1968-11-10T23:02:00",
+  "items": [
+    {
+      "name": "น้ำตื่มคริสตัล",
+      "price": 14.0,
+      "quantity": 1
+    }
+  ],
+  "total": 20.0,
+  "currency": "THB"
+}

@@ -1,0 +1,15 @@
+{
+  "shop_name": "After You",
+  "date": "2025-11-07",
+  "items": [
+    {
+      "name": "Baby two tone kakigori",
+      "price": "205.00"
+    },
+    {
+      "name": "Strawberry Crumble (Ice Cream)",
+      "price": "195.00"
+    }
+  ],
+  "total": "400.00"
+}

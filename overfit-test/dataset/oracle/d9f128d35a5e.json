@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 794,
+  "shop_name": "7-Eleven",
+  "datetime": "2022-03-10T13:55:50",
+  "items": [
+    {
+      "name": "Gulp 7Elc Marcos 22oz",
+      "price": 35.0,
+      "quantity": 1
+    },
+    {
+      "name": "2022 7Elec Juice+4",
+      "price": 4.0,
+      "quantity": 1
+    },
+    {
+      "name": "Rite N Lite Rtb 250ml",
+      "price": 26.0,
+      "quantity": 2
+    }
+  ],
+  "total": 100.0,
+  "currency": "PHP"
+}

@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 602,
+  "shop_name": "7-Eleven",
+  "datetime": "2023-11-29T22:21:00",
+  "items": [
+    {
+      "name": "เพสโตแผ่นหยักรสป",
+      "price": 22.0,
+      "quantity": 1
+    },
+    {
+      "name": "เค้กชีฟฟอนกลิ่นใบเต",
+      "price": 39.0,
+      "quantity": 1
+    },
+    {
+      "name": "หรูมันนี้วอล เล็ท",
+      "price": 61.0,
+      "quantity": 1
+    }
+  ],
+  "total": 122.0,
+  "currency": "THB"
+}

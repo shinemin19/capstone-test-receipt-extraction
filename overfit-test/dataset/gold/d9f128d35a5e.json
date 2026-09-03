@@ -1,0 +1,19 @@
+{
+  "shop_name": "7-Eleven",
+  "date": "2022-10-03",
+  "items": [
+    {
+      "name": "Gulp 7Elc Marcos 22oz",
+      "price": "35.00"
+    },
+    {
+      "name": "2022 7Elec Juice+4",
+      "price": "4.00"
+    },
+    {
+      "name": "Rite N Lite Rtb 250ml",
+      "price": "52.00"
+    }
+  ],
+  "total": "91.00"
+}

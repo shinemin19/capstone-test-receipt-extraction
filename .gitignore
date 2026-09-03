@@ -9,3 +9,8 @@ dist/
 build/
 .DS_Store
 *.ipynb_checkpoints/
+mycents-data/raw/
+
+# Archives of the receipt sets, redundant with the extracted rec1/ and rec2/
+# folders that are committed alongside them. ~16 MB git would keep forever.
+mycents-data/ocr_test/receipts/*.zip

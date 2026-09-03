@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 539,
+  "shop_name": "Kamu Kamu Company Limited",
+  "datetime": "2025-11-04T12:16:27",
+  "items": [
+    {
+      "name": "Fresh Milk",
+      "price": 100.0,
+      "quantity": 1
+    },
+    {
+      "name": "Sugar 50%",
+      "price": 70.0,
+      "quantity": 2
+    },
+    {
+      "name": "Lemon Green Tea (PP)",
+      "price": 170.0,
+      "quantity": 1
+    }
+  ],
+  "total": 126.17,
+  "currency": "THB"
+}

@@ -1,0 +1,23 @@
+{
+  "shop_name": "Ayar House Bar & Restaurant",
+  "date": "2025-11-16",
+  "items": [
+    {
+      "name": "Kyay Ohh Si Chat",
+      "price": "269.00"
+    },
+    {
+      "name": "Water/น้ำเปล่า",
+      "price": "20.00"
+    },
+    {
+      "name": "Service Charge (3%)",
+      "price": "8.67"
+    },
+    {
+      "name": "VAT(7%)",
+      "price": "20.84"
+    }
+  ],
+  "total": "319.00"
+}

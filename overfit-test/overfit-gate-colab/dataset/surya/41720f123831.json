@@ -1,0 +1,671 @@
+{
+  "text": "Check-out Ticket\nOR\nTEA HOUSE\nCops lock\nRetro Teahouse\nTable Number: 2\nOrder Number: 176379367487295248\nTransaction Number/Table Number:\n0015\nOrder Type: Dine-In\nCheck-out Time: 22/11/2025 13:51\nControl\n:04\nCashler: เจ้าของร้าน\nOrder Source: POS Order\nSN: DE23247440306\nOption\nTotal\nPrice Quantit\nItem\nγ\n35.00\nGrass jelly wit 35.00\nh lime\n80.00\n1\nChicken Curry S 80.00\net\n- 1\n50.00\n1\n50.00\ntofu salad\n- salad\n70.00\n1\nNoodle Thick (N 70.00\nann Gyi Thoke)\n- Chicken\nRakhaing Mont T 45.00\n1\n45.00\n1\n- 1\n5\n280.00\nTotal\nDiscount Details\n0.00\n0.00\nSub Total\n280 00\nVAT\n0.00\nTip\n0.00\nPackaging Fee\n0.00\nAmount Due\n280.00\nPayment Method\nCash\nCash\n280 00\nPald Amount\n280.00",
+  "lines": [
+    {
+      "text": "Check-out Ticket",
+      "confidence": 0.994,
+      "bbox": [
+        359.0,
+        36.0,
+        642.0,
+        69.0
+      ]
+    },
+    {
+      "text": "OR",
+      "confidence": 0.76,
+      "bbox": [
+        464.0,
+        218.0,
+        614.0,
+        290.0
+      ]
+    },
+    {
+      "text": "TEA HOUSE",
+      "confidence": 0.611,
+      "bbox": [
+        435.0,
+        308.0,
+        579.0,
+        338.0
+      ]
+    },
+    {
+      "text": "Cops lock",
+      "confidence": 0.836,
+      "bbox": [
+        962.0,
+        301.0,
+        1080.0,
+        446.0
+      ]
+    },
+    {
+      "text": "Retro Teahouse",
+      "confidence": 0.835,
+      "bbox": [
+        383.0,
+        392.0,
+        630.0,
+        429.0
+      ]
+    },
+    {
+      "text": "Table Number: 2",
+      "confidence": 0.98,
+      "bbox": [
+        265.0,
+        459.0,
+        502.0,
+        493.0
+      ]
+    },
+    {
+      "text": "Order Number: 176379367487295248",
+      "confidence": 0.994,
+      "bbox": [
+        265.0,
+        481.0,
+        746.0,
+        538.0
+      ]
+    },
+    {
+      "text": "Transaction Number/Table Number:",
+      "confidence": 0.991,
+      "bbox": [
+        267.0,
+        559.0,
+        744.0,
+        605.0
+      ]
+    },
+    {
+      "text": "0015",
+      "confidence": 0.974,
+      "bbox": [
+        285.0,
+        601.0,
+        350.0,
+        628.0
+      ]
+    },
+    {
+      "text": "Order Type: Dine-In",
+      "confidence": 0.991,
+      "bbox": [
+        268.0,
+        636.0,
+        562.0,
+        673.0
+      ]
+    },
+    {
+      "text": "Check-out Time: 22/11/2025 13:51",
+      "confidence": 0.987,
+      "bbox": [
+        271.0,
+        662.0,
+        750.0,
+        710.0
+      ]
+    },
+    {
+      "text": "Control",
+      "confidence": 0.858,
+      "bbox": [
+        835.0,
+        667.0,
+        936.0,
+        784.0
+      ]
+    },
+    {
+      "text": ":04",
+      "confidence": 0.993,
+      "bbox": [
+        273.0,
+        707.0,
+        324.0,
+        736.0
+      ]
+    },
+    {
+      "text": "Cashler: เจ้าของร้าน",
+      "confidence": 0.992,
+      "bbox": [
+        271.0,
+        744.0,
+        553.0,
+        776.0
+      ]
+    },
+    {
+      "text": "Order Source: POS Order",
+      "confidence": 0.989,
+      "bbox": [
+        271.0,
+        778.0,
+        621.0,
+        813.0
+      ]
+    },
+    {
+      "text": "SN: DE23247440306",
+      "confidence": 0.995,
+      "bbox": [
+        272.0,
+        814.0,
+        518.0,
+        846.0
+      ]
+    },
+    {
+      "text": "Option",
+      "confidence": 0.506,
+      "bbox": [
+        960.0,
+        810.0,
+        1053.0,
+        912.0
+      ]
+    },
+    {
+      "text": "Total",
+      "confidence": 0.834,
+      "bbox": [
+        682.0,
+        868.0,
+        750.0,
+        896.0
+      ]
+    },
+    {
+      "text": "Price Quantit",
+      "confidence": 0.897,
+      "bbox": [
+        475.0,
+        872.0,
+        652.0,
+        905.0
+      ]
+    },
+    {
+      "text": "Item",
+      "confidence": 0.841,
+      "bbox": [
+        272.0,
+        882.0,
+        332.0,
+        907.0
+      ]
+    },
+    {
+      "text": "γ",
+      "confidence": 0.809,
+      "bbox": [
+        601.0,
+        915.0,
+        612.0,
+        934.0
+      ]
+    },
+    {
+      "text": "35.00",
+      "confidence": 0.977,
+      "bbox": [
+        685.0,
+        931.0,
+        752.0,
+        958.0
+      ]
+    },
+    {
+      "text": "Grass jelly wit 35.00",
+      "confidence": 0.981,
+      "bbox": [
+        275.0,
+        939.0,
+        546.0,
+        972.0
+      ]
+    },
+    {
+      "text": "h lime",
+      "confidence": 0.979,
+      "bbox": [
+        275.0,
+        975.0,
+        357.0,
+        1000.0
+      ]
+    },
+    {
+      "text": "80.00",
+      "confidence": 0.97,
+      "bbox": [
+        686.0,
+        994.0,
+        753.0,
+        1021.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.993,
+      "bbox": [
+        599.0,
+        1002.0,
+        613.0,
+        1022.0
+      ]
+    },
+    {
+      "text": "Chicken Curry S 80.00",
+      "confidence": 0.98,
+      "bbox": [
+        276.0,
+        1000.0,
+        547.0,
+        1034.0
+      ]
+    },
+    {
+      "text": "et",
+      "confidence": 0.94,
+      "bbox": [
+        278.0,
+        1039.0,
+        309.0,
+        1063.0
+      ]
+    },
+    {
+      "text": "- 1",
+      "confidence": 0.888,
+      "bbox": [
+        306.0,
+        1073.0,
+        342.0,
+        1090.0
+      ]
+    },
+    {
+      "text": "50.00",
+      "confidence": 0.893,
+      "bbox": [
+        688.0,
+        1089.0,
+        756.0,
+        1115.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.99,
+      "bbox": [
+        603.0,
+        1092.0,
+        618.0,
+        1117.0
+      ]
+    },
+    {
+      "text": "50.00",
+      "confidence": 0.957,
+      "bbox": [
+        478.0,
+        1092.0,
+        549.0,
+        1120.0
+      ]
+    },
+    {
+      "text": "tofu salad",
+      "confidence": 0.998,
+      "bbox": [
+        277.0,
+        1095.0,
+        480.0,
+        1127.0
+      ]
+    },
+    {
+      "text": "- salad",
+      "confidence": 0.932,
+      "bbox": [
+        304.0,
+        1128.0,
+        399.0,
+        1159.0
+      ]
+    },
+    {
+      "text": "70.00",
+      "confidence": 0.98,
+      "bbox": [
+        687.0,
+        1154.0,
+        755.0,
+        1181.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.988,
+      "bbox": [
+        602.0,
+        1155.0,
+        620.0,
+        1181.0
+      ]
+    },
+    {
+      "text": "Noodle Thick (N 70.00",
+      "confidence": 0.998,
+      "bbox": [
+        278.0,
+        1153.0,
+        554.0,
+        1195.0
+      ]
+    },
+    {
+      "text": "ann Gyi Thoke)",
+      "confidence": 0.997,
+      "bbox": [
+        280.0,
+        1192.0,
+        460.0,
+        1226.0
+      ]
+    },
+    {
+      "text": "- Chicken",
+      "confidence": 0.852,
+      "bbox": [
+        306.0,
+        1222.0,
+        426.0,
+        1257.0
+      ]
+    },
+    {
+      "text": "Rakhaing Mont T 45.00",
+      "confidence": 0.987,
+      "bbox": [
+        281.0,
+        1245.0,
+        572.0,
+        1296.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.978,
+      "bbox": [
+        602.0,
+        1251.0,
+        684.0,
+        1278.0
+      ]
+    },
+    {
+      "text": "45.00",
+      "confidence": 0.973,
+      "bbox": [
+        683.0,
+        1251.0,
+        754.0,
+        1281.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.98,
+      "bbox": [
+        282.0,
+        1299.0,
+        301.0,
+        1323.0
+      ]
+    },
+    {
+      "text": "- 1",
+      "confidence": 0.672,
+      "bbox": [
+        311.0,
+        1327.0,
+        350.0,
+        1353.0
+      ]
+    },
+    {
+      "text": "5",
+      "confidence": 0.915,
+      "bbox": [
+        603.0,
+        1344.0,
+        621.0,
+        1373.0
+      ]
+    },
+    {
+      "text": "280.00",
+      "confidence": 0.979,
+      "bbox": [
+        675.0,
+        1351.0,
+        757.0,
+        1379.0
+      ]
+    },
+    {
+      "text": "Total",
+      "confidence": 0.826,
+      "bbox": [
+        280.0,
+        1362.0,
+        351.0,
+        1392.0
+      ]
+    },
+    {
+      "text": "Discount Details",
+      "confidence": 0.881,
+      "bbox": [
+        277.0,
+        1402.0,
+        488.0,
+        1448.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.957,
+      "bbox": [
+        705.0,
+        1416.0,
+        763.0,
+        1445.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.957,
+      "bbox": [
+        707.0,
+        1451.0,
+        765.0,
+        1480.0
+      ]
+    },
+    {
+      "text": "Sub Total",
+      "confidence": 0.86,
+      "bbox": [
+        274.0,
+        1475.0,
+        394.0,
+        1506.0
+      ]
+    },
+    {
+      "text": "280 00",
+      "confidence": 0.983,
+      "bbox": [
+        682.0,
+        1483.0,
+        766.0,
+        1515.0
+      ]
+    },
+    {
+      "text": "VAT",
+      "confidence": 0.913,
+      "bbox": [
+        274.0,
+        1510.0,
+        317.0,
+        1537.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.947,
+      "bbox": [
+        709.0,
+        1522.0,
+        766.0,
+        1551.0
+      ]
+    },
+    {
+      "text": "Tip",
+      "confidence": 0.865,
+      "bbox": [
+        271.0,
+        1543.0,
+        317.0,
+        1572.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.949,
+      "bbox": [
+        710.0,
+        1557.0,
+        767.0,
+        1586.0
+      ]
+    },
+    {
+      "text": "Packaging Fee",
+      "confidence": 0.926,
+      "bbox": [
+        271.0,
+        1577.0,
+        447.0,
+        1606.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.958,
+      "bbox": [
+        710.0,
+        1592.0,
+        768.0,
+        1624.0
+      ]
+    },
+    {
+      "text": "Amount Due",
+      "confidence": 0.892,
+      "bbox": [
+        270.0,
+        1611.0,
+        408.0,
+        1640.0
+      ]
+    },
+    {
+      "text": "280.00",
+      "confidence": 0.974,
+      "bbox": [
+        685.0,
+        1623.0,
+        771.0,
+        1664.0
+      ]
+    },
+    {
+      "text": "Payment Method",
+      "confidence": 0.84,
+      "bbox": [
+        267.0,
+        1679.0,
+        458.0,
+        1711.0
+      ]
+    },
+    {
+      "text": "Cash",
+      "confidence": 0.947,
+      "bbox": [
+        710.0,
+        1696.0,
+        775.0,
+        1738.0
+      ]
+    },
+    {
+      "text": "Cash",
+      "confidence": 0.938,
+      "bbox": [
+        264.0,
+        1743.0,
+        324.0,
+        1772.0
+      ]
+    },
+    {
+      "text": "280 00",
+      "confidence": 0.978,
+      "bbox": [
+        687.0,
+        1760.0,
+        777.0,
+        1802.0
+      ]
+    },
+    {
+      "text": "Pald Amount",
+      "confidence": 0.875,
+      "bbox": [
+        263.0,
+        1778.0,
+        416.0,
+        1811.0
+      ]
+    },
+    {
+      "text": "280.00",
+      "confidence": 0.977,
+      "bbox": [
+        687.0,
+        1795.0,
+        779.0,
+        1844.0
+      ]
+    }
+  ],
+  "line_count": 66,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 14576
+}

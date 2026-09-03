@@ -1,0 +1,301 @@
+{
+  "text": "GRAND LUX-GA\nFIR\nRoosevelt Field\n0480 TABLE 101 #Party 3\nSTEPHEN R SvrCk: 4 16:43 04/25/15\nCoffee\n2.95\n17.95\nChicken Parmesan\n25.95\nPrime Top Sirloin\n13.95\nThe Bacon-Cheese Burger\n2.95\nCoffee\nSub Total: 63.75\n5.50\nTax:\nSub Total: 69.25\n04/25 17:42 TOTAL: 69.25\nGratuity Not Included\nSuggested Gratuity:\n20% 13.85\n12.47\n18%\n10.39\n15%\nIt's been a pleasure to serve you.\nThank you for dining with us",
+  "lines": [
+    {
+      "text": "GRAND LUX-GA",
+      "confidence": 0.863,
+      "bbox": [
+        103.0,
+        96.0,
+        461.0,
+        142.0
+      ]
+    },
+    {
+      "text": "FIR",
+      "confidence": 0.605,
+      "bbox": [
+        479.0,
+        113.0,
+        535.0,
+        141.0
+      ]
+    },
+    {
+      "text": "Roosevelt Field",
+      "confidence": 0.963,
+      "bbox": [
+        200.0,
+        174.0,
+        376.0,
+        196.0
+      ]
+    },
+    {
+      "text": "0480 TABLE 101 #Party 3",
+      "confidence": 0.971,
+      "bbox": [
+        67.0,
+        201.0,
+        405.0,
+        226.0
+      ]
+    },
+    {
+      "text": "STEPHEN R SvrCk: 4 16:43 04/25/15",
+      "confidence": 0.992,
+      "bbox": [
+        68.0,
+        228.0,
+        474.0,
+        253.0
+      ]
+    },
+    {
+      "text": "Coffee",
+      "confidence": 0.928,
+      "bbox": [
+        71.0,
+        284.0,
+        142.0,
+        306.0
+      ]
+    },
+    {
+      "text": "2.95",
+      "confidence": 0.989,
+      "bbox": [
+        466.0,
+        282.0,
+        514.0,
+        306.0
+      ]
+    },
+    {
+      "text": "17.95",
+      "confidence": 0.97,
+      "bbox": [
+        456.0,
+        309.0,
+        512.0,
+        331.0
+      ]
+    },
+    {
+      "text": "Chicken Parmesan",
+      "confidence": 0.927,
+      "bbox": [
+        73.0,
+        309.0,
+        252.0,
+        334.0
+      ]
+    },
+    {
+      "text": "25.95",
+      "confidence": 0.978,
+      "bbox": [
+        455.0,
+        335.0,
+        512.0,
+        357.0
+      ]
+    },
+    {
+      "text": "Prime Top Sirloin",
+      "confidence": 0.909,
+      "bbox": [
+        73.0,
+        336.0,
+        265.0,
+        362.0
+      ]
+    },
+    {
+      "text": "13.95",
+      "confidence": 0.989,
+      "bbox": [
+        455.0,
+        359.0,
+        510.0,
+        384.0
+      ]
+    },
+    {
+      "text": "The Bacon-Cheese Burger",
+      "confidence": 0.991,
+      "bbox": [
+        75.0,
+        365.0,
+        329.0,
+        385.0
+      ]
+    },
+    {
+      "text": "2.95",
+      "confidence": 0.979,
+      "bbox": [
+        463.0,
+        386.0,
+        509.0,
+        406.0
+      ]
+    },
+    {
+      "text": "Coffee",
+      "confidence": 0.953,
+      "bbox": [
+        76.0,
+        392.0,
+        147.0,
+        411.0
+      ]
+    },
+    {
+      "text": "Sub Total: 63.75",
+      "confidence": 0.972,
+      "bbox": [
+        293.0,
+        435.0,
+        506.0,
+        459.0
+      ]
+    },
+    {
+      "text": "5.50",
+      "confidence": 0.996,
+      "bbox": [
+        442.0,
+        458.0,
+        505.0,
+        480.0
+      ]
+    },
+    {
+      "text": "Tax:",
+      "confidence": 0.991,
+      "bbox": [
+        378.0,
+        461.0,
+        432.0,
+        478.0
+      ]
+    },
+    {
+      "text": "Sub Total: 69.25",
+      "confidence": 0.975,
+      "bbox": [
+        295.0,
+        480.0,
+        504.0,
+        506.0
+      ]
+    },
+    {
+      "text": "04/25 17:42 TOTAL: 69.25",
+      "confidence": 0.988,
+      "bbox": [
+        83.0,
+        500.0,
+        503.0,
+        538.0
+      ]
+    },
+    {
+      "text": "Gratuity Not Included",
+      "confidence": 0.858,
+      "bbox": [
+        83.0,
+        557.0,
+        313.0,
+        592.0
+      ]
+    },
+    {
+      "text": "Suggested Gratuity:",
+      "confidence": 0.927,
+      "bbox": [
+        83.0,
+        586.0,
+        290.0,
+        617.0
+      ]
+    },
+    {
+      "text": "20% 13.85",
+      "confidence": 0.99,
+      "bbox": [
+        170.0,
+        610.0,
+        315.0,
+        641.0
+      ]
+    },
+    {
+      "text": "12.47",
+      "confidence": 0.992,
+      "bbox": [
+        240.0,
+        635.0,
+        315.0,
+        666.0
+      ]
+    },
+    {
+      "text": "18%",
+      "confidence": 0.993,
+      "bbox": [
+        172.0,
+        641.0,
+        229.0,
+        668.0
+      ]
+    },
+    {
+      "text": "10.39",
+      "confidence": 0.993,
+      "bbox": [
+        255.0,
+        663.0,
+        316.0,
+        691.0
+      ]
+    },
+    {
+      "text": "15%",
+      "confidence": 0.972,
+      "bbox": [
+        172.0,
+        669.0,
+        222.0,
+        694.0
+      ]
+    },
+    {
+      "text": "It's been a pleasure to serve you.",
+      "confidence": 0.997,
+      "bbox": [
+        116.0,
+        712.0,
+        489.0,
+        756.0
+      ]
+    },
+    {
+      "text": "Thank you for dining with us",
+      "confidence": 0.998,
+      "bbox": [
+        150.0,
+        737.0,
+        460.0,
+        785.0
+      ]
+    }
+  ],
+  "line_count": 29,
+  "image_size": [
+    645,
+    1000
+  ],
+  "processing_time_ms": 9306
+}

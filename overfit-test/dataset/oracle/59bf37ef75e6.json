@@ -1,0 +1,45 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 952,
+  "shop_name": "Eat Am Are",
+  "datetime": "2025-11-23T15:15:51",
+  "items": [
+    {
+      "name": "สเต็กไก่ฮอทซิลลี่",
+      "price": 129.0,
+      "quantity": 2
+    },
+    {
+      "name": "มันบด+โคลสลอว์+ขนมปังชีส",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้ำดื่ม",
+      "price": 20.0,
+      "quantity": 2
+    },
+    {
+      "name": "จับคู่319 - ริบอายห์ (150g)",
+      "price": 319.0,
+      "quantity": 2
+    },
+    {
+      "name": "ไส้กรอกหมูพริกไทยดำ",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "สปาเก็ตตี้ต้มยำทะเล",
+      "price": 159.0,
+      "quantity": 1
+    },
+    {
+      "name": "กาแฟเย็น",
+      "price": 45.0,
+      "quantity": 1
+    }
+  ],
+  "total": 687.0,
+  "currency": "THB"
+}

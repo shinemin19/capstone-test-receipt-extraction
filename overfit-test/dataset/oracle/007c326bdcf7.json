@@ -1,0 +1,45 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1140,
+  "shop_name": "7-Eleven",
+  "datetime": "2024-01-24T22:22:00",
+  "items": [
+    {
+      "name": "ผ้านุ่นคอมฝอร์ท",
+      "price": 65.0,
+      "quantity": 1
+    },
+    {
+      "name": "ชิน้ำมาชิกผ้า ไฟน์ไลน์",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "เจเล่บิวตี้ 0% น้ำตา",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "H โม เกิร์ตลัยชี ไขมัน0",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "การกิจฆ้อปหน้าร้าน",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "ขึ้อช่องทางหน้าร้าน",
+      "price": 160.0,
+      "quantity": 1
+    },
+    {
+      "name": "มอดราม",
+      "price": 10.0,
+      "quantity": 1
+    }
+  ],
+  "total": 148.0,
+  "currency": "THB"
+}

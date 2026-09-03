@@ -1,0 +1,31 @@
+{
+  "shop_name": "Friendly Red's",
+  "date": "2018-07-21",
+  "items": [
+    {
+      "name": "Cadillac Margarita",
+      "price": "14.00"
+    },
+    {
+      "name": "Patron Silver",
+      "price": "14.00"
+    },
+    {
+      "name": "Maryland Crab Cakes",
+      "price": "12.00"
+    },
+    {
+      "name": "Chicken Caprese",
+      "price": "10.00"
+    },
+    {
+      "name": "Chix Parm Sandwich",
+      "price": "7.40"
+    },
+    {
+      "name": "Bud Light",
+      "price": "3.70"
+    }
+  ],
+  "total": "77.83"
+}

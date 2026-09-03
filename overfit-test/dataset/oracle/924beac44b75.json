@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1152,
+  "shop_name": "สำรับครัวไทย",
+  "datetime": "2025-11-18T16:30:49",
+  "items": [
+    {
+      "name": "M",
+      "price": 65.0,
+      "quantity": 1
+    }
+  ],
+  "total": 65.0,
+  "currency": "THB"
+}

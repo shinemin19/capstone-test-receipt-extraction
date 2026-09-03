@@ -1,0 +1,461 @@
+{
+  "text": "2011\nCheck-out Ticket\nORS\nTEA HOUSE\nRetro Teahouse\nTable Number: 3\nOrder Number: 176406660006621507\nTransaction Number/Table Number:\n0023\nOrder Type: Dine-In\nCheck-out Time: 25/11/2025 17:30\n:04\nCashler: เจ้าของร้าน\nOrder Source: POS Order\nSN: DE23247440306\nItem\nPrice Quantit\nTotal\nduck egg + side 65.00\n1\n65.00\ncurry\n- egg\nTotal\n1\n65.00\nDiscount Details\n0.00\n0.00\nSub Total\n65.00\nVAT\n0.00\nTip\n0.00\nPackaging Fee\n0.00\nAmount Due\n65.00\nPayment Method\nCash\nCash\nPaid Amount\n65.00\n65.00",
+  "lines": [
+    {
+      "text": "2011",
+      "confidence": 0.493,
+      "bbox": [
+        879.0,
+        0.0,
+        951.0,
+        25.0
+      ]
+    },
+    {
+      "text": "Check-out Ticket",
+      "confidence": 0.906,
+      "bbox": [
+        462.0,
+        379.0,
+        717.0,
+        414.0
+      ]
+    },
+    {
+      "text": "ORS",
+      "confidence": 0.684,
+      "bbox": [
+        531.0,
+        529.0,
+        683.0,
+        591.0
+      ]
+    },
+    {
+      "text": "TEA HOUSE",
+      "confidence": 0.975,
+      "bbox": [
+        510.0,
+        603.0,
+        646.0,
+        628.0
+      ]
+    },
+    {
+      "text": "Retro Teahouse",
+      "confidence": 0.93,
+      "bbox": [
+        455.0,
+        666.0,
+        694.0,
+        705.0
+      ]
+    },
+    {
+      "text": "Table Number: 3",
+      "confidence": 0.982,
+      "bbox": [
+        338.0,
+        716.0,
+        562.0,
+        758.0
+      ]
+    },
+    {
+      "text": "Order Number: 176406660006621507",
+      "confidence": 0.994,
+      "bbox": [
+        333.0,
+        746.0,
+        806.0,
+        799.0
+      ]
+    },
+    {
+      "text": "Transaction Number/Table Number:",
+      "confidence": 0.958,
+      "bbox": [
+        327.0,
+        809.0,
+        803.0,
+        864.0
+      ]
+    },
+    {
+      "text": "0023",
+      "confidence": 0.972,
+      "bbox": [
+        338.0,
+        846.0,
+        405.0,
+        877.0
+      ]
+    },
+    {
+      "text": "Order Type: Dine-In",
+      "confidence": 0.99,
+      "bbox": [
+        321.0,
+        877.0,
+        610.0,
+        924.0
+      ]
+    },
+    {
+      "text": "Check-out Time: 25/11/2025 17:30",
+      "confidence": 0.99,
+      "bbox": [
+        317.0,
+        911.0,
+        806.0,
+        964.0
+      ]
+    },
+    {
+      "text": ":04",
+      "confidence": 0.989,
+      "bbox": [
+        318.0,
+        948.0,
+        368.0,
+        976.0
+      ]
+    },
+    {
+      "text": "Cashler: เจ้าของร้าน",
+      "confidence": 0.996,
+      "bbox": [
+        312.0,
+        982.0,
+        597.0,
+        1026.0
+      ]
+    },
+    {
+      "text": "Order Source: POS Order",
+      "confidence": 0.991,
+      "bbox": [
+        310.0,
+        1017.0,
+        663.0,
+        1065.0
+      ]
+    },
+    {
+      "text": "SN: DE23247440306",
+      "confidence": 0.992,
+      "bbox": [
+        309.0,
+        1054.0,
+        554.0,
+        1095.0
+      ]
+    },
+    {
+      "text": "Item",
+      "confidence": 0.747,
+      "bbox": [
+        305.0,
+        1122.0,
+        361.0,
+        1148.0
+      ]
+    },
+    {
+      "text": "Price Quantit",
+      "confidence": 0.953,
+      "bbox": [
+        507.0,
+        1129.0,
+        690.0,
+        1167.0
+      ]
+    },
+    {
+      "text": "Total",
+      "confidence": 0.864,
+      "bbox": [
+        722.0,
+        1139.0,
+        791.0,
+        1170.0
+      ]
+    },
+    {
+      "text": "duck egg + side 65.00",
+      "confidence": 0.988,
+      "bbox": [
+        301.0,
+        1181.0,
+        578.0,
+        1229.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.994,
+      "bbox": [
+        631.0,
+        1201.0,
+        646.0,
+        1225.0
+      ]
+    },
+    {
+      "text": "65.00",
+      "confidence": 0.949,
+      "bbox": [
+        720.0,
+        1203.0,
+        793.0,
+        1239.0
+      ]
+    },
+    {
+      "text": "curry",
+      "confidence": 0.938,
+      "bbox": [
+        310.0,
+        1217.0,
+        384.0,
+        1251.0
+      ]
+    },
+    {
+      "text": "- egg",
+      "confidence": 0.883,
+      "bbox": [
+        320.0,
+        1248.0,
+        392.0,
+        1284.0
+      ]
+    },
+    {
+      "text": "Total",
+      "confidence": 0.893,
+      "bbox": [
+        297.0,
+        1282.0,
+        365.0,
+        1310.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.988,
+      "bbox": [
+        627.0,
+        1299.0,
+        644.0,
+        1326.0
+      ]
+    },
+    {
+      "text": "65.00",
+      "confidence": 0.93,
+      "bbox": [
+        718.0,
+        1303.0,
+        791.0,
+        1335.0
+      ]
+    },
+    {
+      "text": "Discount Details",
+      "confidence": 0.939,
+      "bbox": [
+        292.0,
+        1340.0,
+        502.0,
+        1382.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.937,
+      "bbox": [
+        728.0,
+        1369.0,
+        787.0,
+        1398.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.917,
+      "bbox": [
+        727.0,
+        1401.0,
+        786.0,
+        1430.0
+      ]
+    },
+    {
+      "text": "Sub Total",
+      "confidence": 0.873,
+      "bbox": [
+        289.0,
+        1403.0,
+        408.0,
+        1439.0
+      ]
+    },
+    {
+      "text": "65.00",
+      "confidence": 0.857,
+      "bbox": [
+        713.0,
+        1431.0,
+        785.0,
+        1462.0
+      ]
+    },
+    {
+      "text": "VAT",
+      "confidence": 0.954,
+      "bbox": [
+        289.0,
+        1435.0,
+        333.0,
+        1463.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.947,
+      "bbox": [
+        724.0,
+        1465.0,
+        783.0,
+        1494.0
+      ]
+    },
+    {
+      "text": "Tip",
+      "confidence": 0.877,
+      "bbox": [
+        289.0,
+        1466.0,
+        333.0,
+        1498.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.979,
+      "bbox": [
+        722.0,
+        1496.0,
+        782.0,
+        1525.0
+      ]
+    },
+    {
+      "text": "Packaging Fee",
+      "confidence": 0.95,
+      "bbox": [
+        288.0,
+        1493.0,
+        458.0,
+        1539.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.95,
+      "bbox": [
+        720.0,
+        1527.0,
+        780.0,
+        1555.0
+      ]
+    },
+    {
+      "text": "Amount Due",
+      "confidence": 0.911,
+      "bbox": [
+        288.0,
+        1525.0,
+        421.0,
+        1563.0
+      ]
+    },
+    {
+      "text": "65.00",
+      "confidence": 0.911,
+      "bbox": [
+        707.0,
+        1558.0,
+        779.0,
+        1587.0
+      ]
+    },
+    {
+      "text": "Payment Method",
+      "confidence": 0.867,
+      "bbox": [
+        288.0,
+        1583.0,
+        470.0,
+        1623.0
+      ]
+    },
+    {
+      "text": "Cash",
+      "confidence": 0.963,
+      "bbox": [
+        716.0,
+        1614.0,
+        778.0,
+        1644.0
+      ]
+    },
+    {
+      "text": "Cash",
+      "confidence": 0.966,
+      "bbox": [
+        288.0,
+        1632.0,
+        345.0,
+        1661.0
+      ]
+    },
+    {
+      "text": "Paid Amount",
+      "confidence": 0.877,
+      "bbox": [
+        288.0,
+        1658.0,
+        431.0,
+        1694.0
+      ]
+    },
+    {
+      "text": "65.00",
+      "confidence": 0.947,
+      "bbox": [
+        702.0,
+        1661.0,
+        773.0,
+        1693.0
+      ]
+    },
+    {
+      "text": "65.00",
+      "confidence": 0.786,
+      "bbox": [
+        701.0,
+        1689.0,
+        772.0,
+        1721.0
+      ]
+    }
+  ],
+  "line_count": 45,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 10540
+}

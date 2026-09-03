@@ -1,0 +1,31 @@
+{
+  "shop_name": "GRAND LUX CAFE",
+  "date": "2015-04-25",
+  "items": [
+    {
+      "name": "Coffee",
+      "price": "2.95"
+    },
+    {
+      "name": "Chicken Parmesan",
+      "price": "17.95"
+    },
+    {
+      "name": "Prime Top Sirloin",
+      "price": "13.95"
+    },
+    {
+      "name": "The Bacon-Cheese Burger",
+      "price": "25.95"
+    },
+    {
+      "name": "Coffee",
+      "price": "2.95"
+    },
+    {
+      "name": "Tax",
+      "price": "5.50"
+    }
+  ],
+  "total": "69.25"
+}

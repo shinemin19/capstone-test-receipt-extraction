@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyCents — Receipt Annotation (overfit-test)</title>
+<style>
+  :root { --ok:#1a9d54; --warn:#c98a00; --bad:#c0392b; --bg:#f6f7f9; --line:#dcdfe4; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 -apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:#1d2129; }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:10px 16px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:15px; margin:0; font-weight:600; }
+  header .grow { flex:1; }
+  button { font:inherit; padding:6px 12px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; }
+  button.primary { background:#1d6fe0; color:#fff; border-color:#1d6fe0; }
+  button.primary:disabled { opacity:.45; cursor:not-allowed; }
+  button:hover:not(:disabled) { filter:brightness(.97); }
+  .wrap { display:grid; grid-template-columns:240px 1fr 1fr; gap:0; height:calc(100vh - 49px); }
+  .col { overflow:auto; padding:12px; border-right:1px solid var(--line); }
+  .queue h3 { margin:4px 0 8px; font-size:12px; text-transform:uppercase; color:#65676b; letter-spacing:.04em; }
+  .qitem { padding:7px 8px; border:1px solid var(--line); border-radius:6px; margin-bottom:6px; cursor:pointer; background:#fff; font-size:12px; }
+  .qitem:hover { border-color:#1d6fe0; }
+  .qitem.active { border-color:#1d6fe0; background:#eef4fe; }
+  .qitem.verified { opacity:.55; }
+  .badge { font-size:10px; padding:1px 6px; border-radius:10px; background:#eceef0; }
+  .badge.v { background:#d6f0e0; color:var(--ok); }
+  .imgbox { position:relative; background:#222; border-radius:6px; overflow:hidden; }
+  .imgbox img { display:block; width:100%; transform-origin:0 0; }
+  .imgbox svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  .imgbox rect { fill:rgba(29,111,224,.10); stroke:#1d6fe0; stroke-width:1; }
+  label.fld { display:block; margin:10px 0 3px; font-size:12px; color:#65676b; font-weight:600; }
+  input[type=text], select, textarea { width:100%; padding:6px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; }
+  table { width:100%; border-collapse:collapse; margin-top:4px; }
+  td, th { border:1px solid var(--line); padding:3px; }
+  th { background:#f0f1f3; font-size:11px; }
+  td input { border:none; width:100%; padding:4px; }
+  td.px input { text-align:right; }
+  .iv { font-weight:600; padding:6px 10px; border-radius:6px; margin:10px 0; }
+  .iv.ok { background:#d6f0e0; color:var(--ok); }
+  .iv.warn { background:#fdf0d5; color:var(--warn); }
+  .errs { background:#fde2e0; color:var(--bad); padding:8px 10px; border-radius:6px; font-size:12px; white-space:pre-wrap; margin:8px 0; }
+  .raw { white-space:pre-wrap; background:#fff; border:1px solid var(--line); border-radius:6px; padding:8px; font:12px/1.4 ui-monospace,Menlo,monospace; max-height:220px; overflow:auto; }
+  .chips label { display:inline-flex; align-items:center; gap:4px; margin:0 10px 6px 0; font-size:12px; }
+  .row { display:flex; gap:8px; align-items:center; }
+  .small { font-size:11px; color:#65676b; }
+  .tools { display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>MyCents · Receipt Annotation</h1>
+  <span class="badge" id="gateBadge">verified 0 / 50</span>
+  <span class="grow"></span>
+  <input type="file" id="upl" accept="image/*" multiple style="display:none">
+  <button onclick="document.getElementById('upl').click()">⬆ Upload receipts</button>
+  <select id="provider"><option value="groq">oracle: groq-llama-3.3-70b</option><option value="gemini">oracle: gemini-2.5-flash</option></select>
+  <button id="batchBtn" onclick="startBatch()">▶ Batch-preannotate corpus</button>
+  <span class="small" id="batchStat"></span>
+</header>
+
+<div class="wrap">
+  <div class="col queue">
+    <h3>Queue</h3>
+    <div class="small" id="qsummary"></div>
+    <div id="queue"></div>
+  </div>
+
+  <div class="col">
+    <div class="tools">
+      <button onclick="zoom(1.25)">＋</button>
+      <button onclick="zoom(0.8)">－</button>
+      <button onclick="zoom(0,true)">reset</button>
+      <label class="small"><input type="checkbox" id="bbox" onchange="renderImg()"> show Surya bbox</label>
+    </div>
+    <div class="imgbox" id="imgbox">
+      <img id="img" alt="receipt">
+      <svg id="svg" preserveAspectRatio="none"></svg>
+    </div>
+    <label class="fld">Raw Surya text (read-only cross-check)</label>
+    <div class="raw" id="rawtext">—</div>
+  </div>
+
+  <div class="col">
+    <div id="form" style="display:none">
+      <label class="fld">shop_name</label>
+      <input type="text" id="shop">
+      <label class="fld">date (YYYY-MM-DD, blank if none — never invent)</label>
+      <input type="text" id="date" placeholder="">
+      <label class="fld">items</label>
+      <table><thead><tr><th>name</th><th style="width:90px">price</th><th style="width:74px"></th></tr></thead>
+        <tbody id="items"></tbody></table>
+      <button onclick="addItem('',' ')" style="margin-top:6px">+ add item</button>
+
+      <label class="fld">total</label>
+      <input type="text" id="total" placeholder="0.00">
+      <div class="iv" id="sumiv"></div>
+
+      <label class="fld">store_type</label>
+      <select id="store">
+        <option>convenience</option><option>supermarket</option>
+        <option>restaurant</option><option>coffee</option><option>other</option>
+      </select>
+      <label class="fld">conditions</label>
+      <div class="chips" id="conds"></div>
+      <label class="fld">note (optional)</label>
+      <input type="text" id="note">
+
+      <div class="errs" id="errs" style="display:none"></div>
+      <div class="row" style="margin:14px 0">
+        <button class="primary" id="saveBtn" onclick="save()">✓ Save verified → next</button>
+        <span class="small" id="savemsg"></span>
+      </div>
+    </div>
+    <p class="small" id="placeholder">Upload receipts or run batch, then pick an item from the queue to verify.</p>
+  </div>
+</div>
+
+<script>
+const CONDS = ["clean","faded","long","short","discount","mixed-th-en"];
+let cur = null;          // {id, surya, gold, oracle_raw, image_url}
+let scale = 1;
+
+CONDS.forEach(c => {
+  const l = document.createElement("label");
+  l.innerHTML = `<input type="checkbox" value="${c}"> ${c}`;
+  document.getElementById("conds").appendChild(l);
+});
+
+document.getElementById("upl").addEventListener("change", async e => {
+  const prov = document.getElementById("provider").value;
+  for (const f of e.target.files) {
+    setBatchStat(`OCR+oracle: ${f.name} … (~20s)`);
+    const fd = new FormData(); fd.append("file", f);
+    try {
+      const r = await fetch(`/preannotate?provider=${prov}`, {method:"POST", body:fd});
+      const j = await r.json();
+      setBatchStat(`done: ${f.name}`);
+      await refreshQueue();
+      if (!cur) loadItem(j.id);
+    } catch (err) { setBatchStat(`FAIL ${f.name}: ${err}`); }
+  }
+  e.target.value = "";
+});
+
+async function startBatch() {
+  const prov = document.getElementById("provider").value;
+  const r = await fetch("/batch-preannotate", {
+    method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({provider: prov})
+  });
+  if (r.status === 409) { alert("batch already running"); return; }
+  pollBatch();
+}
+
+let pollTimer = null;
+function pollBatch(){ clearInterval(pollTimer); pollTimer = setInterval(refreshQueue, 4000); refreshQueue(); }
+
+function setBatchStat(s){ document.getElementById("batchStat").textContent = s; }
+
+async function refreshQueue() {
+  const j = await (await fetch("/dataset")).json();
+  const s = j.summary;
+  document.getElementById("gateBadge").textContent =
+    `verified ${s.verified} / 50` + (s.gate_ready ? " ✓ gate-ready" : "");
+  document.getElementById("qsummary").innerHTML =
+    `${s.total} total · ${s.verified} verified<br>` +
+    Object.entries(s.by_store_type).map(([k,v])=>`${k}:${v}`).join(" · ");
+  const b = j.batch;
+  if (b && b.running) setBatchStat(`batch ${b.done}/${b.total} — ${b.current}`);
+  else if (b && b.total && !b.running && pollTimer) { setBatchStat(`batch done ${b.done}/${b.total}`); clearInterval(pollTimer); pollTimer=null; }
+
+  const q = document.getElementById("queue");
+  q.innerHTML = "";
+  j.rows.sort((a,b)=> (a.verified?1:0)-(b.verified?1:0))
+        .forEach(row => {
+    const d = document.createElement("div");
+    d.className = "qitem" + (row.verified?" verified":"") + (cur&&cur.id===row.id?" active":"");
+    d.innerHTML = `<div><b>${row.store_type}</b> <span class="badge ${row.verified?'v':''}">${row.verified?'verified':'to verify'}</span></div>
+      <div class="small">${row.id} · in ${row.input_bytes}B · ${row.conditions.join(",")||"—"}</div>`;
+    d.onclick = () => loadItem(row.id);
+    q.appendChild(d);
+  });
+}
+
+async function loadItem(id) {
+  const j = await (await fetch("/item/"+id)).json();
+  cur = { id, surya:j.surya, gold:j.gold, oracle_raw:j.oracle_raw,
+          image_url:"/dataset-files/"+j.row.image };
+  document.getElementById("form").style.display="";
+  document.getElementById("placeholder").style.display="none";
+  document.getElementById("img").src = cur.image_url;
+  document.getElementById("rawtext").textContent = j.surya.text || "—";
+
+  const g = j.gold || {};
+  document.getElementById("shop").value = g.shop_name || "";
+  document.getElementById("date").value = g.date || "";
+  document.getElementById("total").value = g.total || "";
+  document.getElementById("items").innerHTML = "";
+  (g.items||[]).forEach(it => addItem(it.name, it.price));
+  if (!(g.items||[]).length) addItem("","");
+  document.getElementById("store").value = j.row.store_type || "other";
+  [...document.querySelectorAll("#conds input")].forEach(c =>
+    c.checked = (j.row.conditions||[]).includes(c.value));
+  document.getElementById("note").value = j.row.note || "";
+  document.getElementById("savemsg").textContent = j.row.verified ? "(already verified — re-saving updates it)" : "";
+  scale = 1; renderImg(); validate(); refreshQueue();
+}
+
+function addItem(name, price) {
+  const tr = document.createElement("tr");
+  tr.innerHTML =
+    `<td><input value="${(name||"").replace(/"/g,'&quot;')}" oninput="validate()"></td>
+     <td class="px"><input value="${price||""}" oninput="validate()"></td>
+     <td>
+       <button onclick="this.closest('tr').remove();validate()">✕</button>
+       <button onclick="mv(this,-1)">↑</button><button onclick="mv(this,1)">↓</button>
+     </td>`;
+  document.getElementById("items").appendChild(tr);
+  validate();
+}
+function mv(btn,dir){ const tr=btn.closest('tr'); const s=dir<0?tr.previousElementSibling:tr.nextElementSibling;
+  if(s){ dir<0?tr.parentNode.insertBefore(tr,s):tr.parentNode.insertBefore(s,tr);} validate(); }
+
+function collect() {
+  const items = [...document.querySelectorAll("#items tr")].map(tr => {
+    const i = tr.querySelectorAll("input");
+    return { name:i[0].value.trim(), price:i[1].value.trim() };
+  }).filter(x => x.name !== "" || x.price !== "");
+  return {
+    shop_name: document.getElementById("shop").value.trim(),
+    date: document.getElementById("date").value.trim(),
+    items,
+    total: document.getElementById("total").value.trim(),
+  };
+}
+
+// Client-side mirror of dataset_store.validate_gold
+const PRICE = /^\d+\.\d{2}$/, DATE = /^\d{4}-\d{2}-\d{2}$/;
+function validate() {
+  const g = collect();
+  const e = [];
+  if (g.date !== "" && !DATE.test(g.date)) e.push(`date must be YYYY-MM-DD or blank (got "${g.date}")`);
+  if (g.total !== "" && !PRICE.test(g.total)) e.push(`total must look like 12.00 or blank (got "${g.total}")`);
+  g.items.forEach((it,i) => {
+    if (!it.name) e.push(`item ${i+1}: name empty`);
+    if (!PRICE.test(it.price)) e.push(`item ${i+1}: price must be 12.00 form (got "${it.price}")`);
+  });
+
+  const sum = g.items.reduce((a,it)=> a + (parseFloat(it.price)||0), 0);
+  const tot = parseFloat(g.total);
+  const iv = document.getElementById("sumiv");
+  if (!isNaN(tot)) {
+    const diff = Math.abs(sum - tot);
+    iv.className = "iv " + (diff <= 0.01 ? "ok":"warn");
+    iv.textContent = `Σ items = ${sum.toFixed(2)}  vs  total = ${tot.toFixed(2)}  (Δ ${diff.toFixed(2)})`;
+  } else { iv.className="iv warn"; iv.textContent = "total not set"; }
+
+  const errs = document.getElementById("errs");
+  if (e.length) { errs.style.display=""; errs.textContent = e.join("\n"); }
+  else errs.style.display="none";
+  document.getElementById("saveBtn").disabled = e.length>0;
+  return e.length===0;
+}
+
+async function save() {
+  if (!validate() || !cur) return;
+  const meta = {
+    store_type: document.getElementById("store").value,
+    conditions: [...document.querySelectorAll("#conds input:checked")].map(c=>c.value),
+    note: document.getElementById("note").value.trim(),
+  };
+  const r = await fetch("/save", {
+    method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({ id:cur.id, gold:collect(), meta })
+  });
+  if (r.status === 422) {
+    const j = await r.json();
+    const errs = document.getElementById("errs");
+    errs.style.display=""; errs.textContent = "server: " + j.errors.join("\n");
+    return;
+  }
+  document.getElementById("savemsg").textContent = "saved ✓";
+  await refreshQueue();
+  const next = [...document.querySelectorAll(".qitem:not(.verified)")][0];
+  if (next) next.click();
+  else { document.getElementById("form").style.display="none";
+         document.getElementById("placeholder").style.display="";
+         document.getElementById("placeholder").textContent="All items verified 🎉"; }
+}
+
+function zoom(f, reset){ scale = reset ? 1 : Math.max(1, scale*f); renderImg(); }
+function renderImg() {
+  const img = document.getElementById("img");
+  img.style.transform = `scale(${scale})`;
+  const svg = document.getElementById("svg");
+  svg.innerHTML = "";
+  if (!cur || !document.getElementById("bbox").checked) return;
+  const sz = (cur.surya && cur.surya.image_size) || null;
+  if (!sz) return;
+  svg.setAttribute("viewBox", `0 0 ${sz[0]} ${sz[1]}`);
+  svg.style.transform = `scale(${scale})`;
+  svg.style.transformOrigin = "0 0";
+  (cur.surya.lines||[]).forEach(l => {
+    const [x1,y1,x2,y2] = l.bbox;
+    const r = document.createElementNS("http://www.w3.org/2000/svg","rect");
+    r.setAttribute("x",x1); r.setAttribute("y",y1);
+    r.setAttribute("width",x2-x1); r.setAttribute("height",y2-y1);
+    svg.appendChild(r);
+  });
+}
+
+refreshQueue();
+</script>
+</body>
+</html>

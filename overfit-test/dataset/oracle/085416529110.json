@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 554,
+  "shop_name": "KFC",
+  "datetime": "2025-11-21T17:36:00",
+  "items": [
+    {
+      "name": "COB",
+      "price": 45.0,
+      "quantity": 1
+    },
+    {
+      "name": "Shrimp Donut",
+      "price": 39.0,
+      "quantity": 1
+    }
+  ],
+  "total": 84.0,
+  "currency": "THB"
+}

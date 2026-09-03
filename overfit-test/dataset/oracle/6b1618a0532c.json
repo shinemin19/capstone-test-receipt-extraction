@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 892,
+  "shop_name": "7-Eleven",
+  "datetime": "1968-11-06T23:59:00",
+  "items": [
+    {
+      "name": "ข้าวสวยหอมมะลิ",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ครัวของท์รสนมEB",
+      "price": 16.0,
+      "quantity": 1
+    },
+    {
+      "name": "พายไส้แอป เปิ้ลEB",
+      "price": 22.0,
+      "quantity": 1
+    },
+    {
+      "name": "กล้วยหอมทอง",
+      "price": 9.0,
+      "quantity": 1
+    },
+    {
+      "name": "ตราปั้มจังหวัด",
+      "price": 0.0,
+      "quantity": 1
+    }
+  ],
+  "total": 68.0,
+  "currency": "THB"
+}

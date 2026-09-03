@@ -1,0 +1,371 @@
+{
+  "text": "TAX INVOICE(ABB)/RECEIPT\nKAMU KAMU COMPANY LIMITED\n00119: The Mall Bangkapi\nTAX: 0105556195543 RD: E020180002A2360 STAFF: Nuruasmah.y 04/11/2025 12:16:27 SHOP: M00098/01\nNo.: 0187112\nSHOP: M00098/01\nTAKE AWAY - Q#11\nSignature Ichigo Fresh Milk ( 1\n100.00 V\n1 x Sugar 50%\nV\nV\n1 x Fresh Milk\n70.00 VC\nLemon Green Tea (PP)\n1 x Sugar 50%\n170.00\nSubTotal\n2\n-35.00\nKM25 TUR Disc 50%\n135.00\nTotal\n135.00\n<b>Grand Total</b>\n126.17\nVatable\n8.83\nVAT\n135.00\nBBL QR\nVAT INCLUDED\nThank you\nออกใบกำกับภาษีภายในวันที่ซื้อสินค้าเท่านั้น\nกรุณาสแกน QR Code นี้\nกรุณาณา<br>เพื่อขอใบกำกับภาษีอิเล็กทรอนิกส์ (e-Tax)<br>ออกใบกำกับภาษีภายใน 7 วันเทานั้น",
+  "lines": [
+    {
+      "text": "TAX INVOICE(ABB)/RECEIPT",
+      "confidence": 0.886,
+      "bbox": [
+        417.0,
+        377.0,
+        1071.0,
+        430.0
+      ]
+    },
+    {
+      "text": "KAMU KAMU COMPANY LIMITED",
+      "confidence": 0.915,
+      "bbox": [
+        509.0,
+        431.0,
+        984.0,
+        472.0
+      ]
+    },
+    {
+      "text": "00119: The Mall Bangkapi",
+      "confidence": 0.995,
+      "bbox": [
+        564.0,
+        475.0,
+        928.0,
+        513.0
+      ]
+    },
+    {
+      "text": "TAX: 0105556195543 RD: E020180002A2360 STAFF: Nuruasmah.y 04/11/2025 12:16:27 SHOP: M00098/01",
+      "confidence": 0.993,
+      "bbox": [
+        374.0,
+        493.0,
+        1121.0,
+        610.0
+      ]
+    },
+    {
+      "text": "No.: 0187112",
+      "confidence": 0.994,
+      "bbox": [
+        921.0,
+        574.0,
+        1121.0,
+        623.0
+      ]
+    },
+    {
+      "text": "SHOP: M00098/01",
+      "confidence": 0.991,
+      "bbox": [
+        374.0,
+        576.0,
+        705.0,
+        629.0
+      ]
+    },
+    {
+      "text": "TAKE AWAY - Q#11",
+      "confidence": 0.683,
+      "bbox": [
+        526.0,
+        633.0,
+        960.0,
+        679.0
+      ]
+    },
+    {
+      "text": "Signature Ichigo Fresh Milk ( 1",
+      "confidence": 0.993,
+      "bbox": [
+        372.0,
+        710.0,
+        934.0,
+        770.0
+      ]
+    },
+    {
+      "text": "100.00 V",
+      "confidence": 0.99,
+      "bbox": [
+        960.0,
+        712.0,
+        1103.0,
+        756.0
+      ]
+    },
+    {
+      "text": "1 x Sugar 50%",
+      "confidence": 0.98,
+      "bbox": [
+        394.0,
+        749.0,
+        607.0,
+        795.0
+      ]
+    },
+    {
+      "text": "V",
+      "confidence": 0.756,
+      "bbox": [
+        1076.0,
+        756.0,
+        1097.0,
+        778.0
+      ]
+    },
+    {
+      "text": "V",
+      "confidence": 0.825,
+      "bbox": [
+        1076.0,
+        789.0,
+        1097.0,
+        811.0
+      ]
+    },
+    {
+      "text": "1 x Fresh Milk",
+      "confidence": 0.968,
+      "bbox": [
+        394.0,
+        786.0,
+        606.0,
+        828.0
+      ]
+    },
+    {
+      "text": "70.00 VC",
+      "confidence": 0.994,
+      "bbox": [
+        972.0,
+        814.0,
+        1122.0,
+        871.0
+      ]
+    },
+    {
+      "text": "Lemon Green Tea (PP)",
+      "confidence": 0.992,
+      "bbox": [
+        375.0,
+        823.0,
+        731.0,
+        875.0
+      ]
+    },
+    {
+      "text": "1 x Sugar 50%",
+      "confidence": 0.975,
+      "bbox": [
+        395.0,
+        863.0,
+        609.0,
+        903.0
+      ]
+    },
+    {
+      "text": "170.00",
+      "confidence": 0.983,
+      "bbox": [
+        966.0,
+        943.0,
+        1057.0,
+        977.0
+      ]
+    },
+    {
+      "text": "SubTotal",
+      "confidence": 0.829,
+      "bbox": [
+        372.0,
+        941.0,
+        514.0,
+        975.0
+      ]
+    },
+    {
+      "text": "2",
+      "confidence": 0.993,
+      "bbox": [
+        851.0,
+        950.0,
+        877.0,
+        979.0
+      ]
+    },
+    {
+      "text": "-35.00",
+      "confidence": 0.875,
+      "bbox": [
+        968.0,
+        983.0,
+        1056.0,
+        1016.0
+      ]
+    },
+    {
+      "text": "KM25 TUR Disc 50%",
+      "confidence": 0.97,
+      "bbox": [
+        373.0,
+        983.0,
+        682.0,
+        1020.0
+      ]
+    },
+    {
+      "text": "135.00",
+      "confidence": 0.986,
+      "bbox": [
+        965.0,
+        1023.0,
+        1058.0,
+        1056.0
+      ]
+    },
+    {
+      "text": "Total",
+      "confidence": 0.856,
+      "bbox": [
+        372.0,
+        1024.0,
+        456.0,
+        1057.0
+      ]
+    },
+    {
+      "text": "135.00",
+      "confidence": 0.982,
+      "bbox": [
+        947.0,
+        1068.0,
+        1067.0,
+        1104.0
+      ]
+    },
+    {
+      "text": "<b>Grand Total</b>",
+      "confidence": 0.969,
+      "bbox": [
+        375.0,
+        1073.0,
+        608.0,
+        1107.0
+      ]
+    },
+    {
+      "text": "126.17",
+      "confidence": 0.98,
+      "bbox": [
+        966.0,
+        1115.0,
+        1058.0,
+        1148.0
+      ]
+    },
+    {
+      "text": "Vatable",
+      "confidence": 0.807,
+      "bbox": [
+        371.0,
+        1120.0,
+        490.0,
+        1152.0
+      ]
+    },
+    {
+      "text": "8.83",
+      "confidence": 0.986,
+      "bbox": [
+        995.0,
+        1158.0,
+        1057.0,
+        1188.0
+      ]
+    },
+    {
+      "text": "VAT",
+      "confidence": 0.92,
+      "bbox": [
+        371.0,
+        1164.0,
+        442.0,
+        1196.0
+      ]
+    },
+    {
+      "text": "135.00",
+      "confidence": 0.99,
+      "bbox": [
+        966.0,
+        1196.0,
+        1058.0,
+        1232.0
+      ]
+    },
+    {
+      "text": "BBL QR",
+      "confidence": 0.628,
+      "bbox": [
+        370.0,
+        1205.0,
+        497.0,
+        1240.0
+      ]
+    },
+    {
+      "text": "VAT INCLUDED",
+      "confidence": 0.678,
+      "bbox": [
+        633.0,
+        1238.0,
+        865.0,
+        1271.0
+      ]
+    },
+    {
+      "text": "Thank you",
+      "confidence": 0.953,
+      "bbox": [
+        673.0,
+        1318.0,
+        826.0,
+        1354.0
+      ]
+    },
+    {
+      "text": "ออกใบกำกับภาษีภายในวันที่ซื้อสินค้าเท่านั้น",
+      "confidence": 0.799,
+      "bbox": [
+        379.0,
+        1353.0,
+        1098.0,
+        1421.0
+      ]
+    },
+    {
+      "text": "กรุณาสแกน QR Code นี้",
+      "confidence": 0.975,
+      "bbox": [
+        579.0,
+        1777.0,
+        910.0,
+        1840.0
+      ]
+    },
+    {
+      "text": "กรุณาณา<br>เพื่อขอใบกำกับภาษีอิเล็กทรอนิกส์ (e-Tax)<br>ออกใบกำกับภาษีภายใน 7 วันเทานั้น",
+      "confidence": 0.973,
+      "bbox": [
+        461.0,
+        1792.0,
+        1019.0,
+        1963.0
+      ]
+    }
+  ],
+  "line_count": 36,
+  "image_size": [
+    1500,
+    2000
+  ],
+  "processing_time_ms": 23395
+}

@@ -1,0 +1,24 @@
+# Surya OCR + standalone backend (separate venv from ../backend)
+# Pinned to the version the main backend uses so the dataset's OCR shape is
+# the exact frozen copy PLAN §0/§4 requires.
+surya-ocr==0.17.1
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+python-dotenv
+
+# Offline labeling oracle (used once, offline — never in production path)
+google-generativeai
+groq
+
+# Eval helpers
+rapidfuzz
+
+# Overfit-test GATE (training only — no API at serve time)
+transformers<5
+torch
+datasets
+accelerate
+sentencepiece
+numpy

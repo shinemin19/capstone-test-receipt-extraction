@@ -1,0 +1,40 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 623,
+  "shop_name": "Friendly Red's",
+  "datetime": "2018-07-21T12:56:00",
+  "items": [
+    {
+      "name": "Cadillac Margarita",
+      "price": 14.0,
+      "quantity": 2
+    },
+    {
+      "name": "Patron Silver",
+      "price": 14.0,
+      "quantity": 1
+    },
+    {
+      "name": "Maryland Crab Cakes",
+      "price": 12.0,
+      "quantity": 1
+    },
+    {
+      "name": "Chicken Caprese",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "Chix Parm Sandwich",
+      "price": 7.4,
+      "quantity": 1
+    },
+    {
+      "name": "Bud Light",
+      "price": 3.7,
+      "quantity": 2
+    }
+  ],
+  "total": 77.83,
+  "currency": "USD"
+}

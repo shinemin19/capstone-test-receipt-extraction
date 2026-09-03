@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 495,
+  "shop_name": "KFC",
+  "datetime": "2025-11-22T01:11:00",
+  "items": [
+    {
+      "name": "ChickN'Roll ALC",
+      "price": 39.0,
+      "quantity": 1
+    }
+  ],
+  "total": 39.0,
+  "currency": "THB"
+}

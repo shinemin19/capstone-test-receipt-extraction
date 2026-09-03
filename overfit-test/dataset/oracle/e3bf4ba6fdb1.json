@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 559,
+  "shop_name": "Starbucks Coffee",
+  "datetime": "2023-11-16T14:21:00",
+  "items": [
+    {
+      "name": "T.I/ LATTE",
+      "price": 130.0,
+      "quantity": 1
+    },
+    {
+      "name": "T.CRML FR",
+      "price": 145.0,
+      "quantity": 1
+    }
+  ],
+  "total": 275.0,
+  "currency": "THB"
+}

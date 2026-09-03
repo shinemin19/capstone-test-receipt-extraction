@@ -1,0 +1,2139 @@
+[
+  {
+    "brand_name": "McDonald's",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "MCD",
+      "MCDONALDS",
+      "mcdonalds",
+      "mcdonald's",
+      "MC DONALD",
+      "แมคโดนัลด์",
+      "แมค"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "KFC",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "kfc",
+      "kentucky fried chicken",
+      "KENTUCKY FRIED CHICKEN",
+      "KFC THAILAND",
+      "เคเอฟซี",
+      "ไก่ทอดเคเอฟซี"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Pizza Hut",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "PIZZA HUT",
+      "pizza hut",
+      "PHT",
+      "pzz hut"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Burger King",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "BK",
+      "burger king",
+      "BURGER KING",
+      "BRGR KNG"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Subway",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "subway",
+      "SUBWAY",
+      "SUBWY"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Bonchon",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "bonchon",
+      "BONCHON",
+      "BON CHON"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "MK Restaurant",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "MK",
+      "mk",
+      "MK SUKI",
+      "mk suki",
+      "MK RESTAURANTS"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Shabushi",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "shabushi",
+      "SHABUSHI",
+      "SHA BUSHI"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Yayoi",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "yayoi",
+      "YAYOI",
+      "ยาโยอิ"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Fuji Restaurant",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "fuji",
+      "FUJI",
+      "FUJI RESTAURANT",
+      "fuji restaurant"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "S&P",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "s&p",
+      "S AND P",
+      "s and p",
+      "SNP"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "After You",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "after you",
+      "AFTER YOU",
+      "AFTERYOU"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Mister Donut",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "mister donut",
+      "MISTER DONUT",
+      "MR DONUT",
+      "mr donut",
+      "MRDONUT"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Starbucks",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "SBX",
+      "sbx",
+      "STARBUCKS",
+      "starbucks",
+      "STBKS",
+      "stbks",
+      "สตาร์บัคส์"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Cafe Amazon",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "cafe amazon",
+      "CAFE AMAZON",
+      "AMAZON",
+      "amazon cafe",
+      "AMZN",
+      "คาเฟ่อเมซอน",
+      "อเมซอน"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Inthanin",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "inthanin",
+      "INTHANIN",
+      "อินทนิล"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "True Coffee",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "true coffee",
+      "TRUE COFFEE",
+      "TRUECOFFEE"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "CP",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "aliases": [
+      "cp foods",
+      "CP FOODS",
+      "c.p.",
+      "C.P.",
+      "charoen pokphand"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Betagro",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "aliases": [
+      "betagro",
+      "BETAGRO",
+      "BTGRO"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Mama",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "aliases": [
+      "mama",
+      "MAMA",
+      "มาม่า",
+      "มามา"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Wai Wai",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "aliases": [
+      "wai wai",
+      "WAI WAI",
+      "WAIWAI",
+      "ไวไว"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Dutch Mill",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "aliases": [
+      "dutch mill",
+      "DUTCH MILL",
+      "DM",
+      "DCHML"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Meiji",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "aliases": [
+      "meiji",
+      "MEIJI",
+      "明治"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Oishi",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "aliases": [
+      "oishi",
+      "OISHI",
+      "โออิชิ"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Singha",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "aliases": [
+      "singha",
+      "SINGHA",
+      "สิงห์"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Chang",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "aliases": [
+      "chang",
+      "CHANG",
+      "ช้าง"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Tipco",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "aliases": [
+      "tipco",
+      "TIPCO",
+      "ทิปโก้"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Grab",
+    "category": "Transport",
+    "subcategory": "Ride-hailing",
+    "aliases": [
+      "grab",
+      "GRAB",
+      "GRAB RIDE",
+      "grab ride",
+      "GRABTAXI",
+      "แกร็บ"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Bolt",
+    "category": "Transport",
+    "subcategory": "Ride-hailing",
+    "aliases": [
+      "bolt",
+      "BOLT",
+      "bolt taxi"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "BTS",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "aliases": [
+      "bts",
+      "BTS SKYTRAIN",
+      "bts skytrain",
+      "BTS GROUP",
+      "สายสีเขียว",
+      "รถไฟฟ้า bts"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "MRT",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "aliases": [
+      "mrt",
+      "MRT BANGKOK",
+      "mrta",
+      "MRTA",
+      "รถไฟฟ้า mrt",
+      "รถไฟใต้ดิน"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "ARL",
+    "category": "Transport",
+    "subcategory": "Public transit",
+    "aliases": [
+      "arl",
+      "airport rail link",
+      "AIRPORT RAIL LINK",
+      "สุวรรณภูมิ arl"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "PTT",
+    "category": "Transport",
+    "subcategory": "Fuel & parking",
+    "aliases": [
+      "ptt",
+      "PTT STATION",
+      "ptt station",
+      "ปตท"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "AIS",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "aliases": [
+      "ais",
+      "AIS MOBILE",
+      "ais mobile",
+      "ADVANCED INFO SERVICE",
+      "เอไอเอส"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "True Move H",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "aliases": [
+      "true",
+      "TRUE",
+      "true move",
+      "TRUE MOVE",
+      "TRUE MOVE H",
+      "truemove",
+      "ทรู"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "DTAC",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "aliases": [
+      "dtac",
+      "DTAC NETWORK",
+      "total access"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "3BB",
+    "category": "Bills & Utilities",
+    "subcategory": "Internet & phone",
+    "aliases": [
+      "3bb",
+      "3BB BROADBAND",
+      "triple t broadband"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "MEA",
+    "category": "Bills & Utilities",
+    "subcategory": "Electricity",
+    "aliases": [
+      "mea",
+      "MEA ELECTRIC",
+      "metropolitan electricity authority",
+      "การไฟฟ้านครหลวง"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "MWA",
+    "category": "Bills & Utilities",
+    "subcategory": "Water",
+    "aliases": [
+      "mwa",
+      "MWA WATER",
+      "metropolitan waterworks authority",
+      "การประปานครหลวง"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Netflix",
+    "category": "Entertainment",
+    "subcategory": "Streaming services",
+    "aliases": [
+      "netflix",
+      "NETFLIX",
+      "NFLX"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Spotify",
+    "category": "Entertainment",
+    "subcategory": "Streaming services",
+    "aliases": [
+      "spotify",
+      "SPOTIFY",
+      "SPTFY"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "YouTube Premium",
+    "category": "Entertainment",
+    "subcategory": "Streaming services",
+    "aliases": [
+      "youtube premium",
+      "YOUTUBE PREMIUM",
+      "YT PREMIUM",
+      "youtube"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Disney+",
+    "category": "Entertainment",
+    "subcategory": "Streaming services",
+    "aliases": [
+      "disney+",
+      "DISNEY+",
+      "disney plus",
+      "DISNEY PLUS",
+      "DISNEYPLUS"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Major Cineplex",
+    "category": "Entertainment",
+    "subcategory": "Movies & cinema",
+    "aliases": [
+      "major",
+      "MAJOR",
+      "major cineplex",
+      "MAJOR CINEPLEX",
+      "MAJR"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "SF Cinema",
+    "category": "Entertainment",
+    "subcategory": "Movies & cinema",
+    "aliases": [
+      "sf cinema",
+      "SF CINEMA",
+      "SF",
+      "SFC"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Uniqlo",
+    "category": "Shopping",
+    "subcategory": "Clothing & shoes",
+    "aliases": [
+      "uniqlo",
+      "UNIQLO",
+      "UQL"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Nike",
+    "category": "Shopping",
+    "subcategory": "Clothing & shoes",
+    "aliases": [
+      "nike",
+      "NIKE",
+      "NIKE THAILAND"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Adidas",
+    "category": "Shopping",
+    "subcategory": "Clothing & shoes",
+    "aliases": [
+      "adidas",
+      "ADIDAS",
+      "ADI"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Innisfree",
+    "category": "Shopping",
+    "subcategory": "Beauty & cosmetics",
+    "aliases": [
+      "innisfree",
+      "INNISFREE",
+      "INNIS"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Nivea",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "aliases": [
+      "nivea",
+      "NIVEA",
+      "NIVIA"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Panadol",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & medicine",
+    "aliases": [
+      "panadol",
+      "PANADOL",
+      "pnl",
+      "PNL"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Colgate",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "aliases": [
+      "colgate",
+      "COLGATE",
+      "COLGAT"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Sensodyne",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "aliases": [
+      "sensodyne",
+      "SENSODYNE",
+      "SNSDY"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Biore",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "aliases": [
+      "biore",
+      "BIORE",
+      "biore uv"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Dettol",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "aliases": [
+      "dettol",
+      "DETTOL",
+      "DETOL"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Boots",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & personal care",
+    "aliases": [
+      "boots",
+      "BOOTS",
+      "boots pharmacy",
+      "BOOTS PHARMACY",
+      "บู๊ทส์"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Watsons",
+    "category": "Health & Wellness",
+    "subcategory": "Pharmacy & personal care",
+    "aliases": [
+      "watsons",
+      "WATSONS",
+      "watson",
+      "WATSON",
+      "วัตสัน"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Big C",
+    "category": "Food & Dining",
+    "subcategory": "Hypermarket",
+    "aliases": [
+      "big c",
+      "BIG C",
+      "BIGC",
+      "bigc",
+      "บิ๊กซี"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Lotus's",
+    "category": "Food & Dining",
+    "subcategory": "Hypermarket",
+    "aliases": [
+      "lotus's",
+      "LOTUS'S",
+      "lotus",
+      "LOTUS",
+      "TESCO LOTUS",
+      "tesco lotus",
+      "โลตัส"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Tops",
+    "category": "Food & Dining",
+    "subcategory": "Supermarket",
+    "aliases": [
+      "tops",
+      "TOPS",
+      "tops market",
+      "TOPS MARKET",
+      "ท็อปส์"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "7-Eleven",
+    "category": "Food & Dining",
+    "subcategory": "Convenience store",
+    "aliases": [
+      "7-eleven",
+      "7 ELEVEN",
+      "7eleven",
+      "7-11",
+      "เซเว่น",
+      "เซเว่นอีเลฟเว่น"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Makro",
+    "category": "Food & Dining",
+    "subcategory": "Wholesale",
+    "aliases": [
+      "makro",
+      "MAKRO",
+      "siam makro",
+      "SIAM MAKRO",
+      "แมคโคร"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "FamilyMart",
+    "category": "Food & Dining",
+    "subcategory": "Convenience store",
+    "aliases": [
+      "familymart",
+      "FAMILYMART",
+      "family mart",
+      "FM",
+      "fm",
+      "แฟมิลี่มาร์ท"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Tao Kae Noi",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "aliases": [
+      "tao kae noi",
+      "TAO KAE NOI",
+      "TKNOI",
+      "เถ้าแก่น้อย"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "Coca-Cola",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "aliases": [
+      "coca-cola",
+      "coca cola",
+      "Coke",
+      "coke",
+      "COKE",
+      "โค้ก",
+      "โคคา-โคล่า"
+    ],
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "brand_name": "centara hotels & resorts",
+    "category": "Entertainment",
+    "subcategory": "Travel & Hospitality",
+    "aliases": [
+      "centarahotels&resorts"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "tyreplus",
+    "category": "Transport",
+    "subcategory": "Automotive",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "robinson lifestyle center",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "robinsonlifestylecenter"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "avani hotels & resorts",
+    "category": "Entertainment",
+    "subcategory": "Travel & Hospitality",
+    "aliases": [
+      "avanihotels&resorts"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "six senses hotels resorts spas",
+    "category": "Entertainment",
+    "subcategory": "Travel & Hospitality",
+    "aliases": [
+      "sixsenseshotelsresortsspas"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "icheck inn",
+    "category": "Entertainment",
+    "subcategory": "Travel & Hospitality",
+    "aliases": [
+      "icheckinn"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "hitman jazz",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "hitmanjazz"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "jib",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "tops wine cellar",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "topswinecellar"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "din tai fung",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "dintaifung"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "gmm grammy",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [
+      "gmmgrammy"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "tops food hall",
+    "category": "Food & Dining",
+    "subcategory": "Food & Beverage",
+    "aliases": [
+      "topsfoodhall"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "tops market",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "topsmarket"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "tops fine food",
+    "category": "Food & Dining",
+    "subcategory": "Food & Beverage",
+    "aliases": [
+      "topsfinefood"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "central group",
+    "category": "Entertainment",
+    "subcategory": "Travel & Hospitality",
+    "aliases": [
+      "centralgroup"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "kamikaze",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "bakery music",
+    "category": "Food & Dining",
+    "subcategory": "Food & Beverage",
+    "aliases": [
+      "bakerymusic"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "sf group",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "sfgroup"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "fuji",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "chaixi bameekiao",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "chaixibameekiao"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "chester's",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "o'briens cafe",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "o'brienscafe"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "the pizza company",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "thepizzacompany"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "rod fai don tri",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "rodfaidontri"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "rs public company limited",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "rspubliccompanylimited"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "love is",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "loveis"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "bar-b-q plaza",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "bar-b-qplaza"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "virgin active",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "virginactive"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "pure pharmacy",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "purepharmacy"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "bangkok local museum",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "bangkoklocalmuseum"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "oriental princess",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "orientalprincess"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "rajamangala university of technology",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "rajamangalauniversityoftechnology"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "rajabhat university system",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "rajabhatuniversitysystem"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "asia books",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "asiabooks"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "homepro",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "กรีนบีนส์",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "gmm grammy international",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "gmmgrammyinternational"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "d-day entertainment",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "d-dayentertainment"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "nititad promotion",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "nititadpromotion"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "sanamluang music",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "sanamluangmusic"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "maker head",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "makerhead"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "exact (thai limited company)",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [
+      "exact(thailimitedcompany)"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "grammy gold",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "grammygold"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "four-s",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "หัวลำโพงริดดิม",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "smallroom",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "riser music",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [
+      "risermusic"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "onemusic",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "spicy disc",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "spicydisc"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "gmmtv records",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [
+      "gmmtvrecords"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "genie records",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "genierecords"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "true fantasia",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "truefantasia"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "108 shop",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "108shop"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "white music",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "whitemusic"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "mbo teen entertainment community",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "mboteenentertainmentcommunity"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "do a dot.",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "doadot."
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "chao doi",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "chaodoi"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "mikucha",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "ochaya",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "d'oro",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "chatramue",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "black canyon",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "blackcanyon"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "jiffy",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "independent artist management",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [
+      "independentartistmanagement"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "tops daily",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "topsdaily"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "onpa stereo",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "onpastereo"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "yupp! entertainment",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "yupp!entertainment"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "gene lab",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "genelab"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "xoxo entertainment",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "xoxoentertainment"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "yg\"mm",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "peacock stereo",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "peacockstereo"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "azona",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "knc",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "tada entertainment",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "tadaentertainment"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "boxing sound",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "boxingsound"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "bec music",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [
+      "becmusic"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "ic45 entertainment",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [
+      "ic45entertainment"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "mga",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "what the duck",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "whattheduck"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "เอื้ออารีย์เจ้าเก่า",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "metro records",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "metrorecords"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "more music",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "moremusic"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "parrot botanicals",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "parrotbotanicals"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "phufa",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "nanyang",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "lactasoy",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "tiger sugar",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "tigersugar"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "cha tra mue",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "chatramue"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "photo eminency",
+    "category": "Entertainment",
+    "subcategory": "Entertainment",
+    "aliases": [
+      "photoeminency"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "aerosoft",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "thai nexus",
+    "category": "Transport",
+    "subcategory": "Transport",
+    "aliases": [
+      "thainexus"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "thai nexus point",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [
+      "thainexuspoint"
+    ],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "flynow",
+    "category": "Shopping",
+    "subcategory": "Retail",
+    "aliases": [],
+    "source": "wikidata",
+    "added_date": "2026-05-11"
+  },
+  {
+    "brand_name": "MIXUE",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "mixue",
+      "MIXUE",
+      "มิกซ์ชู",
+      "มี่เสวี่ย",
+      "มีเสวี่ย"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Kamu Kamu",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "kamu",
+      "KAMU",
+      "kamu kamu",
+      "KAMU KAMU",
+      "kamu tea",
+      "คามุ",
+      "คามุคามุ"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "KOI The",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "koi the",
+      "KOI THE",
+      "koi thé",
+      "koi tea",
+      "โคอิ เตะ",
+      "โคอิเตะ"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Bearhouse",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "bearhouse",
+      "BEARHOUSE",
+      "bear house",
+      "แบร์เฮาส์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Fire Tiger",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "fire tiger",
+      "FIRE TIGER",
+      "ไฟร์ไทเกอร์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Punthai Coffee",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "punthai",
+      "PUNTHAI",
+      "pun thai",
+      "พันธุ์ไทย",
+      "กาแฟพันธุ์ไทย"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Class Cafe",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "class cafe",
+      "CLASS CAFE",
+      "คลาสคาเฟ่"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Dakasi",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "aliases": [
+      "dakasi",
+      "DAKASI",
+      "ดาคาสิ"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Suki Teenoi",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "suki teenoi",
+      "SUKI TEENOI",
+      "teenoi",
+      "สุกี้ตี๋น้อย",
+      "ตี๋น้อย"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Mo-Mo-Paradise",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "mo-mo-paradise",
+      "momo paradise",
+      "mo mo paradise",
+      "โมโม่พาราไดซ์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Sukishi",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "sukishi",
+      "SUKISHI",
+      "ซูกิชิ"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Shabu Indy",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "shabu indy",
+      "SHABU INDY",
+      "ชาบูอินดี้"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Hachiban Ramen",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "hachiban",
+      "HACHIBAN",
+      "hachiban ramen",
+      "ฮะจิบัง",
+      "ฮาจิบัง"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Ootoya",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "ootoya",
+      "OOTOYA",
+      "โอโตยะ"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Katsuya",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "katsuya",
+      "KATSUYA",
+      "คัตสึยะ"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Zen Restaurant",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "zen restaurant",
+      "ZEN RESTAURANT",
+      "เซ็นเรสโตรองต์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Sizzler",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "sizzler",
+      "SIZZLER",
+      "ซิซซ์เล่อร์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Santa Fe Steak",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "santa fe",
+      "SANTA FE",
+      "santa fe steak",
+      "ซานตาเฟ่"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Coca Suki",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "coca suki",
+      "COCA SUKI",
+      "โคคาสุกี้"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Laem Charoen Seafood",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "aliases": [
+      "laem charoen",
+      "LAEM CHAROEN",
+      "แหลมเจริญ",
+      "แหลมเจริญซีฟู้ด"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Texas Chicken",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "texas chicken",
+      "TEXAS CHICKEN",
+      "เท็กซัสชิคเก้น",
+      "เท็กซัส ชิคเก้น"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Popeyes",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "popeyes",
+      "POPEYES",
+      "ป๊อปอายส์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Dairy Queen",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "dairy queen",
+      "DAIRY QUEEN",
+      "แดรี่ควีน"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Auntie Anne's",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "auntie anne",
+      "auntie annes",
+      "AUNTIE ANNE'S",
+      "อานตี้แอนส์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "A&W",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "aliases": [
+      "a&w",
+      "A&W",
+      "a and w",
+      "เอแอนด์ดับบลิว"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Swensen's",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "swensens",
+      "swensen's",
+      "SWENSEN'S",
+      "สเวนเซ่นส์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Dunkin'",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "dunkin",
+      "DUNKIN",
+      "dunkin donuts",
+      "dunkin' donuts",
+      "ดังกิ้น",
+      "ดังกิ้นโดนัท"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Krispy Kreme",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "krispy kreme",
+      "KRISPY KREME",
+      "คริสปี้ครีม"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Baskin-Robbins",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "baskin robbins",
+      "baskin-robbins",
+      "BASKIN ROBBINS",
+      "บาสกิ้นร็อบบิ้นส์"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Puff & Pie",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "puff & pie",
+      "puff and pie",
+      "PUFF & PIE",
+      "พัฟแอนด์พาย"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  },
+  {
+    "brand_name": "Daddy Dough",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "aliases": [
+      "daddy dough",
+      "DADDY DOUGH",
+      "แดดดี้โด"
+    ],
+    "source": "manual",
+    "added_date": "2026-09-03"
+  }
+]

@@ -19,6 +19,7 @@ from extractor_groq import (
     extract_llama4_scout,
     extract_gpt_oss_120b,
 )
+from categorizer import get_categorizer, CATEGORIES
 
 app = FastAPI(title="MyCents OCR API")
 
@@ -97,6 +98,47 @@ async def extract_endpoint(provider: str, payload: dict = Body(...)):
         raise HTTPException(500, f"Extraction failed: {e}")
 
 
+@app.post("/api/categorize")
+async def categorize_endpoint(payload: dict = Body(...)):
+    """Categorize a list of extracted items.
+
+    Body: {"items": [{"name": str, "price": number, "quantity": number}, ...]}
+    """
+    items = payload.get("items")
+    if not isinstance(items, list):
+        raise HTTPException(400, "Body must include 'items' as a list")
+    try:
+        categorizer = get_categorizer()
+        results = categorizer.categorize_items(items)
+    except Exception as e:
+        raise HTTPException(500, f"Categorization failed: {e}")
+    return {"items": results, "db_stats": categorizer.stats()}
+
+
+@app.get("/api/categories")
+async def categories_endpoint():
+    return {"categories": CATEGORIES}
+
+
+@app.post("/api/products")
+async def add_product_endpoint(payload: dict = Body(...)):
+    """Add a user-reviewed item to the Product DB."""
+    name = (payload.get("product_name") or "").strip()
+    category = payload.get("category")
+    subcategory = payload.get("subcategory")
+    if not name:
+        raise HTTPException(400, "product_name is required")
+    if category not in CATEGORIES:
+        raise HTTPException(400, f"category must be one of {CATEGORIES}")
+    try:
+        entry = get_categorizer().add_product(name, category, subcategory)
+    except ValueError as e:
+        raise HTTPException(400, str(e))
+    except Exception as e:
+        raise HTTPException(500, f"Failed to save product: {e}")
+    return {"added": entry}
+
+
 @app.post("/api/pipeline/{engine}/{provider}")
 async def pipeline_endpoint(
     engine: str,
@@ -122,10 +164,18 @@ async def pipeline_endpoint(
     except Exception as e:
         raise HTTPException(500, f"Extraction failed: {e}")
 
+    categorized = None
+    if isinstance(extracted, dict) and isinstance(extracted.get("items"), list):
+        try:
+            categorized = get_categorizer().categorize_items(extracted["items"])
+        except Exception as e:
+            raise HTTPException(500, f"Categorization failed: {e}")
+
     return {
         "filename": file.filename,
         "engine": engine,
         "ocr_time_ms": ocr_result.get("processing_time_ms"),
         "ocr_text": ocr_result["text"],
         "extracted": extracted,
+        "categorized_items": categorized,
     }

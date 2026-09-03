@@ -1,0 +1,30 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 670,
+  "shop_name": "หมูกระทะเฮียเบิร์ด",
+  "datetime": "2025-10-29T18:42:00",
+  "items": [
+    {
+      "name": "หมูลัวนใหญ่ L",
+      "price": 399.0,
+      "quantity": 1
+    },
+    {
+      "name": "Coke L",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้าแข็ง",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "มามา",
+      "price": 121.0,
+      "quantity": 4
+    }
+  ],
+  "total": 517.88,
+  "currency": "USD"
+}

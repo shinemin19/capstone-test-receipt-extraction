@@ -1,0 +1,15 @@
+{
+  "shop_name": "KFC",
+  "date": "2025-11-22",
+  "items": [
+    {
+      "name": "HE SandersHit BM",
+      "price": "199.00"
+    },
+    {
+      "name": "Pepsi [Refill]",
+      "price": "49.00"
+    }
+  ],
+  "total": "248.00"
+}

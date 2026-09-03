@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 548,
+  "shop_name": "Prachomklao Thonburi Book Center",
+  "datetime": "2025-11-24T11:01:03",
+  "items": [
+    {
+      "name": "ซายแขนยาว X",
+      "price": 250.0,
+      "quantity": 1
+    },
+    {
+      "name": "รบสวนลด CasioFX991CW",
+      "price": 250.0,
+      "quantity": 1
+    }
+  ],
+  "total": 500.0,
+  "currency": "THB"
+}

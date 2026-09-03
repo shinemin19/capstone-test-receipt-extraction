@@ -1,0 +1,95 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1298,
+  "shop_name": "麻麻 - MAMA",
+  "datetime": "2025-11-29T09:18:00",
+  "items": [
+    {
+      "name": "ซุปหมาล่า ไก่",
+      "price": 119.0,
+      "quantity": 2
+    },
+    {
+      "name": "เส้นบะหมี: บะหมี ดั้งเดิม",
+      "price": 10.0,
+      "quantity": 2
+    },
+    {
+      "name": "ฟองเต้าหู้: ม้วน",
+      "price": 10.0,
+      "quantity": 2
+    },
+    {
+      "name": "รากบัว",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "มันฝรั่ง",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "ปลาไข",
+      "price": 30.0,
+      "quantity": 1
+    },
+    {
+      "name": "ลูกชิ้นเนื้อรัว",
+      "price": 15.0,
+      "quantity": 2
+    },
+    {
+      "name": "เนื้อไก่",
+      "price": 30.0,
+      "quantity": 2
+    },
+    {
+      "name": "หอยแมลงภู่ชิลี",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "หมูสามชั้น",
+      "price": 25.0,
+      "quantity": 1
+    },
+    {
+      "name": "เนื้อรัวออสเตรเลีย",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "บรอกโคลี",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "กระเจียบ",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ฟองเต้าหู้ซีฟูต",
+      "price": 10.0,
+      "quantity": 2
+    },
+    {
+      "name": "ข้าวสวย",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "Coke",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้ำดื่ม 600 ml",
+      "price": 10.0,
+      "quantity": 1
+    }
+  ],
+  "total": 523.0,
+  "currency": "THB"
+}

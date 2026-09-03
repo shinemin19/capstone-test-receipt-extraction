@@ -1,0 +1,23 @@
+{
+  "shop_name": "GREEN FIELD",
+  "date": "2016-05-26",
+  "items": [
+    {
+      "name": "Coffee",
+      "price": "3.00"
+    },
+    {
+      "name": "Lunch",
+      "price": "45.90"
+    },
+    {
+      "name": "Coke",
+      "price": "3.00"
+    },
+    {
+      "name": "Tax",
+      "price": "4.68"
+    }
+  ],
+  "total": "56.58"
+}

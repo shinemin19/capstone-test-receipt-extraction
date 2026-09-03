@@ -1,0 +1,27 @@
+{
+  "shop_name": "Retro Teahouse",
+  "date": "2025-11-22",
+  "items": [
+    {
+      "name": "Grass jelly with lime",
+      "price": "35.00"
+    },
+    {
+      "name": "Chicken Curry Set",
+      "price": "80.00"
+    },
+    {
+      "name": "Tofu salad",
+      "price": "50.00"
+    },
+    {
+      "name": "Noodle Thick (Nan Gyi Thoke)",
+      "price": "70.00"
+    },
+    {
+      "name": "Rakhaing Mont T",
+      "price": "45.00"
+    }
+  ],
+  "total": "280.00"
+}

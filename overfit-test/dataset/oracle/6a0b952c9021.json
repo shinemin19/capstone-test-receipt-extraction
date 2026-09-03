@@ -1,0 +1,45 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 862,
+  "shop_name": "MAMA",
+  "datetime": "2025-11-23T09:12:00",
+  "items": [
+    {
+      "name": "ผัดหมาล่า หมู",
+      "price": 109.0,
+      "quantity": 1
+    },
+    {
+      "name": "เส้นมันเทศ",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "เส้นบะหมี่",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ข้าวสวย",
+      "price": 20.0,
+      "quantity": 2
+    },
+    {
+      "name": "มันฝรั่ง",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ไส้กรอกไก่หนังกรอบ",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "ไวดีม 600 ml",
+      "price": 47.25,
+      "quantity": 4
+    }
+  ],
+  "total": 189.0,
+  "currency": "THB"
+}

@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 434,
+  "shop_name": "7-Eleven",
+  "datetime": "1968-11-12T05:00:00",
+  "items": [
+    {
+      "name": "ช้าวสวย",
+      "price": 15.0,
+      "quantity": 1
+    }
+  ],
+  "total": 15.0,
+  "currency": "THB"
+}

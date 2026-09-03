@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 750,
+  "shop_name": "ร้านอาหารสุกัติน่อย",
+  "datetime": "2025-11-11T22:55:00",
+  "items": [
+    {
+      "name": "อานาร",
+      "price": 241.895,
+      "quantity": 2
+    },
+    {
+      "name": "สุก็ บุฟเฟต์ ผู้ในญ",
+      "price": 438.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้าชุปหมาล่า + น้าชุปใส",
+      "price": 45.79,
+      "quantity": 1
+    },
+    {
+      "name": "เครื่องต้น",
+      "price": 78.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้ารีฟิลสผู่ใหญ",
+      "price": 78.0,
+      "quantity": 2
+    }
+  ],
+  "total": 601.12,
+  "currency": "THB"
+}

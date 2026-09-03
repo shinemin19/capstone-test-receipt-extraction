@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 657,
+  "shop_name": "MIXUE",
+  "datetime": "2025-11-10T19:32:00",
+  "items": [
+    {
+      "name": "ชาดำมะนาว Lemon Black Tea",
+      "price": 5.0,
+      "quantity": 5
+    }
+  ],
+  "total": 25.0,
+  "currency": "THB"
+}

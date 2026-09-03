@@ -2,8 +2,11 @@ fastapi
 uvicorn[standard]
 python-multipart
 surya-ocr
+easyocr
+rapidocr-onnxruntime
 Pillow
 transformers<5
 google-generativeai
 groq
 python-dotenv
+rapidfuzz

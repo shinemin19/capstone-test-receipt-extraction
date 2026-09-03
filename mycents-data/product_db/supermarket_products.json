@@ -1,0 +1,457 @@
+[
+  {
+    "product_name": "cp pork sausage 200g",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "cp prk ssg 200g",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "betagro fresh pork mince 500g",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "btgro prk minc 500",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mama pork flavour 55g",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mama prk 55g",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "dutch mill plain yogurt 130g",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "dutch mill ygt plain 130",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "singha mineral water 1.5l",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "singha wtr 1.5l",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "chang beer 330ml can",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "chang beer 330 can",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "leo beer 640ml bottle",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tipco mixed fruit juice 1l",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ufc tomato ketchup 340g",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ufc ketchup 340g",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "oyster sauce megachef 300ml",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "megachef oyst sc 300",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "fish sauce tiparos 700ml",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tiparos fish sc 700",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "jasmine rice 5kg",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "jasmine rice 5kg bag",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "sunflower cooking oil 1l",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "king island fresh milk 1l",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "farm fresh egg 10 pcs",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "big c banana bunch",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tops fresh tomato 500g",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "lotus's fresh morning glory",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "bireley's orange 200ml",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "knorr chicken cube 24g",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "colgate toothpaste 150g",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "dettol hand sanitizer 50ml",
+    "category": "Health & Wellness",
+    "subcategory": "Personal care",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "downy fabric softener 500ml",
+    "category": "Food & Dining",
+    "subcategory": "Household supplies",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "nam pla tiparos 700ml",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "thai chili paste 200g",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "sticky rice 1kg",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "palm sugar 500g",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tamarind paste 200g",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "coconut milk 250ml",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pork belly 500g",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "chicken thigh 500g",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tilapia fresh whole",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "kale 500g",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "holy basil 100g",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "lime 1kg",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "fresh chili 100g",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "garlic 200g",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "lay's seaweed 44g",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "tao kae noi seaweed 32g",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pretz original 49g",
+    "category": "Food & Dining",
+    "subcategory": "Snacks & sweets",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "makro jasmine rice 5kg",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "instant noodle 24 pack",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "egg tray 12 pcs",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "cooking oil 1l bottle",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "family detergent 3kg",
+    "category": "Food & Dining",
+    "subcategory": "Household supplies",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "น้ำปลา",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ซอสหอยนางรม",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ข้าวเหนียว",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "น้ำมะพร้าว",
+    "category": "Food & Dining",
+    "subcategory": "Condiments & cooking",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "บะหมี่กึ่งสำเร็จรูป",
+    "category": "Food & Dining",
+    "subcategory": "Instant & frozen",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "น้ำเปล่า",
+    "category": "Food & Dining",
+    "subcategory": "Drinks & beverages",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ไข่ไก่",
+    "category": "Food & Dining",
+    "subcategory": "Dairy & eggs",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "หมูสามชั้น",
+    "category": "Food & Dining",
+    "subcategory": "Meat & seafood",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ผักคะน้า",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "กระเทียม",
+    "category": "Food & Dining",
+    "subcategory": "Fresh produce",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  }
+]

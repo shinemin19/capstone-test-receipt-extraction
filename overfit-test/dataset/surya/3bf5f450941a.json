@@ -1,0 +1,231 @@
+{
+  "text": "No. 0011084092 Bate 24/11/2568\nPrachomklao Thonburi Book Center\n126 Prach Uthit Rd, Bang mod, Thungkhru\nBangkok 10140 Fanpage/KMUTT BOOK STORE\n----TAX INV(ABB)-\n220.00\nเดือชกศึกษาชายแบนส\n1 @ 220.00)\n220 - 00\n1 รายการ 1 ชั้น รวม\n220.00\n220.00\n7721\n220.00\nU0151=1000\n60-ORCODE S.ASTINA\nCASH2 11:01:56\nPOS:001\n*No Return & Refund*\n*Damaged exchange within 7 Days.\naudaeous ad. Sudouad CasioFX991CW\nThank You.",
+  "lines": [
+    {
+      "text": "No. 0011084092 Bate 24/11/2568",
+      "confidence": 0.987,
+      "bbox": [
+        216.0,
+        717.0,
+        750.0,
+        769.0
+      ]
+    },
+    {
+      "text": "Prachomklao Thonburi Book Center",
+      "confidence": 0.979,
+      "bbox": [
+        218.0,
+        766.0,
+        714.0,
+        806.0
+      ]
+    },
+    {
+      "text": "126 Prach Uthit Rd, Bang mod, Thungkhru",
+      "confidence": 0.963,
+      "bbox": [
+        219.0,
+        788.0,
+        796.0,
+        861.0
+      ]
+    },
+    {
+      "text": "Bangkok 10140 Fanpage/KMUTT BOOK STORE",
+      "confidence": 0.992,
+      "bbox": [
+        222.0,
+        829.0,
+        797.0,
+        902.0
+      ]
+    },
+    {
+      "text": "----TAX INV(ABB)-",
+      "confidence": 0.813,
+      "bbox": [
+        273.0,
+        891.0,
+        622.0,
+        930.0
+      ]
+    },
+    {
+      "text": "220.00",
+      "confidence": 0.99,
+      "bbox": [
+        708.0,
+        911.0,
+        803.0,
+        951.0
+      ]
+    },
+    {
+      "text": "เดือชกศึกษาชายแบนส",
+      "confidence": 0.669,
+      "bbox": [
+        232.0,
+        935.0,
+        479.0,
+        967.0
+      ]
+    },
+    {
+      "text": "1 @ 220.00)",
+      "confidence": 0.925,
+      "bbox": [
+        247.0,
+        973.0,
+        506.0,
+        1012.0
+      ]
+    },
+    {
+      "text": "220 - 00",
+      "confidence": 0.973,
+      "bbox": [
+        716.0,
+        1038.0,
+        809.0,
+        1075.0
+      ]
+    },
+    {
+      "text": "1 รายการ 1 ชั้น รวม",
+      "confidence": 0.733,
+      "bbox": [
+        249.0,
+        1034.0,
+        608.0,
+        1102.0
+      ]
+    },
+    {
+      "text": "220.00",
+      "confidence": 0.971,
+      "bbox": [
+        718.0,
+        1081.0,
+        812.0,
+        1117.0
+      ]
+    },
+    {
+      "text": "220.00",
+      "confidence": 0.987,
+      "bbox": [
+        430.0,
+        1137.0,
+        526.0,
+        1167.0
+      ]
+    },
+    {
+      "text": "7721",
+      "confidence": 0.579,
+      "bbox": [
+        240.0,
+        1151.0,
+        297.0,
+        1189.0
+      ]
+    },
+    {
+      "text": "220.00",
+      "confidence": 0.989,
+      "bbox": [
+        722.0,
+        1170.0,
+        818.0,
+        1203.0
+      ]
+    },
+    {
+      "text": "U0151=1000",
+      "confidence": 0.427,
+      "bbox": [
+        229.0,
+        1178.0,
+        379.0,
+        1232.0
+      ]
+    },
+    {
+      "text": "60-ORCODE S.ASTINA",
+      "confidence": 0.513,
+      "bbox": [
+        229.0,
+        1208.0,
+        523.0,
+        1278.0
+      ]
+    },
+    {
+      "text": "CASH2 11:01:56",
+      "confidence": 0.978,
+      "bbox": [
+        451.0,
+        1341.0,
+        750.0,
+        1377.0
+      ]
+    },
+    {
+      "text": "POS:001",
+      "confidence": 0.984,
+      "bbox": [
+        230.0,
+        1353.0,
+        352.0,
+        1405.0
+      ]
+    },
+    {
+      "text": "*No Return & Refund*",
+      "confidence": 0.97,
+      "bbox": [
+        229.0,
+        1413.0,
+        560.0,
+        1494.0
+      ]
+    },
+    {
+      "text": "*Damaged exchange within 7 Days.",
+      "confidence": 0.769,
+      "bbox": [
+        230.0,
+        1452.0,
+        737.0,
+        1538.0
+      ]
+    },
+    {
+      "text": "audaeous ad. Sudouad CasioFX991CW",
+      "confidence": 0.178,
+      "bbox": [
+        232.0,
+        1494.0,
+        743.0,
+        1582.0
+      ]
+    },
+    {
+      "text": "Thank You.",
+      "confidence": 0.984,
+      "bbox": [
+        363.0,
+        1591.0,
+        529.0,
+        1642.0
+      ]
+    }
+  ],
+  "line_count": 22,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 11402
+}

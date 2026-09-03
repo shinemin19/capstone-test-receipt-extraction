@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 817,
+  "shop_name": "7-Eleven",
+  "datetime": null,
+  "items": [
+    {
+      "name": "วิตอะเดย์ สัม ชี100",
+      "price": 16.0,
+      "quantity": 1
+    },
+    {
+      "name": "ข้าวสวยหอมมะลี",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ตราปั่นจังหวัด",
+      "price": 31.0,
+      "quantity": 1
+    }
+  ],
+  "total": 62.0,
+  "currency": "THB"
+}

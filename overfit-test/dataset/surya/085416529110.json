@@ -1,0 +1,221 @@
+{
+  "text": "STORE#3249 TAX ID: 0105560127042\nTex Invoice (ABB) VAT Included POS ID: E030280002A1256 Invoice ID: 3249-903-0021787\n5099\nHost: Kiosk3\n21/11/2025\n5099\n5:36 PM\n9030035\n1 COB\n45.00\nHS Piece\nShrimp Donut\n39.00\nTake Away Total\n84.00\nTHAIQR SOK\nB84.00\nฮื้อ 100 บ ครึ้งถัดไปภายใน 30 วัน\nรับวิงช์แช่บ 2 ชิ้น แสดงความคิดเห็น<br>ที่ พพพ.kfclistensth.com ภายใน 3 วัน\nดูเงือนไข www.kfc.co.th\nCheck Closed ---",
+  "lines": [
+    {
+      "text": "STORE#3249 TAX ID: 0105560127042",
+      "confidence": 0.907,
+      "bbox": [
+        378.0,
+        337.0,
+        772.0,
+        403.0
+      ]
+    },
+    {
+      "text": "Tex Invoice (ABB) VAT Included POS ID: E030280002A1256 Invoice ID: 3249-903-0021787",
+      "confidence": 0.985,
+      "bbox": [
+        311.0,
+        391.0,
+        705.0,
+        482.0
+      ]
+    },
+    {
+      "text": "5099",
+      "confidence": 0.975,
+      "bbox": [
+        614.0,
+        519.0,
+        753.0,
+        552.0
+      ]
+    },
+    {
+      "text": "Host: Kiosk3",
+      "confidence": 0.968,
+      "bbox": [
+        300.0,
+        564.0,
+        463.0,
+        595.0
+      ]
+    },
+    {
+      "text": "21/11/2025",
+      "confidence": 0.997,
+      "bbox": [
+        717.0,
+        577.0,
+        851.0,
+        612.0
+      ]
+    },
+    {
+      "text": "5099",
+      "confidence": 0.994,
+      "bbox": [
+        299.0,
+        590.0,
+        359.0,
+        616.0
+      ]
+    },
+    {
+      "text": "5:36 PM",
+      "confidence": 0.997,
+      "bbox": [
+        756.0,
+        605.0,
+        851.0,
+        636.0
+      ]
+    },
+    {
+      "text": "9030035",
+      "confidence": 0.998,
+      "bbox": [
+        757.0,
+        632.0,
+        852.0,
+        660.0
+      ]
+    },
+    {
+      "text": "1 COB",
+      "confidence": 0.953,
+      "bbox": [
+        297.0,
+        672.0,
+        369.0,
+        701.0
+      ]
+    },
+    {
+      "text": "45.00",
+      "confidence": 0.968,
+      "bbox": [
+        785.0,
+        687.0,
+        855.0,
+        715.0
+      ]
+    },
+    {
+      "text": "HS Piece",
+      "confidence": 0.74,
+      "bbox": [
+        317.0,
+        700.0,
+        434.0,
+        734.0
+      ]
+    },
+    {
+      "text": "Shrimp Donut",
+      "confidence": 0.909,
+      "bbox": [
+        292.0,
+        729.0,
+        460.0,
+        763.0
+      ]
+    },
+    {
+      "text": "39.00",
+      "confidence": 0.987,
+      "bbox": [
+        786.0,
+        745.0,
+        858.0,
+        773.0
+      ]
+    },
+    {
+      "text": "Take Away Total",
+      "confidence": 0.948,
+      "bbox": [
+        285.0,
+        823.0,
+        496.0,
+        859.0
+      ]
+    },
+    {
+      "text": "84.00",
+      "confidence": 0.986,
+      "bbox": [
+        789.0,
+        838.0,
+        861.0,
+        867.0
+      ]
+    },
+    {
+      "text": "THAIQR SOK",
+      "confidence": 0.868,
+      "bbox": [
+        285.0,
+        884.0,
+        428.0,
+        916.0
+      ]
+    },
+    {
+      "text": "B84.00",
+      "confidence": 0.494,
+      "bbox": [
+        777.0,
+        898.0,
+        864.0,
+        927.0
+      ]
+    },
+    {
+      "text": "ฮื้อ 100 บ ครึ้งถัดไปภายใน 30 วัน",
+      "confidence": 0.375,
+      "bbox": [
+        331.0,
+        1005.0,
+        743.0,
+        1082.0
+      ]
+    },
+    {
+      "text": "รับวิงช์แช่บ 2 ชิ้น แสดงความคิดเห็น<br>ที่ พพพ.kfclistensth.com ภายใน 3 วัน",
+      "confidence": 0.974,
+      "bbox": [
+        312.0,
+        1070.0,
+        797.0,
+        1202.0
+      ]
+    },
+    {
+      "text": "ดูเงือนไข www.kfc.co.th",
+      "confidence": 0.994,
+      "bbox": [
+        398.0,
+        1183.0,
+        708.0,
+        1233.0
+      ]
+    },
+    {
+      "text": "Check Closed ---",
+      "confidence": 0.957,
+      "bbox": [
+        471.0,
+        1552.0,
+        692.0,
+        1584.0
+      ]
+    }
+  ],
+  "line_count": 21,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 17929
+}

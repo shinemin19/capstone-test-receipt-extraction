@@ -2,8 +2,15 @@ import { useState } from "react";
 import UploadZone from "./components/UploadZone";
 import OcrResults from "./components/OcrResults";
 import ExtractedView from "./components/ExtractedView";
-import { uploadReceipt, extractReceipt } from "./api";
-import type { Engine, OcrResponse, ExtractProvider, ExtractedReceipt } from "./types";
+import CategorizedView from "./components/CategorizedView";
+import { uploadReceipt, extractReceipt, categorizeItems } from "./api";
+import type {
+  Engine,
+  OcrResponse,
+  ExtractProvider,
+  ExtractedReceipt,
+  CategorizedItem,
+} from "./types";
 
 const PROVIDERS: { value: ExtractProvider; label: string }[] = [
   { value: "gemini", label: "Gemini 2.5 Flash" },
@@ -30,6 +37,23 @@ function App() {
   const [error, setError] = useState<string | null>(null);
   const [extracted, setExtracted] = useState<Partial<Record<ExtractKey, ExtractedReceipt>>>({});
   const [extracting, setExtracting] = useState<ExtractKey | null>(null);
+  const [categorized, setCategorized] = useState<Partial<Record<ExtractKey, CategorizedItem[]>>>({});
+  const [categorizing, setCategorizing] = useState<ExtractKey | null>(null);
+
+  const handleCategorize = async (key: ExtractKey) => {
+    const data = extracted[key];
+    if (!data?.items?.length) return;
+    setCategorizing(key);
+    setError(null);
+    try {
+      const res = await categorizeItems(data.items);
+      setCategorized((prev) => ({ ...prev, [key]: res.items }));
+    } catch (e: unknown) {
+      setError(e instanceof Error ? e.message : "Categorization failed");
+    } finally {
+      setCategorizing(null);
+    }
+  };
 
   const handleExtract = async (eng: Engine, provider: ExtractProvider) => {
     const ocr = results[eng];
@@ -238,6 +262,41 @@ function App() {
                             }}
                           >
                             <ExtractedView data={data} />
+                            {!!data.items?.length && (
+                              <div style={{ marginTop: 12, paddingTop: 12, borderTop: "1px dashed #e2e8f0" }}>
+                                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
+                                  <div style={{ fontSize: 12, fontWeight: 600 }}>Categorization</div>
+                                  <button
+                                    onClick={() => handleCategorize(key)}
+                                    disabled={categorizing === key}
+                                    style={{
+                                      padding: "4px 10px",
+                                      fontSize: 11,
+                                      borderRadius: 4,
+                                      border: "1px solid #4f46e5",
+                                      background: categorizing === key ? "#e0e7ff" : "#4f46e5",
+                                      color: categorizing === key ? "#4f46e5" : "#fff",
+                                      cursor: categorizing === key ? "not-allowed" : "pointer",
+                                      fontWeight: 600,
+                                    }}
+                                  >
+                                    {categorizing === key
+                                      ? "Categorizing..."
+                                      : categorized[key]
+                                      ? "Re-run"
+                                      : "Categorize"}
+                                  </button>
+                                </div>
+                                {categorized[key] && (
+                                  <CategorizedView
+                                    items={categorized[key]!}
+                                    onItemSaved={() => {
+                                      // Item saved — keep state as-is; CategorizedView shows ✓
+                                    }}
+                                  />
+                                )}
+                              </div>
+                            )}
                           </div>
                         );
                       })}

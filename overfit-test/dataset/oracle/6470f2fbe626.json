@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 695,
+  "shop_name": "KFC",
+  "datetime": "2025-11-10T00:04:00",
+  "items": [
+    {
+      "name": "COB",
+      "price": 129.0,
+      "quantity": 1
+    },
+    {
+      "name": "French fries",
+      "price": 0,
+      "quantity": 2
+    },
+    {
+      "name": "PEPSI 340 ML",
+      "price": 0,
+      "quantity": 1
+    }
+  ],
+  "total": 129.0,
+  "currency": "THB"
+}

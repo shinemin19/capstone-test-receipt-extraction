@@ -1,0 +1,55 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 843,
+  "shop_name": "MAMA jirjin",
+  "datetime": "2025-10-28T09:23:00",
+  "items": [
+    {
+      "name": "ผัดหมาล่า ไก่",
+      "price": 99.0,
+      "quantity": 1
+    },
+    {
+      "name": "เส้นมันเทศ",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "เส้นบะหมี่",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ข้าวสวย",
+      "price": 10.0,
+      "quantity": 2
+    },
+    {
+      "name": "มะเชื้อยาว",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ฟองเต้าหู้ชีฟูด",
+      "price": 15.0,
+      "quantity": 2
+    },
+    {
+      "name": "ฟองเต้าหู้ชีส",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ลูกชิ้นเนื้อวัวออสเตรเลีย",
+      "price": 40.0,
+      "quantity": 1
+    },
+    {
+      "name": "เครื่องดื่มโซตา NY",
+      "price": 254.0,
+      "quantity": 1
+    }
+  ],
+  "total": 254.0,
+  "currency": "USD"
+}

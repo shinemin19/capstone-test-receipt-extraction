@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 629,
+  "shop_name": "7-Eleven",
+  "datetime": "2023-11-29T18:41:00",
+  "items": [
+    {
+      "name": "ข้าวสวย",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "เป็นสี 550 มจ.",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "กล้วยหอม",
+      "price": 35.0,
+      "quantity": 2
+    }
+  ],
+  "total": null,
+  "currency": "THB"
+}

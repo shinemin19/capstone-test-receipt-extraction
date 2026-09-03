@@ -1,0 +1,60 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1022,
+  "shop_name": "MAMA sinsin",
+  "datetime": "2025-11-29T10:12:00",
+  "items": [
+    {
+      "name": "ชุปหมาล่านมช้าว",
+      "price": 159.0,
+      "quantity": 1
+    },
+    {
+      "name": "โฮ๊ต หมู",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ข้าวสวย",
+      "price": 10.0,
+      "quantity": 2
+    },
+    {
+      "name": "ผัก",
+      "price": 5.0,
+      "quantity": 2
+    },
+    {
+      "name": "รากบัว",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "มันฝรั่ง",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "เบคอนพื้น",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "ใส้กรอกไก่หนัง",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้าดื่ม 600 ml",
+      "price": 10.0,
+      "quantity": 1
+    },
+    {
+      "name": "辣条 Latiao",
+      "price": 10.0,
+      "quantity": 1
+    }
+  ],
+  "total": 304.0,
+  "currency": "THB"
+}

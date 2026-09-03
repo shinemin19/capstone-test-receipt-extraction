@@ -1,0 +1,361 @@
+{
+  "text": "สแกนง่าย\nระบ<sub>้</sub> คัดระบทกแอปฯ ธนาคาร\nAyar House Bar & Restaurant\nAyar House Bar & Restaurant\nประเทศไทย\nTAX ID: 3100700547308\nInvoice\nTable: C5\nStaff: Yodying Jienjitlert\nGuests: 2\nDate: 16/11/25\nTime: 18:00\n1\nKyay Ohh Si Chat\n269.00\n- Mega\nPork/Hy.\n1\nWater/น้ำเปล่า\n20.00\nItems: 2\nSubtotal:\n289.00\nService Charge(3%):\n8.67\nBefore VAT:\n297.67\nVAT(7%).\n20.84\nRounding:\n0.49\nTotal:\n319.00\n____\nThank You",
+  "lines": [
+    {
+      "text": "สแกนง่าย",
+      "confidence": 0.657,
+      "bbox": [
+        351.0,
+        365.0,
+        648.0,
+        428.0
+      ]
+    },
+    {
+      "text": "ระบ<sub>้</sub> คัดระบทกแอปฯ ธนาคาร",
+      "confidence": 0.252,
+      "bbox": [
+        252.0,
+        439.0,
+        790.0,
+        483.0
+      ]
+    },
+    {
+      "text": "Ayar House Bar & Restaurant",
+      "confidence": 0.77,
+      "bbox": [
+        286.0,
+        532.0,
+        770.0,
+        584.0
+      ]
+    },
+    {
+      "text": "Ayar House Bar & Restaurant",
+      "confidence": 0.881,
+      "bbox": [
+        339.0,
+        571.0,
+        710.0,
+        612.0
+      ]
+    },
+    {
+      "text": "ประเทศไทย",
+      "confidence": 0.795,
+      "bbox": [
+        443.0,
+        612.0,
+        593.0,
+        645.0
+      ]
+    },
+    {
+      "text": "TAX ID: 3100700547308",
+      "confidence": 0.991,
+      "bbox": [
+        353.0,
+        645.0,
+        687.0,
+        687.0
+      ]
+    },
+    {
+      "text": "Invoice",
+      "confidence": 0.649,
+      "bbox": [
+        444.0,
+        712.0,
+        577.0,
+        750.0
+      ]
+    },
+    {
+      "text": "Table: C5",
+      "confidence": 0.983,
+      "bbox": [
+        210.0,
+        764.0,
+        355.0,
+        797.0
+      ]
+    },
+    {
+      "text": "Staff: Yodying Jienjitlert",
+      "confidence": 0.939,
+      "bbox": [
+        205.0,
+        793.0,
+        538.0,
+        842.0
+      ]
+    },
+    {
+      "text": "Guests: 2",
+      "confidence": 0.912,
+      "bbox": [
+        201.0,
+        826.0,
+        341.0,
+        860.0
+      ]
+    },
+    {
+      "text": "Date: 16/11/25",
+      "confidence": 0.991,
+      "bbox": [
+        196.0,
+        860.0,
+        399.0,
+        898.0
+      ]
+    },
+    {
+      "text": "Time: 18:00",
+      "confidence": 0.989,
+      "bbox": [
+        630.0,
+        885.0,
+        806.0,
+        919.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.985,
+      "bbox": [
+        194.0,
+        918.0,
+        216.0,
+        940.0
+      ]
+    },
+    {
+      "text": "Kyay Ohh Si Chat",
+      "confidence": 0.868,
+      "bbox": [
+        291.0,
+        923.0,
+        553.0,
+        967.0
+      ]
+    },
+    {
+      "text": "269.00",
+      "confidence": 0.985,
+      "bbox": [
+        695.0,
+        943.0,
+        801.0,
+        979.0
+      ]
+    },
+    {
+      "text": "- Mega",
+      "confidence": 0.8,
+      "bbox": [
+        287.0,
+        954.0,
+        396.0,
+        993.0
+      ]
+    },
+    {
+      "text": "Pork/Hy.",
+      "confidence": 0.845,
+      "bbox": [
+        280.0,
+        995.0,
+        410.0,
+        1039.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.991,
+      "bbox": [
+        175.0,
+        1044.0,
+        196.0,
+        1068.0
+      ]
+    },
+    {
+      "text": "Water/น้ำเปล่า",
+      "confidence": 0.98,
+      "bbox": [
+        272.0,
+        1038.0,
+        479.0,
+        1088.0
+      ]
+    },
+    {
+      "text": "20.00",
+      "confidence": 0.986,
+      "bbox": [
+        709.0,
+        1076.0,
+        797.0,
+        1110.0
+      ]
+    },
+    {
+      "text": "Items: 2",
+      "confidence": 0.945,
+      "bbox": [
+        157.0,
+        1117.0,
+        281.0,
+        1149.0
+      ]
+    },
+    {
+      "text": "Subtotal:",
+      "confidence": 0.971,
+      "bbox": [
+        375.0,
+        1172.0,
+        515.0,
+        1214.0
+      ]
+    },
+    {
+      "text": "289.00",
+      "confidence": 0.986,
+      "bbox": [
+        692.0,
+        1196.0,
+        801.0,
+        1233.0
+      ]
+    },
+    {
+      "text": "Service Charge(3%):",
+      "confidence": 0.992,
+      "bbox": [
+        201.0,
+        1195.0,
+        509.0,
+        1257.0
+      ]
+    },
+    {
+      "text": "8.67",
+      "confidence": 0.99,
+      "bbox": [
+        727.0,
+        1237.0,
+        801.0,
+        1274.0
+      ]
+    },
+    {
+      "text": "Before VAT:",
+      "confidence": 0.897,
+      "bbox": [
+        330.0,
+        1245.0,
+        506.0,
+        1293.0
+      ]
+    },
+    {
+      "text": "297.67",
+      "confidence": 0.979,
+      "bbox": [
+        695.0,
+        1276.0,
+        801.0,
+        1313.0
+      ]
+    },
+    {
+      "text": "VAT(7%).",
+      "confidence": 0.967,
+      "bbox": [
+        358.0,
+        1288.0,
+        504.0,
+        1334.0
+      ]
+    },
+    {
+      "text": "20.84",
+      "confidence": 0.973,
+      "bbox": [
+        706.0,
+        1316.0,
+        798.0,
+        1354.0
+      ]
+    },
+    {
+      "text": "Rounding:",
+      "confidence": 0.922,
+      "bbox": [
+        344.0,
+        1325.0,
+        501.0,
+        1376.0
+      ]
+    },
+    {
+      "text": "0.49",
+      "confidence": 0.96,
+      "bbox": [
+        720.0,
+        1356.0,
+        797.0,
+        1395.0
+      ]
+    },
+    {
+      "text": "Total:",
+      "confidence": 0.965,
+      "bbox": [
+        406.0,
+        1414.0,
+        497.0,
+        1456.0
+      ]
+    },
+    {
+      "text": "319.00",
+      "confidence": 0.902,
+      "bbox": [
+        683.0,
+        1438.0,
+        794.0,
+        1479.0
+      ]
+    },
+    {
+      "text": "____",
+      "confidence": 0.497,
+      "bbox": [
+        402.0,
+        1475.0,
+        522.0,
+        1499.0
+      ]
+    },
+    {
+      "text": "Thank You",
+      "confidence": 0.972,
+      "bbox": [
+        365.0,
+        1523.0,
+        529.0,
+        1571.0
+      ]
+    }
+  ],
+  "line_count": 35,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 7727
+}

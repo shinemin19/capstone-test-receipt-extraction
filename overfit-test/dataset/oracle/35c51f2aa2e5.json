@@ -1,0 +1,15 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 545,
+  "shop_name": "LINE MAN Pick & GO",
+  "datetime": "2025-11-12T15:40:35",
+  "items": [
+    {
+      "name": "หม่าล่าถึงเซตสุดคุ้ม A",
+      "price": 199.0,
+      "quantity": 1
+    }
+  ],
+  "total": 199.0,
+  "currency": "THB"
+}

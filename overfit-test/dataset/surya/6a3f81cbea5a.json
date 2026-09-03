@@ -1,0 +1,341 @@
+{
+  "text": "after you\nAfter You\nSusco Square พุทธบุชา(AMSS)\nTAX INVOICE(ABB) / RECEIPT / VAT INCLUDED\nTAX: 0107559000109\nRD: E030280002A0960\nSTAFF: รัฐพาษ์ ภูผาดแร่\n07/11/2025 17:35:15\n00000/01 Susco Square พุทธบุรก(AMSS) No: 01022702\nEatln 3\nBaby two tone kakigori\n205.00\n1\nStrawberry Crumble (Ice Cream)\n195.00\n1\nSubtotal\n2\n400.00\nTotal\n400.00\n<b>Grand Total</b>\n400.00\nVatable\n373.83\nVAT\n26.17\nK-Plus\n400.00\nCHANGE\n0.00\nRegister Member please scan\nThank You na ka ^ ^",
+  "lines": [
+    {
+      "text": "after you",
+      "confidence": 0.929,
+      "bbox": [
+        347.0,
+        611.0,
+        736.0,
+        717.0
+      ]
+    },
+    {
+      "text": "After You",
+      "confidence": 0.876,
+      "bbox": [
+        461.0,
+        723.0,
+        592.0,
+        758.0
+      ]
+    },
+    {
+      "text": "Susco Square พุทธบุชา(AMSS)",
+      "confidence": 0.994,
+      "bbox": [
+        313.0,
+        747.0,
+        741.0,
+        800.0
+      ]
+    },
+    {
+      "text": "TAX INVOICE(ABB) / RECEIPT / VAT INCLUDED",
+      "confidence": 0.995,
+      "bbox": [
+        174.0,
+        784.0,
+        885.0,
+        839.0
+      ]
+    },
+    {
+      "text": "TAX: 0107559000109",
+      "confidence": 0.999,
+      "bbox": [
+        134.0,
+        813.0,
+        571.0,
+        882.0
+      ]
+    },
+    {
+      "text": "RD: E030280002A0960",
+      "confidence": 0.984,
+      "bbox": [
+        569.0,
+        818.0,
+        924.0,
+        871.0
+      ]
+    },
+    {
+      "text": "STAFF: รัฐพาษ์ ภูผาดแร่",
+      "confidence": 0.992,
+      "bbox": [
+        130.0,
+        850.0,
+        478.0,
+        914.0
+      ]
+    },
+    {
+      "text": "07/11/2025 17:35:15",
+      "confidence": 0.998,
+      "bbox": [
+        615.0,
+        855.0,
+        927.0,
+        904.0
+      ]
+    },
+    {
+      "text": "00000/01 Susco Square พุทธบุรก(AMSS) No: 01022702",
+      "confidence": 0.922,
+      "bbox": [
+        130.0,
+        888.0,
+        928.0,
+        948.0
+      ]
+    },
+    {
+      "text": "Eatln 3",
+      "confidence": 0.949,
+      "bbox": [
+        477.0,
+        945.0,
+        576.0,
+        974.0
+      ]
+    },
+    {
+      "text": "Baby two tone kakigori",
+      "confidence": 0.981,
+      "bbox": [
+        123.0,
+        984.0,
+        453.0,
+        1038.0
+      ]
+    },
+    {
+      "text": "205.00",
+      "confidence": 0.987,
+      "bbox": [
+        818.0,
+        991.0,
+        932.0,
+        1026.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.997,
+      "bbox": [
+        659.0,
+        1001.0,
+        672.0,
+        1026.0
+      ]
+    },
+    {
+      "text": "Strawberry Crumble (Ice Cream)",
+      "confidence": 0.974,
+      "bbox": [
+        121.0,
+        1021.0,
+        594.0,
+        1075.0
+      ]
+    },
+    {
+      "text": "195.00",
+      "confidence": 0.973,
+      "bbox": [
+        823.0,
+        1031.0,
+        933.0,
+        1063.0
+      ]
+    },
+    {
+      "text": "1",
+      "confidence": 0.986,
+      "bbox": [
+        659.0,
+        1035.0,
+        674.0,
+        1063.0
+      ]
+    },
+    {
+      "text": "Subtotal",
+      "confidence": 0.743,
+      "bbox": [
+        118.0,
+        1083.0,
+        245.0,
+        1113.0
+      ]
+    },
+    {
+      "text": "2",
+      "confidence": 0.989,
+      "bbox": [
+        657.0,
+        1090.0,
+        679.0,
+        1122.0
+      ]
+    },
+    {
+      "text": "400.00",
+      "confidence": 0.98,
+      "bbox": [
+        822.0,
+        1089.0,
+        936.0,
+        1121.0
+      ]
+    },
+    {
+      "text": "Total",
+      "confidence": 0.779,
+      "bbox": [
+        116.0,
+        1120.0,
+        199.0,
+        1154.0
+      ]
+    },
+    {
+      "text": "400.00",
+      "confidence": 0.962,
+      "bbox": [
+        825.0,
+        1130.0,
+        936.0,
+        1163.0
+      ]
+    },
+    {
+      "text": "<b>Grand Total</b>",
+      "confidence": 0.963,
+      "bbox": [
+        114.0,
+        1166.0,
+        313.0,
+        1203.0
+      ]
+    },
+    {
+      "text": "400.00",
+      "confidence": 0.95,
+      "bbox": [
+        816.0,
+        1172.0,
+        934.0,
+        1202.0
+      ]
+    },
+    {
+      "text": "Vatable",
+      "confidence": 0.798,
+      "bbox": [
+        108.0,
+        1212.0,
+        232.0,
+        1244.0
+      ]
+    },
+    {
+      "text": "373.83",
+      "confidence": 0.98,
+      "bbox": [
+        826.0,
+        1219.0,
+        941.0,
+        1251.0
+      ]
+    },
+    {
+      "text": "VAT",
+      "confidence": 0.948,
+      "bbox": [
+        106.0,
+        1252.0,
+        182.0,
+        1282.0
+      ]
+    },
+    {
+      "text": "26.17",
+      "confidence": 0.943,
+      "bbox": [
+        846.0,
+        1259.0,
+        942.0,
+        1293.0
+      ]
+    },
+    {
+      "text": "K-Plus",
+      "confidence": 0.909,
+      "bbox": [
+        104.0,
+        1293.0,
+        214.0,
+        1326.0
+      ]
+    },
+    {
+      "text": "400.00",
+      "confidence": 0.967,
+      "bbox": [
+        829.0,
+        1300.0,
+        944.0,
+        1334.0
+      ]
+    },
+    {
+      "text": "CHANGE",
+      "confidence": 0.821,
+      "bbox": [
+        102.0,
+        1334.0,
+        261.0,
+        1368.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.982,
+      "bbox": [
+        867.0,
+        1342.0,
+        944.0,
+        1377.0
+      ]
+    },
+    {
+      "text": "Register Member please scan",
+      "confidence": 0.938,
+      "bbox": [
+        300.0,
+        1394.0,
+        749.0,
+        1430.0
+      ]
+    },
+    {
+      "text": "Thank You na ka ^ ^",
+      "confidence": 0.99,
+      "bbox": [
+        361.0,
+        1738.0,
+        684.0,
+        1790.0
+      ]
+    }
+  ],
+  "line_count": 33,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 11438
+}

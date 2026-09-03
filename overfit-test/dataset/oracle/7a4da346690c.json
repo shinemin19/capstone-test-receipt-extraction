@@ -1,0 +1,80 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1124,
+  "shop_name": "KING KONG",
+  "datetime": "2025-11-04T11:32:55",
+  "items": [
+    {
+      "name": "Mala",
+      "price": 0.0,
+      "quantity": 1
+    },
+    {
+      "name": "Dried Tofu skin ฟองเต้าหู้",
+      "price": 35.0,
+      "quantity": 1
+    },
+    {
+      "name": "Elastic sausage (ไส้กรอกอลัสสเต็ก)",
+      "price": 40.0,
+      "quantity": 1
+    },
+    {
+      "name": "mini sweet sausage (มินิไส้กรอกหวาน)",
+      "price": 40.0,
+      "quantity": 1
+    },
+    {
+      "name": "Flower squid (ปลาหมึก)",
+      "price": 35.0,
+      "quantity": 1
+    },
+    {
+      "name": "green pepper(พริก)",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "Lotus root (รากบัว)",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "Lamb skewer",
+      "price": 60.0,
+      "quantity": 1
+    },
+    {
+      "name": "Chicken wings (ปีกไก่)",
+      "price": 25.0,
+      "quantity": 2
+    },
+    {
+      "name": "Premium Beef",
+      "price": 45.0,
+      "quantity": 1
+    },
+    {
+      "name": "black chicken skewers",
+      "price": 35.0,
+      "quantity": 1
+    },
+    {
+      "name": "Pork Intestines",
+      "price": 40.0,
+      "quantity": 1
+    },
+    {
+      "name": "Rice",
+      "price": 15.0,
+      "quantity": 2
+    },
+    {
+      "name": "Water (น้ำเปล่า)",
+      "price": 0.0,
+      "quantity": 1
+    }
+  ],
+  "total": 490.0,
+  "currency": "THB"
+}

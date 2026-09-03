@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 674,
+  "shop_name": "7-Eleven",
+  "datetime": "2023-11-30T12:21:00",
+  "items": [
+    {
+      "name": "พริกจินดาเขียวแดง",
+      "price": 14.0,
+      "quantity": 1
+    },
+    {
+      "name": "ชุดผักท็อปปิ้ง",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "กระเทียมปอกเปลือก",
+      "price": 15.0,
+      "quantity": 1
+    }
+  ],
+  "total": 44.0,
+  "currency": "THB"
+}

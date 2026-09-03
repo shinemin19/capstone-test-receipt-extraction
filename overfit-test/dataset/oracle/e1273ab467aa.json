@@ -1,0 +1,35 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 832,
+  "shop_name": "7-Eleven",
+  "datetime": "2025-11-25T12:08:00",
+  "items": [
+    {
+      "name": "EZYSwee",
+      "price": 28.0,
+      "quantity": 1
+    },
+    {
+      "name": "กุงหนทาน(L)",
+      "price": 1.0,
+      "quantity": 1
+    },
+    {
+      "name": "นม เปรี้มวบีทา เก้น",
+      "price": 20.0,
+      "quantity": 3
+    },
+    {
+      "name": "ลูกอมชอลล์สติ๊ก เฟร",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "มอดราห",
+      "price": 163.0,
+      "quantity": 1
+    }
+  ],
+  "total": 162.0,
+  "currency": "THB"
+}

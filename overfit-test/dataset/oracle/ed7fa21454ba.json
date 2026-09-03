@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 584,
+  "shop_name": "MIXUE",
+  "datetime": "2025-11-19T19:07:00",
+  "items": [
+    {
+      "name": "น้ำมะนาวแช่เอ็น Fresh",
+      "price": 20.0,
+      "quantity": 1
+    },
+    {
+      "name": "น้ำแข็งปกติ",
+      "price": 20.0,
+      "quantity": 1
+    }
+  ],
+  "total": 20.0,
+  "currency": "THB"
+}

@@ -1,0 +1,30 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 579,
+  "shop_name": "GRAND LUX",
+  "datetime": "2015-04-25T16:43:00",
+  "items": [
+    {
+      "name": "Coffee",
+      "price": 2.95,
+      "quantity": 2
+    },
+    {
+      "name": "Chicken Parmesan",
+      "price": 17.95,
+      "quantity": 1
+    },
+    {
+      "name": "Prime Top Sirloin",
+      "price": 13.95,
+      "quantity": 1
+    },
+    {
+      "name": "The Bacon-Cheese Burger",
+      "price": 25.95,
+      "quantity": 1
+    }
+  ],
+  "total": 69.25,
+  "currency": "USD"
+}

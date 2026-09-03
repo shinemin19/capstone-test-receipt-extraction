@@ -1,0 +1,25 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 586,
+  "shop_name": "Khine",
+  "datetime": "2023-11-25T19:36:43",
+  "items": [
+    {
+      "name": "เส้นมัน (เส้นเล็ก)",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ฟองเดาหู้ม้วน",
+      "price": 15.0,
+      "quantity": 1
+    },
+    {
+      "name": "ซุปหม่าล่าเผ็ดน้อยผสมกระดูกหมู",
+      "price": 199.0,
+      "quantity": 1
+    }
+  ],
+  "total": 229.0,
+  "currency": "THB"
+}

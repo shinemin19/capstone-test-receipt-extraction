@@ -1,0 +1,461 @@
+{
+  "text": "BOOTS HEALTH & BEAUTY\nTAX INVOICE (ABB) 0115539007084\nTEL. 081-1418038\nVAT INCLUDED\n<b>EMSPHERE</b>\nSTORE NO. 00489 REG# E020130002A2673\n4379 002 3440 6702003 26/10/2025 16:52\nVSL INTER LIP COLO\n129.00\nSave\n<math>-34.00</math>\nSMC MIZUMI CICA CA\n119.00\nSMC MIZUMI CICA CA\n119.00\nBuy 1 Get 1 Free\n<math>-119.00</math>\nTOTAL\n214.00\nSALE\nPROMPTPAY\n214.00\nACCOUNT NUMBER\n222222223\nCHANGE\n0.00\nVATABLE\n200.00\nVAT 7%\n14.00\nTOTAL QTY\n3\nลินค้าท (ดีฟร th\nSMC MIZUMI CICA CA (1) -119.00\nSALES SAVING: -153.00\nNATIONALITY: 999\n437902999251026344002\nCashier Id: 6702003 - Chanyapat A-Rx.\n251026437902344000021400\nTHANK YOU FOR SHOPPING AT BOOTS\nลิ้นค้า Clearance ไม่สามารถเปลี่ยนหรือคืน<br>No exchanges or refunds available on\nClearance products\nBOOTS HEALTH & BEAUTY\nพิเศษ! ล้าหรับคุณ\nรับส่วนลดเพิ่ม 100.",
+  "lines": [
+    {
+      "text": "BOOTS HEALTH & BEAUTY",
+      "confidence": 0.982,
+      "bbox": [
+        548.0,
+        221.0,
+        990.0,
+        298.0
+      ]
+    },
+    {
+      "text": "TAX INVOICE (ABB) 0115539007084",
+      "confidence": 0.987,
+      "bbox": [
+        453.0,
+        286.0,
+        960.0,
+        356.0
+      ]
+    },
+    {
+      "text": "TEL. 081-1418038",
+      "confidence": 0.993,
+      "bbox": [
+        578.0,
+        334.0,
+        850.0,
+        384.0
+      ]
+    },
+    {
+      "text": "VAT INCLUDED",
+      "confidence": 0.896,
+      "bbox": [
+        611.0,
+        378.0,
+        818.0,
+        420.0
+      ]
+    },
+    {
+      "text": "<b>EMSPHERE</b>",
+      "confidence": 0.951,
+      "bbox": [
+        643.0,
+        419.0,
+        784.0,
+        461.0
+      ]
+    },
+    {
+      "text": "STORE NO. 00489 REG# E020130002A2673",
+      "confidence": 0.994,
+      "bbox": [
+        419.0,
+        450.0,
+        1006.0,
+        518.0
+      ]
+    },
+    {
+      "text": "4379 002 3440 6702003 26/10/2025 16:52",
+      "confidence": 0.953,
+      "bbox": [
+        391.0,
+        491.0,
+        1037.0,
+        562.0
+      ]
+    },
+    {
+      "text": "VSL INTER LIP COLO",
+      "confidence": 0.841,
+      "bbox": [
+        402.0,
+        584.0,
+        691.0,
+        621.0
+      ]
+    },
+    {
+      "text": "129.00",
+      "confidence": 0.953,
+      "bbox": [
+        911.0,
+        604.0,
+        1012.0,
+        638.0
+      ]
+    },
+    {
+      "text": "Save",
+      "confidence": 0.973,
+      "bbox": [
+        697.0,
+        630.0,
+        775.0,
+        666.0
+      ]
+    },
+    {
+      "text": "<math>-34.00</math>",
+      "confidence": 0.978,
+      "bbox": [
+        910.0,
+        644.0,
+        1012.0,
+        678.0
+      ]
+    },
+    {
+      "text": "SMC MIZUMI CICA CA",
+      "confidence": 0.984,
+      "bbox": [
+        401.0,
+        668.0,
+        687.0,
+        704.0
+      ]
+    },
+    {
+      "text": "119.00",
+      "confidence": 0.949,
+      "bbox": [
+        907.0,
+        685.0,
+        1010.0,
+        719.0
+      ]
+    },
+    {
+      "text": "SMC MIZUMI CICA CA",
+      "confidence": 0.982,
+      "bbox": [
+        399.0,
+        708.0,
+        687.0,
+        746.0
+      ]
+    },
+    {
+      "text": "119.00",
+      "confidence": 0.98,
+      "bbox": [
+        906.0,
+        724.0,
+        1008.0,
+        761.0
+      ]
+    },
+    {
+      "text": "Buy 1 Get 1 Free",
+      "confidence": 0.957,
+      "bbox": [
+        500.0,
+        750.0,
+        769.0,
+        789.0
+      ]
+    },
+    {
+      "text": "<math>-119.00</math>",
+      "confidence": 0.974,
+      "bbox": [
+        887.0,
+        765.0,
+        1007.0,
+        801.0
+      ]
+    },
+    {
+      "text": "TOTAL",
+      "confidence": 0.98,
+      "bbox": [
+        684.0,
+        798.0,
+        774.0,
+        830.0
+      ]
+    },
+    {
+      "text": "214.00",
+      "confidence": 0.968,
+      "bbox": [
+        904.0,
+        809.0,
+        1011.0,
+        841.0
+      ]
+    },
+    {
+      "text": "SALE",
+      "confidence": 0.99,
+      "bbox": [
+        397.0,
+        836.0,
+        465.0,
+        865.0
+      ]
+    },
+    {
+      "text": "PROMPTPAY",
+      "confidence": 0.85,
+      "bbox": [
+        606.0,
+        833.0,
+        777.0,
+        873.0
+      ]
+    },
+    {
+      "text": "214.00",
+      "confidence": 0.97,
+      "bbox": [
+        902.0,
+        848.0,
+        1003.0,
+        881.0
+      ]
+    },
+    {
+      "text": "ACCOUNT NUMBER",
+      "confidence": 0.824,
+      "bbox": [
+        417.0,
+        873.0,
+        647.0,
+        909.0
+      ]
+    },
+    {
+      "text": "222222223",
+      "confidence": 0.997,
+      "bbox": [
+        659.0,
+        877.0,
+        833.0,
+        914.0
+      ]
+    },
+    {
+      "text": "CHANGE",
+      "confidence": 0.847,
+      "bbox": [
+        677.0,
+        921.0,
+        785.0,
+        954.0
+      ]
+    },
+    {
+      "text": "0.00",
+      "confidence": 0.973,
+      "bbox": [
+        951.0,
+        931.0,
+        1021.0,
+        961.0
+      ]
+    },
+    {
+      "text": "VATABLE",
+      "confidence": 0.879,
+      "bbox": [
+        662.0,
+        963.0,
+        785.0,
+        995.0
+      ]
+    },
+    {
+      "text": "200.00",
+      "confidence": 0.964,
+      "bbox": [
+        921.0,
+        970.0,
+        1022.0,
+        1002.0
+      ]
+    },
+    {
+      "text": "VAT 7%",
+      "confidence": 0.934,
+      "bbox": [
+        677.0,
+        1004.0,
+        783.0,
+        1036.0
+      ]
+    },
+    {
+      "text": "14.00",
+      "confidence": 0.964,
+      "bbox": [
+        937.0,
+        1011.0,
+        1022.0,
+        1044.0
+      ]
+    },
+    {
+      "text": "TOTAL QTY",
+      "confidence": 0.929,
+      "bbox": [
+        627.0,
+        1041.0,
+        782.0,
+        1079.0
+      ]
+    },
+    {
+      "text": "3",
+      "confidence": 0.989,
+      "bbox": [
+        1000.0,
+        1051.0,
+        1020.0,
+        1081.0
+      ]
+    },
+    {
+      "text": "ลินค้าท (ดีฟร th",
+      "confidence": 0.762,
+      "bbox": [
+        350.0,
+        1143.0,
+        538.0,
+        1181.0
+      ]
+    },
+    {
+      "text": "SMC MIZUMI CICA CA (1) -119.00",
+      "confidence": 0.95,
+      "bbox": [
+        364.0,
+        1175.0,
+        943.0,
+        1231.0
+      ]
+    },
+    {
+      "text": "SALES SAVING: -153.00",
+      "confidence": 0.959,
+      "bbox": [
+        343.0,
+        1212.0,
+        763.0,
+        1268.0
+      ]
+    },
+    {
+      "text": "NATIONALITY: 999",
+      "confidence": 0.962,
+      "bbox": [
+        342.0,
+        1254.0,
+        610.0,
+        1302.0
+      ]
+    },
+    {
+      "text": "437902999251026344002",
+      "confidence": 0.999,
+      "bbox": [
+        308.0,
+        1289.0,
+        646.0,
+        1347.0
+      ]
+    },
+    {
+      "text": "Cashier Id: 6702003 - Chanyapat A-Rx.",
+      "confidence": 0.988,
+      "bbox": [
+        338.0,
+        1331.0,
+        955.0,
+        1411.0
+      ]
+    },
+    {
+      "text": "251026437902344000021400",
+      "confidence": 0.984,
+      "bbox": [
+        460.0,
+        1379.0,
+        928.0,
+        1494.0
+      ]
+    },
+    {
+      "text": "THANK YOU FOR SHOPPING AT BOOTS",
+      "confidence": 0.991,
+      "bbox": [
+        432.0,
+        1500.0,
+        940.0,
+        1578.0
+      ]
+    },
+    {
+      "text": "ลิ้นค้า Clearance ไม่สามารถเปลี่ยนหรือคืน<br>No exchanges or refunds available on",
+      "confidence": 0.986,
+      "bbox": [
+        395.0,
+        1559.0,
+        990.0,
+        1687.0
+      ]
+    },
+    {
+      "text": "Clearance products",
+      "confidence": 0.997,
+      "bbox": [
+        527.0,
+        1650.0,
+        832.0,
+        1723.0
+      ]
+    },
+    {
+      "text": "BOOTS HEALTH & BEAUTY",
+      "confidence": 0.989,
+      "bbox": [
+        504.0,
+        1758.0,
+        960.0,
+        1840.0
+      ]
+    },
+    {
+      "text": "พิเศษ! ล้าหรับคุณ",
+      "confidence": 0.972,
+      "bbox": [
+        459.0,
+        1819.0,
+        896.0,
+        1932.0
+      ]
+    },
+    {
+      "text": "รับส่วนลดเพิ่ม 100.",
+      "confidence": 0.955,
+      "bbox": [
+        413.0,
+        1895.0,
+        913.0,
+        2000.0
+      ]
+    }
+  ],
+  "line_count": 45,
+  "image_size": [
+    1500,
+    2000
+  ],
+  "processing_time_ms": 26568
+}

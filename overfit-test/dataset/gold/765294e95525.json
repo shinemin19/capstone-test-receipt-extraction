@@ -1,0 +1,15 @@
+{
+  "shop_name": "UNIQLO",
+  "date": "2025-06-16",
+  "items": [
+    {
+      "name": "UT",
+      "price": "290.00"
+    },
+    {
+      "name": "UT",
+      "price": "490.00"
+    }
+  ],
+  "total": "780.00"
+}

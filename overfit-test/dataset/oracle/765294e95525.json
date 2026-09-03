@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 1049,
+  "shop_name": "UNIQLO",
+  "datetime": "2025-06-16T21:11:00",
+  "items": [
+    {
+      "name": "UT",
+      "price": 290.0,
+      "quantity": 1
+    },
+    {
+      "name": "UT",
+      "price": 490.0,
+      "quantity": 1
+    }
+  ],
+  "total": 780.0,
+  "currency": "USD"
+}

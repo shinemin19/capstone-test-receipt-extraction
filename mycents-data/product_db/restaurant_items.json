@@ -1,0 +1,324 @@
+[
+  {
+    "product_name": "big mac",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mcchicken burger",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mcd french fries medium",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mcd fries med",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "kfc original chicken 2 pcs",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "kfc orig chkn 2pc",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "kfc zinger burger",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "bonchon chicken wing",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "bonchon chkn wing",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mk sukiyaki set",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mk suki set",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "shabushi shabu buffet",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "shabushi buff adult",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "yayoi salmon teriyaki",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "yayoi slmn teriyaki",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "fuji japanese restaurant set",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "cafe amazon iced americano",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "amzn iced americano",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "cafe amazon frappe",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "starbucks caramel macchiato",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "sbux caramel mach",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "starbucks java chip frappuccino",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "sbux java chip frapp",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "after you shibuya honey toast",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "after you hnytst",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "s&p butter cake",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mister donut glazed ring",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "mr donut glzd ring",
+    "category": "Food & Dining",
+    "subcategory": "Bakery & desserts",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "inthanin latte",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pizza hut cheese pizza regular",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "pizza hut cheese pzza reg",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "subway tuna sandwich 6 inch",
+    "category": "Food & Dining",
+    "subcategory": "Fast food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ข้าวมันไก่",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ผัดไทย",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ส้มตำ",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "กาแฟเย็น",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ชาเย็น",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ข้าวผัด",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ผัดกะเพรา",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ต้มยำกุ้ง",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "แกงเขียวหวาน",
+    "category": "Food & Dining",
+    "subcategory": "Restaurants",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ข้าวหมูแดง",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "บะหมี่เกี๊ยว",
+    "category": "Food & Dining",
+    "subcategory": "Street food",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "กาแฟร้อน",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "ชานมไข่มุก",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  },
+  {
+    "product_name": "น้ำส้มคั้น",
+    "category": "Food & Dining",
+    "subcategory": "Coffee & cafe",
+    "source": "manual",
+    "added_date": "2026-05-10"
+  }
+]

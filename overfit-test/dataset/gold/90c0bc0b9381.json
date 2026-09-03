@@ -1,0 +1,11 @@
+{
+  "shop_name": "Retro Teahouse",
+  "date": "2025-11-25",
+  "items": [
+    {
+      "name": "duck egg + side",
+      "price": "65.00"
+    }
+  ],
+  "total": "65.00"
+}

@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 579,
+  "shop_name": "Prachomklao Thonburi Book Center",
+  "datetime": "2025-11-24T11:01:56",
+  "items": [
+    {
+      "name": "เดือชกศึกษาชายแบนส",
+      "price": 220.0,
+      "quantity": 1
+    },
+    {
+      "name": "audaeous ad. Sudouad CasioFX991CW",
+      "price": null,
+      "quantity": 1
+    }
+  ],
+  "total": 220.0,
+  "currency": "THB"
+}

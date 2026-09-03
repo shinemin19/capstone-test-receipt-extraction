@@ -1,0 +1,20 @@
+{
+  "provider": "groq-llama-3.3-70b",
+  "processing_time_ms": 690,
+  "shop_name": "After You",
+  "datetime": "2025-11-07T17:35:15",
+  "items": [
+    {
+      "name": "Baby two tone kakigori",
+      "price": 205.0,
+      "quantity": 1
+    },
+    {
+      "name": "Strawberry Crumble (Ice Cream)",
+      "price": 195.0,
+      "quantity": 1
+    }
+  ],
+  "total": 400.0,
+  "currency": "THB"
+}

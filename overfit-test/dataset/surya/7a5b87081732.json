@@ -1,0 +1,181 @@
+{
+  "text": "OSA-KFC SUSCO PHUTHABUCHA<br>STORE#3249 TAX ID: 0105560127042\nTax Invoice (ABB) VAT Included PDS ID: E03028000281254 Invoice ID: 3249-901-0020517\n5092\n21/11/2025<br>5:20 PM<br>9010030\nHost: Kiosk1<br>5092\n69.00\nImKhoom1<br>1 COB<br>HS Piece\nChicken Pap<br>Kentucky Rice\n69.00\nEat In Total\n₿69.00\nTHAIQR SOK\nลื้อ 100 บ ครั้งถัดชนกายใน 30 วัน\nรุ้บวิงช์แช่บ 2 ชิ้น แสดงความคิดเห็น\nที่ www.kfclistensth.com ภายใน 3 วัน\nดูเรือนโซ www.kfc.co.th\n--- Check Closed ---",
+  "lines": [
+    {
+      "text": "OSA-KFC SUSCO PHUTHABUCHA<br>STORE#3249 TAX ID: 0105560127042",
+      "confidence": 0.96,
+      "bbox": [
+        295.0,
+        447.0,
+        644.0,
+        581.0
+      ]
+    },
+    {
+      "text": "Tax Invoice (ABB) VAT Included PDS ID: E03028000281254 Invoice ID: 3249-901-0020517",
+      "confidence": 0.989,
+      "bbox": [
+        244.0,
+        522.0,
+        589.0,
+        679.0
+      ]
+    },
+    {
+      "text": "5092",
+      "confidence": 0.99,
+      "bbox": [
+        500.0,
+        631.0,
+        627.0,
+        697.0
+      ]
+    },
+    {
+      "text": "21/11/2025<br>5:20 PM<br>9010030",
+      "confidence": 0.998,
+      "bbox": [
+        591.0,
+        679.0,
+        722.0,
+        785.0
+      ]
+    },
+    {
+      "text": "Host: Kiosk1<br>5092",
+      "confidence": 0.989,
+      "bbox": [
+        249.0,
+        728.0,
+        388.0,
+        810.0
+      ]
+    },
+    {
+      "text": "69.00",
+      "confidence": 0.956,
+      "bbox": [
+        662.0,
+        791.0,
+        724.0,
+        823.0
+      ]
+    },
+    {
+      "text": "ImKhoom1<br>1 COB<br>HS Piece",
+      "confidence": 0.932,
+      "bbox": [
+        253.0,
+        826.0,
+        383.0,
+        928.0
+      ]
+    },
+    {
+      "text": "Chicken Pap<br>Kentucky Rice",
+      "confidence": 0.995,
+      "bbox": [
+        263.0,
+        898.0,
+        420.0,
+        977.0
+      ]
+    },
+    {
+      "text": "69.00",
+      "confidence": 0.966,
+      "bbox": [
+        678.0,
+        977.0,
+        738.0,
+        1006.0
+      ]
+    },
+    {
+      "text": "Eat In Total",
+      "confidence": 0.927,
+      "bbox": [
+        263.0,
+        1010.0,
+        406.0,
+        1058.0
+      ]
+    },
+    {
+      "text": "₿69.00",
+      "confidence": 0.626,
+      "bbox": [
+        672.0,
+        1022.0,
+        747.0,
+        1056.0
+      ]
+    },
+    {
+      "text": "THAIQR SOK",
+      "confidence": 0.928,
+      "bbox": [
+        268.0,
+        1059.0,
+        392.0,
+        1108.0
+      ]
+    },
+    {
+      "text": "ลื้อ 100 บ ครั้งถัดชนกายใน 30 วัน",
+      "confidence": 0.399,
+      "bbox": [
+        317.0,
+        1135.0,
+        664.0,
+        1228.0
+      ]
+    },
+    {
+      "text": "รุ้บวิงช์แช่บ 2 ชิ้น แสดงความคิดเห็น",
+      "confidence": 0.927,
+      "bbox": [
+        309.0,
+        1173.0,
+        668.0,
+        1272.0
+      ]
+    },
+    {
+      "text": "ที่ www.kfclistensth.com ภายใน 3 วัน",
+      "confidence": 0.951,
+      "bbox": [
+        312.0,
+        1219.0,
+        725.0,
+        1317.0
+      ]
+    },
+    {
+      "text": "ดูเรือนโซ www.kfc.co.th",
+      "confidence": 0.79,
+      "bbox": [
+        388.0,
+        1273.0,
+        660.0,
+        1353.0
+      ]
+    },
+    {
+      "text": "--- Check Closed ---",
+      "confidence": 0.964,
+      "bbox": [
+        449.0,
+        1613.0,
+        698.0,
+        1677.0
+      ]
+    }
+  ],
+  "line_count": 17,
+  "image_size": [
+    1080,
+    1920
+  ],
+  "processing_time_ms": 19333
+}
